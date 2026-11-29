@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sat, 28 Nov 2026 22:29:40 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 14:22:32 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Événementiel : les faits marquants de la semaine du 23 au 29 novembre</title>
+    <link>https://echodesanges.fr/evenementiel/2026/11/29/hebdo-evenementiel/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/evenementiel/2026/11/29/hebdo-evenementiel/</guid>
+    <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+    <category>Événementiel</category>
+    <description>8 informations publiées par 5 médias en sept jours. Au programme : « « Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David…</description>
+    <media:content url="https://echodesanges.fr/img/stock/evenementiel-azur-5.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine financière en 7 sujets, du 22 au 28 novembre</title>
     <link>https://echodesanges.fr/finance/2026/11/28/hebdo-finance/</link>
@@ -448,15 +457,6 @@
     <category>Tech</category>
     <description>La start-up cofondée par Alexis Patissier, qui aide les établissements de santé à piloter leur empreinte carbone, boucle sa première levée de fonds avec…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/shadow-sante-leve-2-5-millions-hopitaux.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Depuis le port Gallice d’Antibes, Flyde lance la livraison par drone des bateaux au mouillage</title>
-    <link>https://echodesanges.fr/tech/2026/08/01/antibes-flyde-livraison-par-drone-yachts-port-gallice/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/08/01/antibes-flyde-livraison-par-drone-yachts-port-gallice/</guid>
-    <pubDate>Sat, 01 Aug 2026 06:00:00 GMT</pubDate>
-    <category>Tech</category>
-    <description>La start-up azuréenne fondée en 2022 par Pierre Deyris ouvre sa première base commerciale à Antibes. Son drone Beluga dépose jusqu’à 8 kg de marchandises…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/antibes-flyde-livraison-par-drone-yachts-port-gallice.jpg" medium="image"/>
   </item>
 </channel>
 </rss>

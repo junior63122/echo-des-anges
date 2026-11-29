@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/events/2026/11/29/hebdo-evenementiel/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-29T08:00:00+01:00</news:publication_date>
+      <news:title>Events: the week’s main stories, 23 to 29 November</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/evenementiel/2026/11/29/hebdo-evenementiel/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-11-29T08:00:00+01:00</news:publication_date>
+      <news:title>Événementiel : les faits marquants de la semaine du 23 au 29 novembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/finance/2026/11/28/hebdo-finance/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-11-28T08:00:00+01:00</news:publication_date>
       <news:title>La semaine financière en 7 sujets, du 22 au 28 novembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/business/2026/11/27/hebdo-economie/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-27T08:00:00+01:00</news:publication_date>
-      <news:title>The week in business: the key stories, 21 to 27 November</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/economie/2026/11/27/hebdo-economie/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-11-27T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine économique en 7 sujets, du 21 au 27 novembre</news:title>
     </news:news>
   </url>
 </urlset>
