@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/going-out/2026/11/30/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-30T08:00:00+01:00</news:publication_date>
+      <news:title>What’s on this week on the French Riviera, 30 to 6 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/sorties/2026/11/30/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-11-30T08:00:00+01:00</news:publication_date>
+      <news:title>L’agenda de la semaine sur la Côte d’Azur, du 30 au 6 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/en/culture/2026/11/30/hebdo-culture/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-30T08:00:00+01:00</news:publication_date>
+      <news:title>Culture: the week’s main stories, 24 to 30 November</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/culture/2026/11/30/hebdo-culture/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-11-30T08:00:00+01:00</news:publication_date>
+      <news:title>Culture : les faits marquants de la semaine du 24 au 30 novembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/events/2026/11/29/hebdo-evenementiel/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +46,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-11-29T08:00:00+01:00</news:publication_date>
       <news:title>Événementiel : les faits marquants de la semaine du 23 au 29 novembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/finance/2026/11/28/hebdo-finance/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-28T08:00:00+01:00</news:publication_date>
-      <news:title>The week in finance: the key stories, 22 to 28 November</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/finance/2026/11/28/hebdo-finance/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-11-28T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine financière en 7 sujets, du 22 au 28 novembre</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,27 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sun, 29 Nov 2026 22:40:35 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 17:05:16 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>L’agenda de la semaine sur la Côte d’Azur, du 30 au 6 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/11/30/agenda-semaine/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/30/agenda-semaine/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-30-agenda-semaine.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Culture : les faits marquants de la semaine du 24 au 30 novembre</title>
+    <link>https://echodesanges.fr/culture/2026/11/30/hebdo-culture/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/culture/2026/11/30/hebdo-culture/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
+    <category>Culture</category>
+    <description>11 informations publiées par 7 médias en sept jours. Au programme : « "Orgueil et préjugés", "Emily in Paris", "Harry Potter à l’école des sorciers"…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-30-hebdo-culture.jpg" medium="image"/>
+  </item>
   <item>
     <title>Événementiel : les faits marquants de la semaine du 23 au 29 novembre</title>
     <link>https://echodesanges.fr/evenementiel/2026/11/29/hebdo-evenementiel/</link>
@@ -439,24 +457,6 @@
     <category>Économie</category>
     <description>À 24 ans, le fondateur de Teufy et d’Oneera détient des participations valorisées entre 2,5 et 4 millions d’euros. Portrait d’un entrepreneur pressé…</description>
     <media:content url="https://echodesanges.fr/img/articles/jwj-defile.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>La Méridionale change de directeur général huit mois après l’arrivée d’Étienne Melliani</title>
-    <link>https://echodesanges.fr/economie/2026/09/01/la-meridionale-etienne-melliani-charles-henry-de-lignac/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/09/01/la-meridionale-etienne-melliani-charles-henry-de-lignac/</guid>
-    <pubDate>Tue, 01 Sep 2026 06:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>La compagnie maritime marseillaise, filiale de CMA CGM, confie sa direction à Charles-Henry de Lignac. Son prédécesseur reste dans le groupe.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/la-meridionale-etienne-melliani-charles-henry-de-lignac.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Sophia Antipolis : Shadow lève 2,5 millions d’euros pour verdir les hôpitaux</title>
-    <link>https://echodesanges.fr/tech/2026/08/25/shadow-sante-leve-2-5-millions-hopitaux/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/08/25/shadow-sante-leve-2-5-millions-hopitaux/</guid>
-    <pubDate>Tue, 25 Aug 2026 06:00:00 GMT</pubDate>
-    <category>Tech</category>
-    <description>La start-up cofondée par Alexis Patissier, qui aide les établissements de santé à piloter leur empreinte carbone, boucle sa première levée de fonds avec…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/shadow-sante-leve-2-5-millions-hopitaux.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
