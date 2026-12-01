@@ -18,6 +18,7 @@ const FICHIERS = [
   "index.html", "CNAME", "journal.css", "journal.js", "pages.js", "articles.json",
   "favicon.svg", "favicon-32.png", "apple-touch-icon.png", "site.webmanifest",
   "robots.txt", "sitemap.xml", "news-sitemap.xml", "feed.xml", "llms.txt",
+  "54bcb5b8abd0318acfee6919bfb611d1.txt", // clé IndexNow (scripts/indexnow.mjs), publique par construction
 ];
 const DOSSIERS = ["img"];
 const EXCLUS = [/(^|\/)exclues\.json$/];

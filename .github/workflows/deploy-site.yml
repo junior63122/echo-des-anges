@@ -10,6 +10,11 @@ on:
   # réellement publié quelque chose (économie de minutes GitHub Actions).
   workflow_call:
   workflow_dispatch:
+    inputs:
+      indexation_complete:
+        description: "Signaler toutes les pages aux moteurs (IndexNow), pas seulement les nouvelles"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -48,3 +53,10 @@ jobs:
           # Le site pèse près de 300 Mo (photos et versions WebP) : la copie par GitHub Pages
           # dépassait le délai par défaut de 10 minutes et la publication était annulée.
           timeout: 1800000
+      # Signale aux moteurs (Bing, Yandex, Seznam, Naver, et par Bing DuckDuckGo, Qwant, Ecosia) les pages nouvelles
+      # ou modifiées : gratuit, sans compte, sans IA, quelques secondes. Un échec ne bloque jamais la publication.
+      - name: Signaler les nouvelles pages aux moteurs (IndexNow)
+        continue-on-error: true
+        env:
+          TOUT: ${{ inputs.indexation_complete && '1' || '' }}
+        run: node scripts/indexnow.mjs
