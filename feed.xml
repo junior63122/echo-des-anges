@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 02 Dec 2026 13:52:33 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 05:13:33 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de la tech en 7 sujets, du 27 novembre au 3 décembre</title>
+    <link>https://echodesanges.fr/tech/2026/12/03/hebdo-tech/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/12/03/hebdo-tech/</guid>
+    <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Tech</category>
+    <description>18 informations publiées par 17 médias en sept jours. Au programme : « Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec…</description>
+    <media:content url="https://echodesanges.fr/img/stock/tech-pexels-drone.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine des sorties en 7 sujets, du 26 novembre au 2 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/02/hebdo-sorties/</link>
@@ -448,15 +457,6 @@
     <category>Tech</category>
     <description>Cofondé par Karen Jouve, le cabinet de conseil en technologies émergentes ouvre son capital au family office 9 Capital Management et vise 10 millions…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/doors3-leve-1-million-9-capital.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Camille Andrieu prend la direction générale de CMA Media, le pôle médias de Rodolphe Saadé</title>
-    <link>https://echodesanges.fr/economie/2026/10/05/camille-andrieu-directrice-generale-cma-media/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/10/05/camille-andrieu-directrice-generale-cma-media/</guid>
-    <pubDate>Mon, 05 Oct 2026 06:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>Ancienne directrice de cabinet du patron de CMA CGM, elle succède à Claire Léost à la tête de l’ensemble qui réunit BFMTV, RMC et La Tribune, et annonce…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/camille-andrieu-directrice-generale-cma-media.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
