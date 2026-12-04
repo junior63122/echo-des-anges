@@ -32,20 +32,4 @@
       <news:title>La semaine de la tech en 7 sujets, du 27 novembre au 3 décembre</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://echodesanges.fr/en/going-out/2026/12/02/hebdo-sorties/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T08:00:00+01:00</news:publication_date>
-      <news:title>The week in going out: the key stories, 26 November to 2 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/sorties/2026/12/02/hebdo-sorties/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-02T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine des sorties en 7 sujets, du 26 novembre au 2 décembre</news:title>
-    </news:news>
-  </url>
 </urlset>
