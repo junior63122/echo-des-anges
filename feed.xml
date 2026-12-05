@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 04 Dec 2026 23:15:22 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 14:29:09 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>International : ce qu’il faut retenir de la semaine du 29 novembre au 5 décembre</title>
+    <link>https://echodesanges.fr/international/2026/12/05/hebdo-international/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/international/2026/12/05/hebdo-international/</guid>
+    <pubDate>Sat, 05 Dec 2026 07:00:00 GMT</pubDate>
+    <category>International</category>
+    <description>58 informations publiées par 2 médias en sept jours. Au programme : « La France va baisser de 50% le nombre de visas touristiques octroyés aux…</description>
+    <media:content url="https://echodesanges.fr/img/stock/monde-1.jpg" medium="image"/>
+  </item>
   <item>
     <title>Sport : ce qu’il faut retenir de la semaine du 28 novembre au 4 décembre</title>
     <link>https://echodesanges.fr/sport/2026/12/04/hebdo-sport/</link>
@@ -448,15 +457,6 @@
     <category>Économie</category>
     <description>Fondateur de Flyde en 2022, il a ouvert cet été à Antibes la première base de livraison en mer par drone. Ce vendredi, il fait la démonstration de son…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/pierre-deyris-flyde-livraison-drone-yachts-porto-vecchio.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Chaleur perdue, électricité gagnée : l’aixois Entent dévoile sa première machine industrielle</title>
-    <link>https://echodesanges.fr/tech/2026/10/12/entent-pulse-50-chaleur-fatale-michelin/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/10/12/entent-pulse-50-chaleur-fatale-michelin/</guid>
-    <pubDate>Mon, 12 Oct 2026 06:00:00 GMT</pubDate>
-    <category>Tech</category>
-    <description>Après huit ans de recherche, la start-up cofondée par Mathias Fonlupt teste sa Pulse 50 sur un site Michelin. Objectif : transformer la chaleur rejetée…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/entent-pulse-50-chaleur-fatale-michelin.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
