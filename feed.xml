@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sat, 05 Dec 2026 22:42:13 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 14:30:35 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de Nice et de la Côte d’Azur en 7 sujets, du 30 novembre au 6 décembre</title>
+    <link>https://echodesanges.fr/nice/2026/12/06/hebdo-nice-cote-d-azur/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/12/06/hebdo-nice-cote-d-azur/</guid>
+    <pubDate>Sun, 06 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Nice &amp; Côte d'Azur</category>
+    <description>60 informations publiées par 18 médias en sept jours. Au programme : « L’université Nice Côte-d’Azur présente son projet de campus santé », « Menace de…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-06-hebdo-nice-cote-d-azur.jpg" medium="image"/>
+  </item>
   <item>
     <title>International : ce qu’il faut retenir de la semaine du 29 novembre au 5 décembre</title>
     <link>https://echodesanges.fr/international/2026/12/05/hebdo-international/</link>
@@ -24,7 +33,7 @@
     <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
     <category>Sport</category>
     <description>32 informations publiées par 19 médias en sept jours. Au programme : « Le PSG contre les amateurs de Saint-Pierre-de-Milizac, choc de Ligue 1 entre Nice…</description>
-    <media:content url="https://echodesanges.fr/img/stock/sport-azur-5.jpg" medium="image"/>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-04-hebdo-sport.jpg" medium="image"/>
   </item>
   <item>
     <title>La semaine de la tech en 7 sujets, du 27 novembre au 3 décembre</title>
@@ -448,15 +457,6 @@
     <category>Finance</category>
     <description>Le géant du recyclage, qui contrôle depuis juin le spécialiste dracénois des déchets, propose 62,50 euros par action aux actionnaires minoritaires. Le…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/paprec-pizzorno-offre-publique.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Pierre Deyris, l’entrepreneur de Roquebrune-Cap-Martin qui veut livrer les yachts par la voie des airs</title>
-    <link>https://echodesanges.fr/economie/2026/10/23/pierre-deyris-flyde-livraison-drone-yachts-porto-vecchio/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/10/23/pierre-deyris-flyde-livraison-drone-yachts-porto-vecchio/</guid>
-    <pubDate>Fri, 23 Oct 2026 06:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>Fondateur de Flyde en 2022, il a ouvert cet été à Antibes la première base de livraison en mer par drone. Ce vendredi, il fait la démonstration de son…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/pierre-deyris-flyde-livraison-drone-yachts-porto-vecchio.jpg" medium="image"/>
   </item>
 </channel>
 </rss>

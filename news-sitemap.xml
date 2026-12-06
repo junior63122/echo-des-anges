@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/riviera/2026/12/06/hebdo-nice-cote-d-azur/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T08:00:00+01:00</news:publication_date>
+      <news:title>The week in Nice and on the French Riviera: the key stories, 30 November to 6 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/nice/2026/12/06/hebdo-nice-cote-d-azur/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-06T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine de Nice et de la Côte d’Azur en 7 sujets, du 30 novembre au 6 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/world/2026/12/05/hebdo-international/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-05T08:00:00+01:00</news:publication_date>
       <news:title>International : ce qu’il faut retenir de la semaine du 29 novembre au 5 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/sport/2026/12/04/hebdo-sport/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T08:00:00+01:00</news:publication_date>
-      <news:title>Sport: what mattered this week, 28 November to 4 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/sport/2026/12/04/hebdo-sport/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-04T08:00:00+01:00</news:publication_date>
-      <news:title>Sport : ce qu’il faut retenir de la semaine du 28 novembre au 4 décembre</news:title>
     </news:news>
   </url>
 </urlset>
