@@ -5,9 +5,27 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 22:47:08 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 17:13:56 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>L’agenda de la semaine sur la Côte d’Azur, du 7 au 13 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/07/agenda-semaine/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/07/agenda-semaine/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-07-agenda-semaine.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Économie : ce qu’il faut retenir de la semaine du 1er au 7 décembre</title>
+    <link>https://echodesanges.fr/economie/2026/12/07/hebdo-economie/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/12/07/hebdo-economie/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Économie</category>
+    <description>16 informations publiées par 4 médias en sept jours. Au programme : « Dans les ports français, la grève des remorqueurs contre l’ouverture à la…</description>
+    <media:content url="https://echodesanges.fr/img/stock/business-azur-3.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine de Nice et de la Côte d’Azur en 7 sujets, du 30 novembre au 6 décembre</title>
     <link>https://echodesanges.fr/nice/2026/12/06/hebdo-nice-cote-d-azur/</link>
@@ -439,24 +457,6 @@
     <category>Économie</category>
     <description>Deux projets urbains de Grasse voient leur facture grimper, Nice prépare l’arrivée des eaux usées de la rive droite du Var et un projet de traitement des…</description>
     <media:content url="https://echodesanges.fr/img/couvertures/2026-11-06-grasse-nice-malaussene-terres-polluees-eaux-usees-et-dechets.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Palmarès Choiseul Sud 2026 : les Alpes-Maritimes placent 38 jeunes dirigeants parmi les 100 « leaders de demain »</title>
-    <link>https://echodesanges.fr/economie/2026/10/30/palmares-choiseul-sud-2026-jeunes-leaders/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/10/30/palmares-choiseul-sud-2026-jeunes-leaders/</guid>
-    <pubDate>Fri, 30 Oct 2026 07:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>La 7e édition du classement de l’Institut Choiseul distingue des dirigeants de moins de 40 ans de la région Sud. Start-up, entreprises familiales…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/palmares-choiseul-sud-2026-jeunes-leaders.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Pizzorno Environnement : la note d’information de Paprec publiée, l’offre sur le groupe varois peut s’ouvrir</title>
-    <link>https://echodesanges.fr/finance/2026/10/27/paprec-pizzorno-offre-publique/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/finance/2026/10/27/paprec-pizzorno-offre-publique/</guid>
-    <pubDate>Tue, 27 Oct 2026 07:00:00 GMT</pubDate>
-    <category>Finance</category>
-    <description>Le géant du recyclage, qui contrôle depuis juin le spécialiste dracénois des déchets, propose 62,50 euros par action aux actionnaires minoritaires. Le…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/paprec-pizzorno-offre-publique.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
