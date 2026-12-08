@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 05:00:33 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:51:48 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Finance : ce qu’il faut retenir de la semaine du 2 au 8 décembre</title>
+    <link>https://echodesanges.fr/finance/2026/12/08/hebdo-finance/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/finance/2026/12/08/hebdo-finance/</guid>
+    <pubDate>Tue, 08 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>10 informations publiées par 5 médias en sept jours. Au programme : « Succession : anticiper de son vivant pour protéger ses proches », « Arnaques…</description>
+    <media:content url="https://echodesanges.fr/img/stock/finance-azur-2.jpg" medium="image"/>
+  </item>
   <item>
     <title>L’agenda de la semaine sur la Côte d’Azur, du 7 au 13 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/07/agenda-semaine/</link>
@@ -448,15 +457,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>Originaire de l’arrière-pays niçois, le philosophe et sociologue avait signé avec Pierre Bourdieu, en 1964, l’un des livres les plus marquants de la…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/le-sociologue-jean-claude-passeron-enfant-d-ascros-et-coaute.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Grasse, Nice, Malaussène : terres polluées, eaux usées et déchets au menu des chantiers azuréens</title>
-    <link>https://echodesanges.fr/economie/2026/11/06/grasse-nice-malaussene-terres-polluees-eaux-usees-et-dechets/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/11/06/grasse-nice-malaussene-terres-polluees-eaux-usees-et-dechets/</guid>
-    <pubDate>Fri, 06 Nov 2026 11:10:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>Deux projets urbains de Grasse voient leur facture grimper, Nice prépare l’arrivée des eaux usées de la rive droite du Var et un projet de traitement des…</description>
-    <media:content url="https://echodesanges.fr/img/couvertures/2026-11-06-grasse-nice-malaussene-terres-polluees-eaux-usees-et-dechets.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
