@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/events/2026/12/09/hebdo-evenementiel/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T08:00:00+01:00</news:publication_date>
+      <news:title>The week in events: the key stories, 3 to 9 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/evenementiel/2026/12/09/hebdo-evenementiel/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-09T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine de l’événementiel en 7 sujets, du 3 au 9 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/finance/2026/12/08/hebdo-finance/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,38 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-08T08:00:00+01:00</news:publication_date>
       <news:title>Finance : ce qu’il faut retenir de la semaine du 2 au 8 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/sorties/2026/12/07/agenda-semaine/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:00:00+01:00</news:publication_date>
-      <news:title>L’agenda de la semaine sur la Côte d’Azur, du 7 au 13 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/going-out/2026/12/07/agenda-semaine/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:00:00+01:00</news:publication_date>
-      <news:title>What’s on this week on the French Riviera, 7 to 13 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/business/2026/12/07/hebdo-economie/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:00:00+01:00</news:publication_date>
-      <news:title>Business: what mattered this week, 1 to 7 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/economie/2026/12/07/hebdo-economie/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:00:00+01:00</news:publication_date>
-      <news:title>Économie : ce qu’il faut retenir de la semaine du 1er au 7 décembre</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 01:51:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 19:11:51 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de l’événementiel en 7 sujets, du 3 au 9 décembre</title>
+    <link>https://echodesanges.fr/evenementiel/2026/12/09/hebdo-evenementiel/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/evenementiel/2026/12/09/hebdo-evenementiel/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Événementiel</category>
+    <description>8 informations publiées par 5 médias en sept jours. Au programme : « CMA Media s’offre le Salon du Made in France et accélère dans l’événementiel », « Le…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-09-hebdo-evenementiel.jpg" medium="image"/>
+  </item>
   <item>
     <title>Finance : ce qu’il faut retenir de la semaine du 2 au 8 décembre</title>
     <link>https://echodesanges.fr/finance/2026/12/08/hebdo-finance/</link>
@@ -448,15 +457,6 @@
     <category>Sport</category>
     <description>Le rallye de Contes fête sa 50e édition, les rugbymen niçois se déplacent à Narbonne et les handballeuses jouent un derby décisif à Toulon. L’OGC Nice…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/rallye-du-haut-pays-nicois-nissa-rugby-handball-un-week-end-.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Le sociologue Jean-Claude Passeron, enfant d’Ascros et coauteur des « Héritiers », est mort à 96 ans</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/le-sociologue-jean-claude-passeron-enfant-d-ascros-et-coaute/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/le-sociologue-jean-claude-passeron-enfant-d-ascros-et-coaute/</guid>
-    <pubDate>Fri, 06 Nov 2026 11:20:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>Originaire de l’arrière-pays niçois, le philosophe et sociologue avait signé avec Pierre Bourdieu, en 1964, l’un des livres les plus marquants de la…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/le-sociologue-jean-claude-passeron-enfant-d-ascros-et-coaute.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
