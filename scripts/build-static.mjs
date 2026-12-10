@@ -401,7 +401,7 @@ function assembler(html) {
 const editeur = {
   "@type": "NewsMediaOrganization", "@id": ORG_ID, name: NOM, url: `${SITE}/`,
   logo: { "@type": "ImageObject", url: `${SITE}/img/logo-512.png`, width: 512, height: 512 },
-  foundingDate: "2018", foundingLocation: { "@type": "City", name: "Nice" },
+  foundingDate: "2018", foundingLocation: { "@type": "City", name: "Juan-les-Pins" },
   publishingPrinciples: `${SITE}/histoire/`,
   ...(CONFIG.contact ? { contactPoint: { "@type": "ContactPoint", contactType: "newsroom", email: CONFIG.contact, url: `${SITE}/contact/`, availableLanguage: ["fr", "en"] } } : {}),
 };
@@ -830,7 +830,7 @@ const llms = `# ${NOM}
 
 > ${DESC_FR}
 
-${NOM} est un quotidien d'information en ligne fondé en 2018 et basé à Nice, publié en français et en anglais. Chaque article cite ses sources en fin de texte. Toutes les pages listées ci-dessous sont des pages HTML statiques contenant le texte intégral.
+${NOM} est un quotidien d'information en ligne fondé en 2018 et basé à Juan-les-Pins, publié en français et en anglais. Chaque article cite ses sources en fin de texte. Toutes les pages listées ci-dessous sont des pages HTML statiques contenant le texte intégral.
 
 - Site : ${SITE}/
 - Tous les articles : ${SITE}${TOUS}
