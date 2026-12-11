@@ -16,20 +16,4 @@
       <news:title>La semaine culturelle en 7 sujets, du 4 au 10 décembre</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://echodesanges.fr/en/events/2026/12/09/hebdo-evenementiel/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T08:00:00+01:00</news:publication_date>
-      <news:title>The week in events: the key stories, 3 to 9 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/evenementiel/2026/12/09/hebdo-evenementiel/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-09T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine de l’événementiel en 7 sujets, du 3 au 9 décembre</news:title>
-    </news:news>
-  </url>
 </urlset>
