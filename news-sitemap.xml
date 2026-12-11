@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/going-out/2026/12/11/hebdo-sorties/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T08:00:00+01:00</news:publication_date>
+      <news:title>The week in going out: the key stories, 5 to 11 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/sorties/2026/12/11/hebdo-sorties/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-11T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine des sorties en 7 sujets, du 5 au 11 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/culture/2026/12/10/hebdo-culture/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>

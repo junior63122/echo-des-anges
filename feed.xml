@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 11 Dec 2026 08:04:24 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 22:06:00 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine des sorties en 7 sujets, du 5 au 11 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/11/hebdo-sorties/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/11/hebdo-sorties/</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>22 informations publiées par 11 médias en sept jours. Au programme : « Que faire ce week-end du 11 au 13 décembre 2026 sur la Côte d’Azur ? », « La Cage…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-11-hebdo-sorties.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine culturelle en 7 sujets, du 4 au 10 décembre</title>
     <link>https://echodesanges.fr/culture/2026/12/10/hebdo-culture/</link>
@@ -448,15 +457,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>La collecte annuelle des banques alimentaires débute ce vendredi dans les supermarchés. Dans le département, le nombre de bénéficiaires est en hausse.</description>
     <media:content url="https://echodesanges.fr/img/entreprises/banque-alimentaire-la-grande-collecte-demarre-alors-que-les-.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Cannes : un ouvrier grièvement blessé en installant les illuminations de Noël</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/cannes-un-ouvrier-grievement-blesse-en-installant-les-illumi/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/cannes-un-ouvrier-grievement-blesse-en-installant-les-illumi/</guid>
-    <pubDate>Fri, 06 Nov 2026 11:40:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>L’homme, âgé d’une trentaine d’années, a chuté d’une nacelle à une dizaine de mètres de hauteur jeudi soir. Il a été transporté dans un état grave à…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/cannes-un-ouvrier-grievement-blesse-en-installant-les-illumi.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
