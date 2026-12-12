@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sat, 12 Dec 2026 08:13:03 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 20:52:04 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de la tech en 7 sujets, du 6 au 12 décembre</title>
+    <link>https://echodesanges.fr/tech/2026/12/12/hebdo-tech/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/12/12/hebdo-tech/</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Tech</category>
+    <description>28 informations publiées par 21 médias en sept jours. Au programme : « Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne…</description>
+    <media:content url="https://echodesanges.fr/img/stock/tech-2.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine des sorties en 7 sujets, du 5 au 11 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/11/hebdo-sorties/</link>
@@ -448,15 +457,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>Les premières grosses chutes de neige de la saison ont blanchi les stations des Alpes-Maritimes. Sur le littoral, l’épisode méditerranéen a maintenu la…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/deja-30-centimetres-de-neige-a-isola-2000-a-un-mois-de-l-ouv.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Banque alimentaire : la grande collecte démarre alors que les besoins augmentent dans les Alpes-Maritimes</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/banque-alimentaire-la-grande-collecte-demarre-alors-que-les-/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/banque-alimentaire-la-grande-collecte-demarre-alors-que-les-/</guid>
-    <pubDate>Fri, 06 Nov 2026 11:50:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>La collecte annuelle des banques alimentaires débute ce vendredi dans les supermarchés. Dans le département, le nombre de bénéficiaires est en hausse.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/banque-alimentaire-la-grande-collecte-demarre-alors-que-les-.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
