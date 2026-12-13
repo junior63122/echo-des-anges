@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sun, 13 Dec 2026 06:25:29 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 20:02:14 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sport : ce qu’il faut retenir de la semaine du 7 au 13 décembre</title>
+    <link>https://echodesanges.fr/sport/2026/12/13/hebdo-sport/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sport/2026/12/13/hebdo-sport/</guid>
+    <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sport</category>
+    <description>57 informations publiées par 25 médias en sept jours. Au programme : « Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille…</description>
+    <media:content url="https://echodesanges.fr/img/stock/sport-azur-2.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine de la tech en 7 sujets, du 6 au 12 décembre</title>
     <link>https://echodesanges.fr/tech/2026/12/12/hebdo-tech/</link>
@@ -448,15 +457,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>La mobilisation contre la vie chère ne faiblit pas sur la Côte d’Azur. Salariés, retraités, étudiants et lycéens ont défilé jeudi à Nice et à Cannes ; un…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/vie-chere-apres-les-5-000-manifestants-de-jeudi-les-syndicat.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Déjà 30 centimètres de neige à Isola 2000, à un mois de l’ouverture</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/deja-30-centimetres-de-neige-a-isola-2000-a-un-mois-de-l-ouv/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/deja-30-centimetres-de-neige-a-isola-2000-a-un-mois-de-l-ouv/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>Les premières grosses chutes de neige de la saison ont blanchi les stations des Alpes-Maritimes. Sur le littoral, l’épisode méditerranéen a maintenu la…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/deja-30-centimetres-de-neige-a-isola-2000-a-un-mois-de-l-ouv.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
