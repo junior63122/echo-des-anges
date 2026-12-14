@@ -1,348 +1,787 @@
 [
   {
-    "id": "2026-12-13-en-hebdo-sport",
-    "lang": "en",
-    "date": "2026-12-13",
-    "section": "Sport",
-    "rubrique": "The week",
-    "emoji": "⚽",
-    "type": "article",
-    "genre": "hebdo",
-    "auteur": "Inès Morel",
-    "titre": "Sport: what mattered this week, 7 to 13 December",
-    "chapo": "15 stories from 9 news outlets over seven days. In this round-up: “Ligue 1 - OGC Nice 1”, “Official | Two OGC Nice employees leave club following racist incident in Marseille” and “PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week”.",
-    "corps": [
-      "From 7 December to 13 December, our newsroom followed the news in sport through reporting by OneFootball, www.nice-premium.com, WhoScored.com, Sports Mole, Yahoo Sports and The Washington Post and others. Here are the stories that marked the week.",
-      "Leading the week, “Ligue 1 - OGC Nice 1”, OneFootball reported on Saturday. The story was also covered by www.nice-premium.com, WhoScored.com and Sports Mole.",
-      "Another major story: “Official | Two OGC Nice employees leave club following racist incident in Marseille”, Yahoo Sports reported on Tuesday. The story was also covered by The Washington Post.",
-      "Elsewhere, “PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week”, Get French Football News reported on Saturday.",
-      "Meanwhile, “How to get Monaco vs Nice tickets: ligue 1 prices, fixture information, last-minute sales & more”, Goal.com reported on Saturday.",
-      "Also this week, “Lens predicted XI v OGC Nice: Jhoanner Chavez out, Jean-Clair Todibo to start”, Yahoo Sports reported on Saturday.",
-      "Worth noting, “RC Celta - OGC Nice Related Matches: Live Football Updates”, TNT Sports reported on Friday.",
-      "Finally, “OGC Nice – RC Lens: to get their heads back on straight”, www.nice-premium.com reported on Friday.",
-      "This weekly press review is compiled from articles by the outlets cited: their headlines and excerpts are quoted, and the full articles are available through the links at the end of the page."
-    ],
-    "sources": [
-      "OneFootball",
-      "www.nice-premium.com",
-      "WhoScored.com",
-      "Sports Mole",
-      "Yahoo Sports",
-      "The Washington Post",
-      "Get French Football News",
-      "Goal.com",
-      "TNT Sports"
-    ],
+    "id": "2026-12-14-actu-business",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Business",
+    "rubrique": "Business",
+    "emoji": "💼",
+    "type": "revue",
+    "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi",
+    "chapo": "Entreprises, emploi, stratégie : l’essentiel de l’actualité économique. Le point du 14 décembre.",
+    "corps": [],
     "liens": [
       {
-        "titre": "Ligue 1 - OGC Nice 1",
-        "source": "OneFootball",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50NGl3dzlYdHR3dmdYNlpLc1Q5RE5mZ1hJdl8xcGlpNVRrU0pSLS1Bbkt6OU9FVS1IUE5uMC1ORk9TanVHdENqSmhIdmtIdXhKaE1HalZ5a21zbzhMcDF3c3lhazBWT1hYNXJ4N1l4VFZuSjFIcklleQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T21:53:11.000Z"
+        "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-%5Beconomie%5D",
+        "resume": "Deux motions de la gauche, déposées en réponse à l'utilisation de l'article 49.3 sur le volet \"recettes\" du budget de la Sécurité sociale, seront examinées dès 9 heures à l'Assemblée nationale.",
+        "heure": "2026-12-14T06:09:05.000Z"
       },
       {
-        "titre": "Ligue 1 - OGC Nice 1",
-        "source": "OneFootball",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IQ3dBYVJBdnZJVlFTUUt4am1jRm5uNWlsMTg5NmtvcXAwMU95WUl5U3Z2cjZ5X3NhOGtEeFFSUzVvZ1BqV0drdHFNa0NqT25keF8wbGllWHpQY2xKMmdCeXlKanhtcjlSVlRPMWhwVW1rVGQyT2pKVkpB?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T21:50:11.000Z"
+        "titre": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+        "resume": "Equipés de puces d’entrée ou de milieu de gamme, des dizaines de centres de données construits par des villes ou des provinces sont incapables de suivre l’évolution des grands modèles d’IA. D’autres projets sont annulés, faute de financements.",
+        "heure": "2026-12-14T06:00:23.000Z"
       },
       {
-        "titre": "Ligue 1: facing Lens, OGC Nice slips up again!",
-        "source": "www.nice-premium.com",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTFpqU1o5cEZ1d1EtMFpEdEhTbFp1UmN0NkxaZFJYSkdlRlpucDV6ZGRxZEtUVGE0RFUtM09GYnVTQmMxV3lDYVdwSHczMldOeUNlLVQxSHdtUmR6bjZoMVpkSFBxX0tCWlowa1BVelRMVk0wTWJtR1JOeUIxZw?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T21:45:39.000Z"
+        "titre": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
+        "resume": "Lundi 14 décembre, trois commissions du Parlement européen doivent se prononcer sur ce texte stratégique pour l’industrie européenne. Pensé pour faire face aux concurrences américaine et chinoise, il instaure une préférence européenne sur plusieurs secteurs qui inquiète Rabat et Tunis. Les deux pays maghrébins ont fait de l’exportation de pièces automobiles une spécialité.",
+        "heure": "2026-12-14T06:00:15.000Z"
       },
       {
-        "titre": "Nice vs Lens Confirmed Lineups",
-        "source": "WhoScored.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0ozU3BIdWlMTGpmV0hlbkNYcmNoTE1uM1d1dy1DZnZua25ra0FzX0FtcDZkS3BFX25GOFNrRmtyME9QU2RfMDlUbGtDN21scmVkaEQ5UnVUdlV2WG5QV0tOZEhrVU5rMXRXdmViQnFOSXFGeXFld0xVU1lFOS0tMWxCcEhyal9NZnhOM2lVVXJHM2ZnU1QxTHNJSFhlUkdPWFhHWk5QeXlGMmEyc0FxWTZuWUUzZw?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T18:49:00.000Z"
-      },
-      {
-        "titre": "Preview: Nice vs Lens",
-        "source": "Sports Mole",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFJrMlAydkd3TVA1UEEzUk9mZktnTU12RE5PNFBsN2NPYk5rd2F3YUROSU1Pak1IanFQQVVXZHN2anp3dHZhWXpSaGxlVFowbHVpT2p1VTdNa0ZNOHN2QldtN0EzeEhXMmVscmh2c0JJRi1oa0tQdmJjZnVPd3gwdnY5bWFyQU5GaG5LS3dQek1oUzFKU1p4LXJudFpZVEF5MUtwYWlrVQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-09T23:41:38.000Z"
-      },
-      {
-        "titre": "Official | Two OGC Nice employees leave club following racist incident in Marseille",
-        "source": "Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZveXJLWDVSZEZ4c2JiYWdLVHI5RF9zZ3pEMlJtWlp2NmJMT0xQNHlEWkZjdWM4YTJMZ3FZWjFSVDdFRktUSHJyRlBYZm5seHNVa1E2TElNbDFQSjBHNGVSMVJMNzVsbXpUR2pFUWh6Z251TVBNMVZkVVBJNmRPUkVoYjZWMk1ZdnNBY3JSdU9IQQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:26:00.000Z"
-      },
-      {
-        "titre": "French league to open disciplinary case over alleged racist remarks by Nice employee at Marseille",
-        "source": "The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd2dTSlFVZTNsdFpqZGRwM2twYmliMDdvZmFwOHJKUkdjSkhzbWM2dk9BOGtnNkhzMVpLeHRnRWptbWRkcXBsdUQyMkQxMFJkNjdVVWxhc2hXU01fcjg5VWI1c3V2ZHFGcnh2eEFza1RJbjEzOWc2MW1QcE1laWgxcEQtVVBQZ09lNmNGZ0VhRGpyN3hTbDVBRkl3YWRsa1dhY2czZHhlV1pzS05DTm1iVkU2cHV4Rmc0QjRqV3RMVkVYZnVuaWhsZWVKRHJLTVI3bTFNLUpPd1NZUDI2d29TXw?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T11:51:39.000Z"
-      },
-      {
-        "titre": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
-        "source": "Get French Football News",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmVxX0FsaWFpMkJPcy1sdWhuWUVPMG9GblBKMl9kSjNFSUxlS21ERzdSV1pTdWVkVXVyb1lLZGxYRmkwUnhRSHRYU1NURnZBa1dXUkRoRXZwOU1TTG1EdmtWaDQ2dFZDaVBucTc5bkZoQjNnblAyUXVPbTMtaFhmTlE1MmNtM19TeXBZWWRBWXBUY0szZVpPa0NQb2dMeEVvR3RDdG82b3RmQUdublZtMFJBYS1ENTctVTZ3dzh3NGhhWkU3bkZ1Um1mQlNuYTVOcVppbVRLdlZiUQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T21:49:07.000Z"
-      },
-      {
-        "titre": "How to get Monaco vs Nice tickets: ligue 1 prices, fixture information, last-minute sales & more",
-        "source": "Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2dpZ0FtaHhpaG9HVkhHVnhvbHh1bk85S2dCcHBjMWVKbXNKdjNTTWlvNjBwazhrVXE3NS1GSkVZa3NCZHJBakpiR3YzUmpBXzNIdk9WWW41RXJBNExwTUh5SjNRY1lMNFdnQWZFS0hrSTNXQ1ZfRThqVEFyemFiOTdBZDlTdlk2Q2pNRnh2OA?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T17:33:58.000Z"
-      },
-      {
-        "titre": "Lens predicted XI v OGC Nice: Jhoanner Chavez out, Jean-Clair Todibo to start",
-        "source": "Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUl6bDV6c2Zub0owejlqenp5YzNlSkNmdkYwWXdVd2VWbUhiZ2RNb2xFR3FCRDNEbElScFNtaXRMclg3dzMtYWJwVF9wYXZxR1dTWjVseC1IWUVYZVhZUWV5Qmt0TnZtajQ5c2wyRVpQTlFDbE9KRmduVUFzYWM4MXdPSmg2Zw?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T09:28:00.000Z"
-      },
-      {
-        "titre": "OGC Nice predicted XI v Lens: Hicham Boudaoui a doubt, Sofiane Diop out",
-        "source": "Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSWhiR0FBeENUaWs2SXYzcEhCT3U0emkyQjJZU0ZFUTNPNFIyaG42RXExbncyQUVIQVNnNklTLVJoME5sOXBPNUVMZ1hRN0dZdFlGUmExV0ZWZi0xY241UjUxR3pKUlhmLUlnM3RUWkxhckxFN2Z0YXc5bnp6azcwc0hDX1A1Zw?oc=5",
-        "resume": "",
-        "heure": "2026-12-12T09:19:00.000Z"
-      },
-      {
-        "titre": "RC Celta - OGC Nice Related Matches: Live Football Updates",
-        "source": "TNT Sports",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3lMbG0tWVA3Q2E4Q2ZQdUVsZndLQ2Q2TTRMS19fVmpiUHZVOUtlVG9LbnFXZ0pZS3kwdGNjTG8zSURvMTE4VWxYZEdONmtiQS15TmNpbVZhaDhPWEYza3V2dFpVcmdJVjVXRUtyM1JvbXltSmJLWXhnLWFtal9QeER1YmM0d0NjMWtvd0JLNnN0aUZZeDBhWUM3eXE4QWFHZDVTNXRiUURsMjZsZEs4bmZCTQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-11T22:24:25.000Z"
-      },
-      {
-        "titre": "RC Lens - OGC Nice Related Videos: Live Football Updates",
-        "source": "TNT Sports",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYS1hemp5OXhtOENGSDY5aHA0S0lfWGs4aWFFVVhHeDNpN3kxVGpVMXNXUm94VXU4U1hobnEtNWJFR3RqTGVxd0RuckxWdU9nLWhZQXpQLTIxSnZiLVBwRElHdHp2bXFRTXhnRWVsNGpuaDI0TWZReU5vWU9lcklyc3g5bnlROXdLQmRrT3kybkdUWVFvaG9fNDVDZ0NYbUNfZlE?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T14:12:49.000Z"
-      },
-      {
-        "titre": "GFC Ajaccio - OGC Nice 2 Live - National 3 - Corse-Méditerranée: Football Scores & Highlights",
-        "source": "TNT Sports",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN0ZDWWdmX0RQekVlOVFjRndmT3h1YXVtRWhfenFkdmRmUVhjQzY2MVBLUndIZENlM3ZabE1PRzMzbk1KeDJSWDYyYUw1bjVzTElOSlhHUWpadU9wQm5nRm1LX3ZuX1JPbWlac3JNbGZrUDg5MW9JQUhOUEpJbEI4blItLXpaNzBTVlE2djVGNTc1eUZTcFAxZnFxNnYtQkx6WXc0S1NmUGZKVmhwMUZBMmYtWnBJY252VW9VazJB?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:13:27.000Z"
-      },
-      {
-        "titre": "OGC Nice – RC Lens: to get their heads back on straight",
-        "source": "www.nice-premium.com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGJLNkZTNE9uaVkzdFlRTXo2dEJ6ck1ldEdmR1U2QnRiUzd6QThwUFo1bXVQcXFBNkhNTnBuclpXYzZJb0E0Wk5BaDl6TWZ5RmFRVVFzNXAzeGRoMjBzN1RPWGdYX1FacHdwN3hCVUswVVBKMU5YU1lvUjlxMEo5WXBoOEV5WTFCQlE?oc=5",
-        "resume": "",
-        "heure": "2026-12-11T17:12:00.000Z"
+        "titre": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-%5Beconomie%5D",
+        "resume": "Le président américain, Donald Trump, accueille cette réunion des vingt plus grandes puissances mondiales dans son golf de Doral, en Floride, pour des discussions sur les grands enjeux du moment, lundi et mardi.",
+        "heure": "2026-12-14T05:04:16.000Z"
       }
     ],
-    "redige": true,
-    "chemin": "/en/sport/2026/12/13/hebdo-sport/"
-  },
-  {
-    "id": "2026-12-13-hebdo-sport",
-    "lang": "fr",
-    "date": "2026-12-13",
-    "section": "Sport",
-    "rubrique": "La semaine",
-    "emoji": "⚽",
-    "type": "article",
-    "genre": "hebdo",
-    "auteur": "Inès Morel",
-    "titre": "Sport : ce qu’il faut retenir de la semaine du 7 au 13 décembre",
-    "chapo": "57 informations publiées par 25 médias en sept jours. Au programme : « Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis », « Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme » et « L’ancien capitaine de l’équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans ».",
-    "corps": [
-      "Du 7 décembre au 13 décembre, la rédaction a suivi l’actualité sportive à travers les publications de franceinfo, Le Monde, La Provence, Ouest-France, Le Monde.fr et RTL notamment. Voici les sujets qui ont marqué la semaine, du plus suivi au plus singulier.",
-      "À la une de la semaine, « Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis », titrait franceinfo mardi. Le média précise : « Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l’OGC Nice, tenir des propos tels que \"Ça pue\" ou \"Ça sent le sarrasin\", avant le match qui a opposé Marseille et Nice, dimanche. » Le sujet a également été traité par La Provence, Ouest-France, Le Monde, Le Monde.fr, RTL, ici.fr, L’Équipe, Foot Mercato, Nice-Matin, Orange Actualités, Jean-Marc Morandini, France 3 Régions, Libération, MSN et Le Figaro.",
-      "Autre sujet marquant, « Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme », titrait franceinfo mercredi. Extrait : « Sur ICI Provence, Dominique Sopo s’inquiète de la banalisation de la parole raciste après la condamnation des deux membres de la délégation de l’OGC Nice qui ont tenu des propos racistes au stade Vélodrome. » Le sujet a également été traité par Football Club de Marseille, Foot Mercato, L’Équipe, Onze Mondial, Nice Premium, Nice-Matin, Le Monde et Le Monde.fr.",
-      "Dans un autre registre, « L’ancien capitaine de l’équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans », titrait franceinfo vendredi. On peut y lire : « Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d’une riche carrière. » Le sujet a également été traité par France 3 Régions, L’Équipe, Le Monde, Nice-Matin et MadeInFoot.",
-      "Par ailleurs, « « J’ai adoré la vie à Nice » : Renato Civelli retrace ses meilleurs souvenirs de son époque OGC Nice avant de retrouver les supporters face à Lens », titrait Nice-Matin vendredi. Le sujet a également été traité par Orange Actualités et OGC Nice.",
-      "Toujours cette semaine, « Propos racistes en marge d’OM-OGC Nice : Thomas Portes réagit à la condamnation des deux niçois », titrait BFM jeudi. Le sujet a également été traité par Le Figaro et MadeInMarseillais.",
-      "À noter également, « OGC Nice-RC Lens : Solidaires (1-2) », titrait RC Lens samedi. Le sujet a également été traité par OGC Nice.",
-      "Enfin, « Nice-Lens: semaine parfaite pour les Sang et Or qui retrouvent la victoire en Ligue 1 », titrait RMC Sport samedi. Le sujet a également été traité par MadeInFoot.",
-      "Cette revue de presse hebdomadaire est établie à partir des articles des médias cités : leurs titres et extraits sont reproduits entre guillemets, et les articles complets sont accessibles par les liens en fin de page."
-    ],
+    "auteur": "Camille Rostand",
     "sources": [
       "franceinfo",
-      "Le Monde",
-      "La Provence",
-      "Ouest-France",
-      "Le Monde.fr",
-      "RTL",
-      "ici.fr",
-      "L'Équipe",
-      "Foot Mercato",
-      "Nice-Matin",
-      "Orange Actualités",
-      "Jean-Marc Morandini",
-      "France 3 Régions",
-      "Libération",
-      "MSN",
-      "Le Figaro",
-      "Football Club de Marseille",
-      "Onze Mondial",
-      "Nice Premium",
-      "MadeInFoot",
-      "OGC Nice",
-      "BFM",
-      "MadeInMarseillais",
-      "RC Lens",
-      "RMC Sport"
+      "Le Monde"
     ],
+    "chemin": "/economie/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-culture",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Culture",
+    "rubrique": "Culture",
+    "emoji": "🎭",
+    "type": "revue",
+    "titre": "Barbara Carlotti et Clarika ressuscitent une chanson féministe d’Agnès Varda",
+    "chapo": "Expositions, musées, théâtre, cinéma et musique : la vie culturelle, de la Côte d’Azur au reste du monde. Le point du 14 décembre.",
+    "corps": [],
     "liens": [
       {
-        "titre": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
+        "titre": "Barbara Carlotti et Clarika ressuscitent une chanson féministe d'Agnès Varda",
         "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/societe/racisme/l-ogc-nice-se-separe-des-deux-personnes-ayant-tenu-des-propos-racistes-au-stade-velodrome_8319840.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"Ça pue\" ou \"Ça sent le sarrasin\", avant le match qui a opposé Marseille et Nice, dimanche. Ils ont aussi été sanctionnés par le club de football.",
-        "heure": "2026-12-08T15:02:33.000Z"
+        "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/barbara-carlotti-et-clarika-ressuscitent-une-chanson-feministe-d-agnes-varda_8282966.html#xtor=RSS-3-%5Bculture%5D",
+        "resume": "Les deux chanteuses ont enregistré \"Je vous salue les Marie\", enregistré par Valérie Mairesse en 1977 pour le film \"L'une chante, l'autre pas\".",
+        "heure": "2026-12-13T16:35:02.000Z"
       },
       {
-        "titre": "Ligue 1 : l’OGC Nice annonce se séparer des deux personnes ayant tenu des propos racistes lors du match contre Marseille",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/football/article/2026/12/08/ligue-1-l-ogc-nice-annonce-se-separer-des-deux-personnes-ayant-tenu-des-propos-racistes-lors-du-match-contre-marseille_6819466_1616938.html",
-        "resume": "Les deux hommes, toujours retenus à Marseille, ont, selon le parquet, accepté le principe d’une comparution sur reconnaissance préalable de culpabilité.",
-        "heure": "2026-12-08T11:27:03.000Z"
-      },
-      {
-        "titre": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice",
+        "titre": "Les dix immanquables polars et thrillers étrangers 2026 à (s')offrir",
         "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
-        "heure": "2026-12-07T20:35:12.000Z"
+        "url": "https://www.franceinfo.fr/culture/livres/les-dix-immanquables-polars-et-thrillers-etrangers-2026-a-s-offrir_8320038.html#xtor=RSS-3-%5Bculture%5D",
+        "resume": "De \"Le Temps des bêtes féroces\" de Victor del Arbol à \"Ambar\" de Nicolas Ferraro, en passant par \"Avant que tombe la nuit\" d'Eva Bjorg Aegisdottir et \"La Fin du voyage\" d'Arnaldur Indridason, voici notre sélection de romans noirs pour bien frissonner en décembre.",
+        "heure": "2026-12-13T16:05:05.000Z"
       },
       {
-        "titre": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/sport/article/2026/12/07/deux-salaries-de-l-ogc-nice-places-en-garde-a-vue-pour-des-propos-racistes-en-marge-du-match-contre-l-om_6819152_3242.html",
-        "resume": "Une enquête pour « injures publiques et provocation à la haine dans une enceinte sportive » a été ouverte, lundi 7 décembre, au lendemain d’une rencontre au Stade-Vélodrome, avant laquelle Frédéric Braquet, référent supporteur, et Patrick Vallauri, vacataire du service de sécurité, s’étaient filmés en train de tenir des propos racistes.",
-        "heure": "2026-12-07T17:45:46.000Z"
-      },
-      {
-        "titre": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
-        "heure": "2026-12-07T16:21:38.000Z"
-      },
-      {
-        "titre": "OM-Nice : deux hommes en garde à vue pour des propos racistes tenus avant la rencontre",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/foot/om-nice-deux-hommes-en-garde-a-vue-pour-des-propos-racistes-tenus-avant-la-rencontre_8318424.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Deux hommes ont été filmés en train de tenir des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre, avant le match de football entre l'Olympique de Marseille et l'OGC Nice. L'un d'eux est salarié du club niçois. Ils ont été placés en garde à vue.",
-        "heure": "2026-12-07T14:10:44.000Z"
-      },
-      {
-        "titre": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
-        "heure": "2026-12-07T12:15:32.000Z"
-      },
-      {
-        "titre": "On refait la semaine à Marseille : la palme d’or de la honte pour les racistes de l’OGC-Nice",
-        "source": "La Provence",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQUR3VXVlSTA5cDJWM1l3Mlc5eXZxYjFoUm5oTmJ1Y3h4SUtSdjNvcERMakFqRXV4T3IzaHMwaGxfbGEtLUo1ZXo1emlDbDczbTVTRTJSbHNQY3NRRVFTZFB1amlHLVF3ZlUyVlJwZU1fblY5aFFqdURXLVhyendwaV93NGo3cHZDN2pSWVV0b0tnQlc2cGtXb1V6QWxodlo0alRERU1sZ3AyU1FQLXpYTnZKekZVTTlkeEdBZ0UyZy1SaVNpWWZIY3pTSzJuSmtWS3FFN3VqeHJ0eXV5NUc1SjBjMmM?oc=5",
+        "titre": "\"Quiz des Régions, qui sera la meilleure ?\": France 3 va lancer un nouveau jeu de culture générale et de patrimoine avec Stéphane Bern",
+        "source": "Ozap",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQVZIcDk4ZDdkS2htRm94czZZMS1XZHRaWEdxMVNoTndxSWxPVG9EbTRmRm5rV0VCemlWbE9OWnZFOFpYeVZGcjlnRGdkVDdWNzVOd0tiVXpJRDh0YTU3RWhJclZLVFE2cjgwdGI4QTRHTnR0N2lUWEVEQmJfNDJORWZPSHhndW5CaC1wM3hndG94RW0wOGtZdUgtbWg5TDdocXBtZklXMFpSbk5FaHJTLWNhZ3NQbFIzV1BJUjdBWGxJM0Rsak8tWklTWEMxOERHZVBhQlNhTjU2YXNFRFVvVzRJS3Qtd1V1THJTSnhnSllvRUE?oc=5",
         "resume": "",
-        "heure": "2026-12-13T06:18:58.000Z"
+        "heure": "2026-12-13T15:16:00.000Z"
       },
       {
-        "titre": "OM - OGC Nice. Une peine de prison avec sursis pour les deux personnes ayant tenu des propos à caractère raciste au Vélodrome",
-        "source": "Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQldkZHVHWmcwUUVLNU91V3Rmd1JHdlQ4UFpXNFVWWlAwbnZLUzdOdmNqZm5aeVJvUDl0YVJXaHhLRGVTb1FXanRHdzFhN2JKanNTZE1WWS1BbkdJekJhSk1zTGtmbVQzajlKdVlLWWZPS3dsRlpIYmxWTW5pd3BIb1REU3NRdmZ0QTB1LTJwc3R1cW5RRmIzdnJmck5RSnpHWm5SaTBpLThoSFRqdUtOOXVwdXJFcWNGRERoYTFYTzF1cVpUMG82V0o2ZHNCbnNWX3B3WEpSTkxvTnFMMzFkRFRXNzR6ZXJOZm10Yl9TRDRMc2xka2FEenduQ2g0clQtVzJXR2tiWGFfUjE1M2NkMG9rejJGRzRZR3pucGpyalNfa2ZVUnJYekNRVU5odW5QbmNaaC13?oc=5",
+        "titre": "Rima Abdul Malak : « L'information est à la base de tout »",
+        "source": "Gomet",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XM3hFN1BZeWQyX1FDNnNqVEU1eGZYMTZLMmM5ZnNJTHowWmhnZjV5cGdHbXdLR0czcW5pNzM2UVFnRW1ITmVRVk84bVd0VF9VWnBBUkpXVnhPQW5zSDczRVFGZ0NZVTZtSl9YQWQtY1BXZXRTcjFuV0dHYmg?oc=5",
         "resume": "",
-        "heure": "2026-12-08T14:19:40.000Z"
-      },
-      {
-        "titre": "Ligue 1 : l’OGC Nice annonce se séparer des deux personnes ayant tenu des propos racistes lors du match contre Marseille",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX2d2b2pkV0VJYk8xdDJCamRjNVJjZFEtQ3VaUjI5ay00aS1Pc3hoMmtMNFZ3d1JjdmdtTzBheW9uRzVNaG4ydFYxczRicVQtVzhzcEFHYnl2MnVvZUhzaXJxNE5OX3FBNDMwREM3STh3QVBrNFM2RnktVVQwMzNGUGQtLTdQaHRmaGtiaDlBaGNxUHcxM25zUlVGa1VpeGx6N0FjT2dlaVU4UTZkVUdmTTctX2g0WFdqNGZKNGliQndaMGVpQXl1NnZMdkFmeTZVUzlodi0zd2tQdjRiNU9tYXcxWVA4RHYwQU1wc0Y0dHBjRVRub2M1dk9saGZDUXp6MHR5bGd5N04yb1B2VkJBOXJaWnA5Um56MFE?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T11:27:03.000Z"
-      },
-      {
-        "titre": "\"Ça sent le sarrasin\" : le club de Nice se sépare des deux personnes ayant tenu des propos racistes au stade Vélodrome",
-        "source": "RTL",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbDJDaUJTNEd1Rk03RnhfcHR4aHdfNDdHMWdMakJUc0pNQWdvRHdqR1dVb09OWkRGanp3NEpVeXpmSU81cWlRN0JUaE82ZkRNUjlLdVNfM196dEU3R0wwb2FvcVRoTzJKX3lxcHk2S0xrdU41MVQ1SXdRdlItTUp4bHdVSmY1N01rVHkwWXVvaWtxTTdtV0h1SEN6N3dvdXo4OGJXWjJCd045UjRGVDktcnh5WE8zb21PQWNic0RpaUVGSVF5WERGOWV0aGFXMHYzTWxIS0s1c29PZUpzYkhQaThLUDB3WmliRjd0ZWx4UUg?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T11:15:47.000Z"
-      },
-      {
-        "titre": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
-        "source": "franceinfo",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:42:43.000Z"
-      },
-      {
-        "titre": "Ligue 1. L’OGC Nice se sépare de ses deux salariés ayant tenu des propos à caractère raciste au Vélodrome",
-        "source": "Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPY2s0YlhPQTg2cDE4SUFLTEhzNmd0MXdQOFhwcHhHeXQzTUx2TW1iTHUwNW40NDI1SXd2cWFSV05HLU5oR2M0WDdvQ1pDQWU1TFRWMVh3cTFPLVFuRWZUZF9DOXJ4LTd2Z01MWU5zUnJuQ1pEV0NzWHNFX2x6OXJFX3JON0JjVVhsZ2ZpV2J2RzlXNVFrNjJjd2tEeXQ2OHFxaTlWRXVuM3pjanNMZ0hYekEzQzRXNXpqdUJoRER3UTJySFViSkFJcUtNVzdSOE5wUEFXbnpSeDZCdnZMUWZGeGpIS0pYTzY3Mk9EQUMtTll0aFNpT0pMTjg3dHdWSlkwSVFzT0lfT0R3N3c1TGctUF9vRkVlQjBQczU4Zg?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:39:02.000Z"
-      },
-      {
-        "titre": "Propos racistes à Marseille : l'OGC Nice écarte les deux mis en cause",
-        "source": "ici.fr",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbllGaDlsVTc1VDlCWjZGdUVDM1lhdnIzOGZwTl94SzY4WXpLc3NmUTNHOTVLWERzTEI5eWlFNXpDTVZEU0pnTEpoZTd4b3E4TjE4SjBocmhvQjJXM1VkVmQ0Y2J2NnhXZEN3YTVfSm10VXp4bXZtRXpFMVphb3lDSDEyaWJfNjhNanNhRnJhQlZvbEEzaVo0ZjYxZDh5amZHLUJnMkg4czZoekZFNkdYbzhtdFZxMGRNZ3loVzdnc3JmcHExTjV4NnNfanFnVWhhVFlpRDJ0ZUtvUG80dFE?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:10:04.000Z"
-      },
-      {
-        "titre": "Les deux auteurs de propos racistes au Vélodrome ne font plus partie de l'organisation de l'OGC Nice",
-        "source": "L'Équipe",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnhuNlJ1cUR0M1BqOC12VUN3OUQxUXp6SXl4ang1T2I2a28yNTQ3VDRrX3BhOWkwN0dZUy1oSHduUFluMVRyVGdiQXFOUkpjNnRjUXJMMFBQNXBMM1pxZkg5aU5sWHNNbG55cDNhbzU4akdjQkZ1VmZHMEZYbnJpYndmOHJHak1pbG9wdk1rSGpGc3VLdXdaOHZnUXg4bVNGNncyV2RGWXVPRFpUY3J6VC03Y1pmT2RNRE80UzZ6eTZtWnBLRUZNU2dJM1dyRnFxLXFfNk5ZQVFSSkVKa3J5WEJUUm9yZw?oc=5",
-        "resume": "",
-        "heure": "2026-12-08T10:07:25.000Z"
-      },
-      {
-        "titre": "OM-Nice : la défense complètement lunaire des deux hommes de la vidéo raciste",
-        "source": "Foot Mercato",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ212M0xwVEEzbG4xeDJNSzZ6TDBDLTkzQ2VaTWFtLUxDTmFNVlQyUGpTOUpoRWdyRE9YRzlWck9ueE1KcWQ3QldSeXFWYWVteFk3Q0VBVGVielFDWVp2U3JUWk9zZmJ5b3NDTHlMSXpCb1NLUWJ2NDJDcVFaLWZHZFJaRmVWN3pRd1gxUjN0MlJ6QUFuOVhfdmIweWtqUjFFLTZqbzRRcFBSVVNnWnBnbzlseVhSS1l6ZzQxZURxMjZtUQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T18:41:50.000Z"
-      },
-      {
-        "titre": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2Vjd3RaQk1zZ0E5S2p0YjB1dXNBTkpfT1JmWGJvVHNKdWM1RHFfd1FyaG9pVlFPejR0a1BHX04zd0lLLVlSaGV4aHVRb0NWRi1YX0NBLWc0TFZLajkxOW5WYTRBSjA2c01qelhfZUhUQVBXZjk1Z1plSE9aemFMU09NcVhobGY2eGRTSWJQMVVqZTRiY0ZvTllIOUFFVFVHQTRPSXRhTUQ5d0NjcE1ScUt4WWtGekdqTnU5bjhVM0sycllnWmJ3alFIalRFNlNDMURnQjRmWUgwZW5DSWV0ZmNKdXRNbFJ5ellTVURvbG41T2NPYk15QkJYamhSOVk?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T17:45:46.000Z"
-      },
-      {
-        "titre": "Qui est Frédéric Braquet, le salarié de l’OGC Nice placé en garde à vue pour des propos racistes en marge d’OM",
-        "source": "Nice-Matin",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVA3NVRYaU5rQnJLRXdyLXVSakVuQlZ1OXdzcFdERm56VTNQUTlXeFZEWlJmMS1falpteENoelhCOFBuTS10N2NtV3I3VmhCYjhuU0pjTzNZSU1sMko2aWI5QzZCd2J6UW54S0RGbVFTcDZMdUxNTDF1ZEpDTER4Vmh3SHJQNkZtSG1XOGo0ZUY3cWN0a2dIQW1RYS1VQWZMelRzUndJb3kzNi1RbXAtR05hajU0ZXE3M282TTR1c0NoYmlIbFZBaTdyYmNTQndVVTd6MjhfRE13Q1U0c3hLLTg2SWhSX0lwSTR2ODd3?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T15:22:12.000Z"
-      },
-      {
-        "titre": "\"Ça pue vraiment ici, ça sent le sarrasin\" : les auteurs des propos racistes lors d'OM-Nice voient leur garde à vue prolongée",
-        "source": "La Provence",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRVpuQkR0blNzNjVZRmxvZHFRUDA2S3djMl9BR095LVY4M2o3cDM2MUw2TWtjVWU1QVpCX0dQNTRZbVItS29HVFhCVEN3bUdMSE82ekIwRHl4d19IeGJrRDVVSVVzUGI3NGI3cjNqUlc5VWVZc0NXdDlzWnlYZnFIS0pmX3BTaFFsNkVWTUd6dVFhZk1BZTBDNDRCVXFuYjJWM0pHWHRsWld6X0VUMDhRRWw4bi00dm92cldzTVF0VGlSenFoQ3VhLXRERHVnRE50TFBla2czREF3akVmX3BibW1iWHlPQQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T12:27:38.000Z"
-      },
-      {
-        "titre": "Deux hommes arrêtés après la diffusion d'une vidéo raciste en marge du match OM-Nice",
-        "source": "Orange Actualités",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbi1kQXhqaTRxVXhwVEFpMDI1V1hQS0dPc0x3RnRJMUNJQXQxaVZJQVV0VG5NVTc0R2NlX2F6bFlZMEpSanh0Tkt0Tjd4WW8wbmJnTlZmSURwSkJfbTM4czc4TTlXbm5MRTZWYlhraGxMVUtlNndsb1hGZzhMelNYX3hZcTZXYmFEOExrME1GMThnbXRXWFhoR3B2Nm02VW1MOUlTVEFhYzQ0YzA2RHNOTWttejFOV2dDWUdJS0pNZ18yaG9JWHJpQlEwaE91Z0IxdDRnOWpDcjhDZ0lJSWxyQWRneVItYnBLZzVsYQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-07T12:26:45.000Z"
+        "heure": "2026-12-12T18:49:45.000Z"
       }
     ],
-    "redige": true,
-    "imageCommons": [
-      "Nice stade",
-      "Marseille stade",
-      "Nice",
-      "Marseille"
+    "auteur": "Clara Venturini",
+    "sources": [
+      "franceinfo",
+      "Ozap",
+      "Gomet"
     ],
-    "chemin": "/sport/2026/12/13/hebdo-sport/"
+    "chemin": "/culture/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-evenementiel",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Événementiel",
+    "rubrique": "Événementiel",
+    "emoji": "🎪",
+    "type": "revue",
+    "titre": "Nos albums coups de cœur : Olivier Rocabois, Skepta, Myriam Barbaux-Cohen, Don Cherry…",
+    "chapo": "Salons, festivals, concerts, grands rendez-vous : l’actualité de l’événementiel. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Nos albums coups de cœur : Olivier Rocabois, Skepta, Myriam Barbaux-Cohen, Don Cherry…",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/culture/article/2026/12/14/nos-albums-coups-de-c-ur-olivier-rocabois-skepta-myriam-barbaux-cohen-don-cherry_6821467_3246.html",
+        "resume": "Le lundi, le service Culture du « Monde » propose aux lecteurs de La Matinale ses choix en matière de musique. Aujourd’hui, notamment, un artiste breton qui rappelle le David Bowie période crooner.",
+        "heure": "2026-12-14T03:30:05.000Z"
+      },
+      {
+        "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’Homme qui valait 3 milliards », est mort",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+        "resume": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’Homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le samedi 12 décembre à l’âge de 87 ans.",
+        "heure": "2026-12-13T14:04:16.000Z"
+      }
+    ],
+    "auteur": "Léa Fontaine",
+    "sources": [
+      "Le Monde"
+    ],
+    "chemin": "/evenementiel/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-finance",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Finance",
+    "rubrique": "Finance",
+    "emoji": "📈",
+    "type": "revue",
+    "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+    "chapo": "Bourse, marchés, taux, crypto et argent au quotidien : ce qui a bougé. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
+        "resume": "Dans le pays scandinave, la direction des impôts permet aux contribuables de consulter les informations fiscales de 500 de leurs concitoyens chaque mois, pendant que les médias s’amusent à faire des classements des plus fortunés du royaume.",
+        "heure": "2026-12-14T05:15:08.000Z"
+      },
+      {
+        "titre": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/14/se-preoccuper-du-patrimoine-des-enfants-des-leur-naissance-traduit-les-doutes-de-nos-societes-sur-leur-capacite-a-assurer-la-prosperite-des-generations-futures_6821516_3232.html",
+        "resume": "Doter chaque enfant de leur pays d’un petit capital, c’est la proposition de Donald Trump, Giorgia Meloni, ou, en France, du candidat à la présidentielle Gabriel Attal. Mais la modicité des sommes en jeu contraste avec l’ampleur des questions soulevées par ces initiatives : retraites, rémunération du travail à l’ère de l’IA, répartition des patrimoines, explique, dans sa chronique, Stéphane Lauer, éditorialiste au « Monde ».",
+        "heure": "2026-12-14T05:10:03.000Z"
+      }
+    ],
+    "auteur": "Hugo Marchetti",
+    "sources": [
+      "Le Monde"
+    ],
+    "chemin": "/finance/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-monde",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Monde",
+    "rubrique": "Monde",
+    "emoji": "🌍",
+    "type": "revue",
+    "titre": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+    "chapo": "Le tour du monde de l’actualité en quelques titres. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html#xtor=RSS-3-%5Bmonde%5D",
+        "resume": "\"Les opérations de recherche et de secours sur place sont pratiquement terminées\", selon l'agence d'Etat Chine Nouvelle.",
+        "heure": "2026-12-14T06:10:39.000Z"
+      },
+      {
+        "titre": "Guerre en Ukraine : « en 2026, se réunir autour d’un arbre de Noël est devenu dangereux »",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/14/guerre-en-ukraine-en-2026-se-reunir-autour-d-un-arbre-de-noel-est-devenu-dangereux_6821522_3210.html",
+        "resume": "Un dôme anti-drones coiffera, la semaine du 14 septembre, le sapin de Zaporijia, là où une mère de deux enfants a été blessée par un drone le 5 décembre et où vingt-sept habitants viennent de périr dans un bus. Les frappes ciblées sur les rassemblements de civils angoissent les maires du sud-est de l’Ukraine, qui limitent les festivités : deux personnes ont déjà trouvé la mort à Krementchouk lors de l’illumination de l’arbre de Noël.",
+        "heure": "2026-12-14T06:00:18.000Z"
+      },
+      {
+        "titre": "guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-apporter-a-kiev-avant-le-sommet-du-g20_6821338_3210.html",
+        "resume": "Le président ukrainien, Volodymyr Zelenzky, qui n’a pas été invité à la réunion des dirigeants organisée lundi et mardi en Floride, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.",
+        "heure": "2026-12-14T05:43:10.000Z"
+      },
+      {
+        "titre": "\"Il y aura des conséquences économiques majeures\" : en Normandie, les pêcheurs de sole redoutent une baisse drastique des quotas",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-%5Bmonde%5D",
+        "resume": "Face à l'épuisement des stocks de sole dans la Manche, les scientifiques recommandent une réduction de 87% des captures en 2027. Une perspective qui inquiète les pêcheurs normands, déjà fragilisés par la baisse des quotas de maquereau.",
+        "heure": "2026-12-14T05:35:17.000Z"
+      }
+    ],
+    "auteur": "Sofia Delmas",
+    "sources": [
+      "franceinfo",
+      "Le Monde"
+    ],
+    "chemin": "/international/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-nice-cote-d-azur",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Nice & Côte d'Azur",
+    "rubrique": "Nice & Côte d'Azur",
+    "emoji": "🌴",
+    "type": "revue",
+    "titre": "« La question n’est pas de savoir si cet impôt sera dû, mais qui l’encaissera » : Monaco instaure une imposition minimale sur les bénéfices des firmes multinationales",
+    "chapo": "Ce qui se passe près de chez nous, de Nice à Monaco. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "« La question n’est pas de savoir si cet impôt sera dû, mais qui l’encaissera » : Monaco instaure une imposition minimale sur les bénéfices des firmes multinationales",
+        "source": "Nice-Matin",
+        "url": "https://www.nicematin.com/economie/la-question-n-est-pas-de-savoir-si-cet-impot-sera-du-mais-qui-l-encaissera-monaco-instaure-une-imposition-minimale-sur-les-benefices-des-firmes-multinationales-10773350",
+        "resume": "L’hémicycle monégasque a voté à l’unanimité l’instauration d’un impôt minimum de 15 % pour les groupes d’entreprises multinationales installés en Principauté. Les premières recettes fiscales sont attendues dès 2029.",
+        "heure": "2026-12-14T06:18:02.000Z"
+      },
+      {
+        "titre": "« Chaque figurine raconte un morceau de notre histoire » : ce Mentonnais installé au marché de Noël depuis 25 ans raconte sa passion pour les santons provençaux",
+        "source": "Nice-Matin",
+        "url": "https://www.nicematin.com/economie/commerce/chaque-figurine-raconte-un-morceau-de-notre-histoire-ce-mentonnais-installe-au-marche-de-noel-depuis-25-ans-raconte-sa-passion-pour-les-santons-provencaux-10775341",
+        "resume": "Depuis plus de 40 ans, Christian Truchi fait vivre sa passion pour les santons provençaux. Installé depuis 25 ans au marché de Noël de Menton, ce passionné veille à transmettre un savoir-faire artisanal et une tradition familiale qui séduisent aussi les nouvelles générations.",
+        "heure": "2026-12-14T06:15:01.000Z"
+      },
+      {
+        "titre": "L’unique garage solidaire du 06 est à Nice !",
+        "source": "ici Azur",
+        "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-azur/l-unique-garage-solidaire-du-06-est-a-nice-2200684?at_medium=lien_RSS&at_locale=49",
+        "resume": "Solidarauto 06 est une association loi 1901 ( à but non lucratif ). Elle propose la réparation, l’entretien et la vente de véhicules d’occasion tout en proposant des tarifs adaptés aux ressources des clients.",
+        "heure": "2026-12-14T05:32:00.000Z"
+      },
+      {
+        "titre": "Bains de Noël : sur la Côte d’Azur, même en hiver, on plonge !",
+        "source": "ici Azur",
+        "url": "https://www.ici.fr/emissions/ici-ca-marche-sur-la-cote-d-azur/bains-de-noel-sur-la-cote-d-azur-meme-en-hiver-on-plonge-6487178?at_medium=lien_RSS&at_locale=49",
+        "resume": "Sur le littoral azuréen, les bains de Noël et du Nouvel An attirent chaque année de nombreux courageux. Un rendez-vous festif qui séduit de plus en plus de participants, malgré une Méditerranée à 16 ou 18 degrés !",
+        "heure": "2026-12-14T05:13:50.000Z"
+      },
+      {
+        "titre": "Les \"Motards de Noël\" font rugir la solidarité entre Cannes et Nice pour les enfants malades",
+        "source": "France 3 Côte d'Azur",
+        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/les-motards-de-noel-font-rugir-la-solidarite-entre-cannes-et-nice-pour-les-enfants-malades-3465521.html",
+        "resume": "Ce samedi 12 décembre, le traditionnel cortège de Pères Noël à moto organisé par la Fédération française des motards en colère a animé le littoral azuréen, de Cannes à Nice en passant par Antibes. Une mobilisation dont l'intégralité des bénéfices soutiendra enfants et jeunes en difficulté accompagnés par les Pupilles de l'enseignement public des Alpes-Maritimes (PEP06).",
+        "heure": "2026-12-13T10:50:17.000Z"
+      }
+    ],
+    "auteur": "Lucas Giordano",
+    "sources": [
+      "Nice-Matin",
+      "ici Azur",
+      "France 3 Côte d'Azur"
+    ],
+    "chemin": "/nice/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-sorties",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Sorties",
+    "rubrique": "Sorties & loisirs",
+    "emoji": "🎟️",
+    "type": "revue",
+    "titre": "Que faire à Antibes Juan-les-Pins pendant les fêtes de Noël ?",
+    "chapo": "Que faire, où aller : sorties, spectacles, fêtes et bons plans sur la Côte d’Azur. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Que faire à Antibes Juan-les-Pins pendant les fêtes de Noël ?",
+        "source": "Nice-Matin",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0JWREstaDRWQUdDa2F5aHptNnhKSUtyNGw1YnlybkQwNGVsakNFNzhKV2M2VFhOak9IUkI0SFVCVXlDWXEtd2cwT0t4LThxbTFSR0FOQXpOM3hpLVVsUjBUZkFxSjBtRUNzT09iQXV2Z096QWNHbjkxUWoxbzk4ZjBheXZEWnpkWFluTjJYMHp6N1p0Q25nb2V6R1JMWU41MXlOWA?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T23:00:02.000Z"
+      },
+      {
+        "titre": "Ce week-end à Cannes, 8 idées de sorties à ne pas manquer du 11 au 13 décembre : marché de Noël, duo Laroque-Merad, voilier vers les îles de Lérins et bien plus encore",
+        "source": "jds.fr",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHdzWl9SRmJJcWVZNHRQT3N4dkhJQm1WTUdaMnNRZ29kdUJFUFJNYVppZS1WZGs0MHBFZWRHSDgwVFpNSUFxT0lidkU2VEhoY1NMbmp0elY1SlltaUZkRElkNWlUT2pLSmlnYm9lQUFkODlQeEFSUzYta3NTWEVJVmxFWmdRR3lQNHBlVUFpT2ZWWG9fbW5DMUxid2dWVTBIZ082T1Roc3VfUXpLQTFHMg?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T17:28:15.000Z"
+      }
+    ],
+    "auteur": "Théo Marchal",
+    "sources": [
+      "Nice-Matin",
+      "jds.fr"
+    ],
+    "chemin": "/sorties/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-sport",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Sport",
+    "rubrique": "Sport",
+    "emoji": "⚽",
+    "type": "revue",
+    "titre": "2 700 kilomètres en Asie pour la bonne cause, la drôle de préparation du cycliste français Baptiste Veistroffer",
+    "chapo": "Résultats, transferts et grands moments du sport. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "2 700 kilomètres en Asie pour la bonne cause, la drôle de préparation du cycliste français Baptiste Veistroffer",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/cyclisme/2-700-kilometres-en-asie-pour-la-bonne-cause-la-drole-de-preparation-du-cycliste-francais-baptiste-veistroffer_8326005.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Révélation du dernier Tour de France par son tempérament offensif, Baptiste Veistroffer vient de boucler un \"roadtrip\" à vélo au Cambodge et au Vietnam en guise d'intersaison.",
+        "heure": "2026-12-14T05:30:02.000Z"
+      },
+      {
+        "titre": "Le PSG déroule, Lou Jeanmonnot et l'UBB se lancent... Le récap sport du week-end",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin.",
+        "heure": "2026-12-14T05:00:02.000Z"
+      },
+      {
+        "titre": "Jallet estime que Balotelli aurait pu gagner le Ballon d’or",
+        "source": "SO FOOT.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWEdwdGh6My1pdUJNS3JGbktNcEY0bGwxTG9MdjdMaVNReXNSM2FXeWRkUXFmSm1xYW5Za1ZJaUdKOFh3bEdKSzk1MEM5djRKRVRVeXJHWXNoNnJDOFVGbDVKcTBXVVhlVDlORGFmR2ltVkt6Q2xaRmlPYlZ2X0Ita3N6LUlvNFVUck5ldmFENnNmOTZBOUJwZEE5ZFF5bXhsVC1tNTkwUlo?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T13:49:57.000Z"
+      },
+      {
+        "titre": "Malgré sa défaite en finale des World Tour Finals de badminton, la paire Delphine Delrue-Thom Gicquel vit une année exceptionnelle",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/sport/article/2026/12/13/malgre-leur-defaite-en-finale-des-world-tour-finals-de-badminton-l-annee-exceptionnelle-de-la-paire-delphine-delrue-thom-gicquel_6821381_3242.html",
+        "resume": "En dépit du revers concédé en Chine, dimanche, dans le tournoi réunissant les meilleurs joueurs de la planète, la paire française termine l’année 2026 sur un bilan très satisfaisant, notamment avec son succès lors des championnats du monde.",
+        "heure": "2026-12-13T12:44:59.000Z"
+      },
+      {
+        "titre": "Biathlon : Lou Jeanmonnot décroche son premier succès de la saison au Grand-Bornand",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/sport/article/2026/12/13/biathlon-lou-jeanmonnot-decroche-son-premier-succes-de-la-saison-au-grand-bornand_6821379_3242.html",
+        "resume": "La Française de 28 ans a remporté, dimanche, la mass start de la troisième étape de la Coupe du monde de biathlon, qui se déroule en Haute-Savoie. Une délivrance pour la tenante du titre du gros globe de cristal, qui vivait jusque-là un début de saison difficile.",
+        "heure": "2026-12-13T12:20:22.000Z"
+      }
+    ],
+    "auteur": "Inès Morel",
+    "sources": [
+      "franceinfo",
+      "SO FOOT.com",
+      "Le Monde"
+    ],
+    "chemin": "/sport/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-actu-tech",
+    "lang": "fr",
+    "date": "2026-12-14",
+    "section": "Tech",
+    "rubrique": "Tech",
+    "emoji": "💻",
+    "type": "revue",
+    "titre": "OpenAI fragilisé par les doutes des marchés financiers sur son modèle économique",
+    "chapo": "Intelligence artificielle, start-up, cybersécurité : les nouvelles du numérique. Le point du 14 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "OpenAI fragilisé par les doutes des marchés financiers sur son modèle économique",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/14/openai-fragilise-par-les-doutes-des-marches-financiers-sur-son-modele-economique_6821504_3234.html",
+        "resume": "Les débats sur l’avenir de la maison mère de ChatGPT agitent le secteur de l’intelligence artificielle, les acteurs du milieu s’interrogeant sur la solidité de sa stratégie, alors qu’elle n’est pas encore introduite en Bourse et continue d’accuser de lourdes pertes.",
+        "heure": "2026-12-14T04:00:34.000Z"
+      },
+      {
+        "titre": "« Une force de frappe sérieuse dès le départ » : comment Orange a bâti en dix ans un géant européen de la cybersécurité",
+        "source": "Challenges",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNWdCcFN5dEF4MkdpYzVJdDlqN2phVHVMVEt4cmwzLXc2ZU9tY0U2bGh3Y3VQWm5SYnRlaGZseHhHbXVqd1JGMWNPZ1J3SEU4dV9JWGh5Zl80VVYtYjZCTFcwTWk2UVRGNzVDYVRPU2ZKQUJzRlFMNG1SRDhnT2gwTnM1cll2LWRpa3lxYW5UY1pPLUh6cGlCUlVidWR2QlRqdVRPQ3F1NUkyeURqTHNjWEpEb2hDWHU1MlZBOVh5eE5HQllPNmR4aU1DSlIwYjdIX3VNV2E5N3YzdTNnVDc5U2c0YlhYT2VVMlNvRDRRYllObmpZLVdwbA?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T11:00:00.000Z"
+      },
+      {
+        "titre": "Les entités asiatiques d’AXA signalent un incident de cybersécurité",
+        "source": "Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXR5VGY3Y2s0N1dRR0VvbVZwU1VmWUdzNTdELW1RRW5wNV9YcVRXbHRHWGJHZDR4eXJtODRTQjBnTGVMRVhGYkJIamxCekxxNkI5d29uU2tCWEdJaHFCNXl6YlpGT0g3RXM2Rm51aXlLYTVoanU4dUIzaW5NZ0lfM1ZzNmU1UFVJakVtLWJ0TzZwNXcybWtNdnhMLXZvb2RwNV8xVnVQWXdTcVBjMnJXWXh6bEpGTUJncUs1cVRwdEpTZlpoYjI0?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T10:53:11.000Z"
+      },
+      {
+        "titre": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
+        "resume": "Un collectif de romanciers, de poètes, d’auteurs de romans dessinés et de traducteurs demande, dans une tribune au « Monde », que soit retiré aux contenus produits par une machine le nom de « livres ». Ils estiment qu’à la différence de ces derniers, qui offrent un gage de permanence, les textes écrits par l’IA dévorent la création des autres.",
+        "heure": "2026-12-13T05:00:27.000Z"
+      },
+      {
+        "titre": "Cornimont – La Com’com des Hautes-Vosges et les Finances publiques s’engagent pour trois ans : cybersécurité, fiscalité plus juste et démarches simplifiées",
+        "source": "Remiremont Vallées",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMUhOMVJFV1o4amE4SEF5SUtmTkRrQThiZVA4UHliTmNLSWdRWnVNOElNakhuVzdLcmZiTG56U3BaMzkzOHFncHljUVFDMXR0MExjajBDOVZ5R1Y1Q2RhS0w0RlBXMVhoUWwxNmM5MUduUkRkOXhKU0I5ZzkySkw3M0IzaTJTeWFMRjRQcV9MRHZZZnlpNm5RSlY5Si1Lekh5OC12cjRNRUVHdFhmV0JObTRtcm5nNGdFX3VTTk9sVEtCTGtvT0poajhaOVR2ZUY2dVNmb2ZZb0NNNURrS1U1cnkxNWZET3prU2tWUmtldTFTMUxWdDZKSkp1Z2RkSTJlSkUteWNkNEp1T3h6RHd3NGl6YWZZdEFEUVE?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T04:19:35.000Z"
+      }
+    ],
+    "auteur": "Nathan Belkacem",
+    "sources": [
+      "Le Monde",
+      "Challenges",
+      "Zonebourse Suisse",
+      "Remiremont Vallées"
+    ],
+    "chemin": "/tech/2026/12/14/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-14-en-actu-business",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Business",
+    "rubrique": "Business",
+    "emoji": "💼",
+    "type": "revue",
+    "titre": "Anthropic boss says 'we don’t know how' AI models work",
+    "chapo": "Companies, jobs and strategy: the business news that matters. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Anthropic boss says 'we don't know how' AI models work",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+        "resume": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+        "heure": "2026-12-14T04:45:19.000Z"
+      },
+      {
+        "titre": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "resume": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "heure": "2026-12-14T03:42:45.000Z"
+      },
+      {
+        "titre": "How war is reshaping business, trade and the economy in Sudan",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDlZLVFpb3N0ZUdUUkNQc0VRMzNKSUI4c3B5a0FuSG5Nd3c4S0ZrMnZUMjhMWUNLSmw2LVRrTkFNTl9xTDZXMmJwLU1ENnVfbmwzMER6VU45azYtZ2ZoSFc0OFpDYnlqZ0N5R2RYSm0yZ0t2S0VNY0h1R0xNYWNBX0F6TS10dTNJSEdwUXZHWU1CYUxKT3l1a2pPY0RUVFdQTXBhVng3UG7SAa4BQVVfeXFMTkpLNkdzR0ZYaTQ0azZySFFTS3A3clM5MUhWWFZXYldoMVY3Y2drZlVoU2VOdTJRQUpGVTdIa0IwemhzR2JRNXhtb3BvcGZSZGQ2V2FrNEtBOVlhTzg4RXltWEFhSVlxTlZSTno1cm9Fa1AxTG9fbW9TdHpPUnF5SzF1YTYtaTdqUnpEZ0FFRFAzYlY3V3R6Vlk2S0Mtb0NyTjlITks1SjBXT21TN3hB?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T13:35:30.000Z"
+      }
+    ],
+    "auteur": "Camille Rostand",
+    "sources": [
+      "BBC News",
+      "Al Jazeera"
+    ],
+    "chemin": "/en/business/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-evenementiel",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Événementiel",
+    "rubrique": "Events",
+    "emoji": "🎪",
+    "type": "revue",
+    "titre": "We have no money to keep national theatre going, says Michael Sheen",
+    "chapo": "Trade shows, festivals, concerts and big gatherings: the events industry today. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "We have no money to keep national theatre going, says Michael Sheen",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+        "resume": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+        "heure": "2026-12-14T06:11:01.000Z"
+      },
+      {
+        "titre": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+        "resume": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
+        "heure": "2026-12-14T01:07:44.000Z"
+      }
+    ],
+    "auteur": "Léa Fontaine",
+    "sources": [
+      "BBC News"
+    ],
+    "chemin": "/en/events/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-finance",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Finance",
+    "rubrique": "Finance",
+    "emoji": "📈",
+    "type": "revue",
+    "titre": "Nvidia investors may be walking into a dangerous trap",
+    "chapo": "Stocks, markets, interest rates and crypto: what moved today. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Nvidia investors may be walking into a dangerous trap",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T05:21:00.000Z"
+      },
+      {
+        "titre": "Critical Week for the Crypto Market: Key Developments to Watch on December 14-20, 2026",
+        "source": "Kriptofoni",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUMxQzhrS1l2Z3hLU0xHcW8zcDRZZ3dSOW1LV213cDRTdWNTUVNDcmlPMmVwQnNtS29ZRjJPUWJScGN6WlpwZzJmTXBncEVlOUlKZ2FJamQzN2YwS2xvQTNrYzNLekJvV2JHNm9iWmVMcjZpYmZIa3lHMFZqQmlQS2puYWg4Ujdh?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T18:35:00.000Z"
+      },
+      {
+        "titre": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T13:37:55.000Z"
+      },
+      {
+        "titre": "Is now a good time to invest in the stock market?",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakxiRnNKUi01NDZ5VnozOGgwRjIxdm4zN2R3MlNjd2MzdEJyLU5Ra3lZcU1iQ1h5c2NXWUZhMnFNMldOS0l5NDdHczJVT094MzZwNkZndHY0WXNqX09XOHhlNDJma0Q4WUw0VUZpbFZFV1dmVW5EcDJtVXdKWEgwNQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T08:06:00.000Z"
+      }
+    ],
+    "auteur": "Hugo Marchetti",
+    "sources": [
+      "Yahoo Finance",
+      "Kriptofoni",
+      "CNBC",
+      "Yahoo Finance UK"
+    ],
+    "chemin": "/en/finance/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-monde",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Monde",
+    "rubrique": "World",
+    "emoji": "🌍",
+    "type": "revue",
+    "titre": "G20 latest: Putin to appear at G20 as Trump calls him in from the cold",
+    "chapo": "Around the world in a few headlines. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "G20 latest: Putin to appear at G20 as Trump calls him in from the cold",
+        "source": "Sky News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRklWckd2ZjBrTlJLTzBtckN0YVlRXy1UUHM5b3p3RnoyVVZYa3RRS3k3Qy1pcEJpVmc1WHhqWTNYRUsyeUY1RkhxMFVGYmtGWkJ5eTZPTlBOQ2tCblk0UFlwMWVVcE11WjBPQ1Y0VkZZOUhRUFp0ei1majZaQlpDcG8zMi0yMUFjX0NEak1ZVUw5Z25PR1UwSkdzMzhoWWFYeE92SlhWZjA?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T06:04:57.000Z"
+      },
+      {
+        "titre": "Anthropic boss says 'we don't know how' AI models work",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T04:45:19.000Z"
+      },
+      {
+        "titre": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYU9WZ2c4MjktaGZIRG1SNjRQTWtuZXdlOVBLMU16WG5ENVVXNFp0Ul9DdDhUam9GalczV0ZuLTBhUzJMMFMycy14QjZhZkptbDdxYWt1Q0hrLXc?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T03:42:45.000Z"
+      },
+      {
+        "titre": "Burnham will call out Putin if he joins G20 via video",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "resume": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+        "heure": "2026-12-14T01:18:38.000Z"
+      },
+      {
+        "titre": "Canada's former Prime Minister Paul Martin dies aged 88",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+        "resume": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+        "heure": "2026-12-14T01:08:02.000Z"
+      }
+    ],
+    "auteur": "Sofia Delmas",
+    "sources": [
+      "Sky News",
+      "BBC",
+      "BBC News"
+    ],
+    "chemin": "/en/world/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-nice-cote-d-azur",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Nice & Côte d'Azur",
+    "rubrique": "Nice & the Riviera",
+    "emoji": "🌴",
+    "type": "revue",
+    "titre": "Rennes vs Monaco: French Ligue 1 stats & head-to-head",
+    "chapo": "What’s happening on the French Riviera, from Nice to Monaco. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Rennes vs Monaco: French Ligue 1 stats & head-to-head",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yRnJUTmtkZGR6QUZnS3ZzRmpfblYzeXZiTmVsVHRjSFlnNHBIS3dWZ1dTYTU3TFdLSFFBS3NpT1liN3F6X29tRWdGb3JxZTk2cmxvWDM1eXNnU1BKMG1GTUxJbw?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T03:02:34.000Z"
+      },
+      {
+        "titre": "AS Monaco fall in Rennes after a lively encounter",
+        "source": "AS Monaco",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkt3OGhuTHNSY0Jac1ZaZHJKdnJmU0NjdlJnLXV3SkdCLXpob21iU3NFQWJlLVN1ZTBMTHRrdnota1VOUF9UcWo4LTRrUVVmNVFyQzN1ZUtSTnNwazNObkVmUXprTWlmYmI5SmhpQTdrR0tXSE4wNS1jN1lQd2pkNXVVSnZ2azh3S0E?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T20:23:46.000Z"
+      },
+      {
+        "titre": "Nice qualifies for the Women’s French Cup, Monaco dominates Agde: Sunday’s sports results",
+        "source": "Nice Premium",
+        "url": "https://www.nice-premium.com/nice-qualifies-for-the-women-s-french-cup-monaco-dominates-agde-sunday-s-sports-results/",
+        "resume": "OGC Nice won the derby against Monaco United in the Women's French Cup, Sunday, December 13",
+        "heure": "2026-12-13T19:13:00.000Z"
+      },
+      {
+        "titre": "From Cannes to Davos, the Nice-based start-up Native Spaces expands its playing field",
+        "source": "Nice Premium",
+        "url": "https://www.nice-premium.com/from-cannes-to-davos-the-nice-based-start-up-native-spaces-expands-its-playing-field/",
+        "resume": "After Cannes and Barcelona, Native Spaces is turning its attention to Davos",
+        "heure": "2026-12-13T17:30:00.000Z"
+      },
+      {
+        "titre": "Princess Charlene’s Gold Elie Saab Gown at Bal de Noël",
+        "source": "Red Carpet Fashion Awards",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamktYUVxazgyZlVfVjJtaEVsSW8zbFBBaTFpRE8xbnRYZ0NkbVViMWN5LWlaUFNBVWd2SnJJUTd2cHFUZDB5SHBRZjlGRzBEOXB2eFY1VUxKM1NZa2xaekJHNHU2b216bWFZWnZ2dHVGM25KNzZZZmN3dGtDbU15WkxhVXR6RHVDcGpLN1U2cURRQUZVa043eWFhajhBZTZoeUdpWDhhdDV6QlM1TGtDZEhGLUMxczVaN3ZV?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T20:33:07.000Z"
+      }
+    ],
+    "auteur": "Lucas Giordano",
+    "sources": [
+      "BBC",
+      "AS Monaco",
+      "Nice Premium",
+      "Red Carpet Fashion Awards"
+    ],
+    "chemin": "/en/riviera/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-sorties",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Sorties",
+    "rubrique": "Going out",
+    "emoji": "🎟️",
+    "type": "revue",
+    "titre": "Rennes vs Monaco: French Ligue 1 stats & head-to-head",
+    "chapo": "Where to go and what to do: outings, shows, festivals and tips on the French Riviera. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Rennes vs Monaco: French Ligue 1 stats & head-to-head",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcUZRQ3VyNzNHN21hVEVGYVZXTk9MTWlsQW1uVUg2a0NQaDdKdGNQT2JUYXNWbkRZdnh5U3l6STRqT0E1VnJVeGR4dE1GeGJncFY5ZTQ0Vm5VeXRCVFVETG9xak9QUQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T12:41:01.000Z"
+      }
+    ],
+    "auteur": "Théo Marchal",
+    "sources": [
+      "BBC"
+    ],
+    "chemin": "/en/going-out/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-sport",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Sport",
+    "rubrique": "Sport",
+    "emoji": "⚽",
+    "type": "revue",
+    "titre": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+    "chapo": "Results, transfers and the big moments in sport. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+        "resume": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+        "heure": "2026-12-13T23:23:53.000Z"
+      },
+      {
+        "titre": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+        "resume": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+        "heure": "2026-12-13T23:19:04.000Z"
+      },
+      {
+        "titre": "Highlights : Nice 1-2 Lens",
+        "source": "OGC Nice",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiSFlnVkxtNS13aFBmY3BtZG4tVjJxTDVHaE9fOVB4NmVhZGgzZWxETEhZVXVYYjlTSmRJalBjTno0QmNTUWZFX1BXVWxNOWhiN0U0andBVjVTOEptaU9ZWmtXc0VZU2k1WXVUMi0tU1UxZlh3ZGJqbA?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T23:10:46.000Z"
+      },
+      {
+        "titre": "OGC Nice - Le Havre AC Live - Ligue 1: Football Scores & Highlights - 16/01/2027",
+        "source": "TNT Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSV80WWdfbks5NndHWkt2a1lxcWZNM29VbmZtX29WTnFMTHpyZ0Rrc2JVcVpQV0VrX2VmWl9ncFozOXh4V2xVMk45T3NHWnltNGNRRk04ZlVQWXgtRVkzdGxnNm1VaXBCRFBiSm5XaTZ1SHZCYlFoOEd1ZExEd1BRamxZdFZaRjVyb1VOVHd0MHNXdTZ2VHUyY25tY3VrT2c?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T02:43:29.000Z"
+      }
+    ],
+    "auteur": "Inès Morel",
+    "sources": [
+      "BBC News",
+      "OGC Nice",
+      "TNT Sports"
+    ],
+    "chemin": "/en/sport/2026/12/14/press-review/"
+  },
+  {
+    "id": "2026-12-14-en-actu-tech",
+    "lang": "en",
+    "date": "2026-12-14",
+    "section": "Tech",
+    "rubrique": "Tech",
+    "emoji": "💻",
+    "type": "revue",
+    "titre": "Opinion: Why Europe’s exit drought demands a structural reset in 2027",
+    "chapo": "Start-ups, cybersecurity and digital life: the latest from the tech world. Our round-up for 14 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Opinion: Why Europe’s exit drought demands a structural reset in 2027",
+        "source": "Tech Funding News",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFF0c1pPdVFMdS1HakJoeURMd1hWNmhkOGtTMnBIRzdybW12V2NrMXduQ2UycHhBREtpZDNyNTQ5eEdUUVQzajVmdFNRZ2ZLMllmOFc1VERNa3cxdzk4c254ZmJXdGxtMTNERHpPclNGeHQwN2NLZ0QyZU5TVzlrMQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T06:00:15.000Z"
+      },
+      {
+        "titre": "TIA and SEDFA R600m fund-of-funds for tech start-ups",
+        "source": "businessnewssouthafrica.co.za",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZE9HdllZc0pEM3o4WTRnNjVValFBVzRhVElLRUtaUHZ5OUdKZjVLUWk2S0dUWGlkc0NRd2YtdEVfVGZuak1sTS1yWnJ5WXE3UGpfRkYzV3ZQSmNUVUUxM1NUZDJKQmRWYUZQcEpHYm5jZHRMVGIxdjFIcjhKSXdlUV9zZkxWY21OZkFXQ1Z2bVE2enNDMVRMWU9sUV9zVFZVd1pjbHdQZnN5NlVGZllCOXBnQ01kSkQzcjdnNF9kWURGRklHYm1VbUd6QmhCdk1QbXBXaGpaal9Pdw?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T05:27:42.000Z"
+      },
+      {
+        "titre": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T02:31:00.000Z"
+      },
+      {
+        "titre": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "source": "The Conversation",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5",
+        "resume": "",
+        "heure": "2026-12-14T02:27:00.000Z"
+      },
+      {
+        "titre": "Should India's bank customers be worried about their money?",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "resume": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+        "heure": "2026-12-13T23:34:11.000Z"
+      }
+    ],
+    "auteur": "Nathan Belkacem",
+    "sources": [
+      "Tech Funding News",
+      "businessnewssouthafrica.co.za",
+      "Bloomberg.com",
+      "The Conversation",
+      "BBC News"
+    ],
+    "chemin": "/en/tech/2026/12/14/press-review/"
   },
   {
     "id": "2026-12-13-actu-business",
@@ -1231,6 +1670,351 @@
       "Cybersecurity Insiders"
     ],
     "chemin": "/en/tech/2026/12/13/press-review/"
+  },
+  {
+    "id": "2026-12-13-en-hebdo-sport",
+    "lang": "en",
+    "date": "2026-12-13",
+    "section": "Sport",
+    "rubrique": "The week",
+    "emoji": "⚽",
+    "type": "article",
+    "genre": "hebdo",
+    "auteur": "Inès Morel",
+    "titre": "Sport: what mattered this week, 7 to 13 December",
+    "chapo": "15 stories from 9 news outlets over seven days. In this round-up: “Ligue 1 - OGC Nice 1”, “Official | Two OGC Nice employees leave club following racist incident in Marseille” and “PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week”.",
+    "corps": [
+      "From 7 December to 13 December, our newsroom followed the news in sport through reporting by OneFootball, www.nice-premium.com, WhoScored.com, Sports Mole, Yahoo Sports and The Washington Post and others. Here are the stories that marked the week.",
+      "Leading the week, “Ligue 1 - OGC Nice 1”, OneFootball reported on Saturday. The story was also covered by www.nice-premium.com, WhoScored.com and Sports Mole.",
+      "Another major story: “Official | Two OGC Nice employees leave club following racist incident in Marseille”, Yahoo Sports reported on Tuesday. The story was also covered by The Washington Post.",
+      "Elsewhere, “PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week”, Get French Football News reported on Saturday.",
+      "Meanwhile, “How to get Monaco vs Nice tickets: ligue 1 prices, fixture information, last-minute sales & more”, Goal.com reported on Saturday.",
+      "Also this week, “Lens predicted XI v OGC Nice: Jhoanner Chavez out, Jean-Clair Todibo to start”, Yahoo Sports reported on Saturday.",
+      "Worth noting, “RC Celta - OGC Nice Related Matches: Live Football Updates”, TNT Sports reported on Friday.",
+      "Finally, “OGC Nice – RC Lens: to get their heads back on straight”, www.nice-premium.com reported on Friday.",
+      "This weekly press review is compiled from articles by the outlets cited: their headlines and excerpts are quoted, and the full articles are available through the links at the end of the page."
+    ],
+    "sources": [
+      "OneFootball",
+      "www.nice-premium.com",
+      "WhoScored.com",
+      "Sports Mole",
+      "Yahoo Sports",
+      "The Washington Post",
+      "Get French Football News",
+      "Goal.com",
+      "TNT Sports"
+    ],
+    "liens": [
+      {
+        "titre": "Ligue 1 - OGC Nice 1",
+        "source": "OneFootball",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50NGl3dzlYdHR3dmdYNlpLc1Q5RE5mZ1hJdl8xcGlpNVRrU0pSLS1Bbkt6OU9FVS1IUE5uMC1ORk9TanVHdENqSmhIdmtIdXhKaE1HalZ5a21zbzhMcDF3c3lhazBWT1hYNXJ4N1l4VFZuSjFIcklleQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T21:53:11.000Z"
+      },
+      {
+        "titre": "Ligue 1 - OGC Nice 1",
+        "source": "OneFootball",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IQ3dBYVJBdnZJVlFTUUt4am1jRm5uNWlsMTg5NmtvcXAwMU95WUl5U3Z2cjZ5X3NhOGtEeFFSUzVvZ1BqV0drdHFNa0NqT25keF8wbGllWHpQY2xKMmdCeXlKanhtcjlSVlRPMWhwVW1rVGQyT2pKVkpB?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T21:50:11.000Z"
+      },
+      {
+        "titre": "Ligue 1: facing Lens, OGC Nice slips up again!",
+        "source": "www.nice-premium.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTFpqU1o5cEZ1d1EtMFpEdEhTbFp1UmN0NkxaZFJYSkdlRlpucDV6ZGRxZEtUVGE0RFUtM09GYnVTQmMxV3lDYVdwSHczMldOeUNlLVQxSHdtUmR6bjZoMVpkSFBxX0tCWlowa1BVelRMVk0wTWJtR1JOeUIxZw?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T21:45:39.000Z"
+      },
+      {
+        "titre": "Nice vs Lens Confirmed Lineups",
+        "source": "WhoScored.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0ozU3BIdWlMTGpmV0hlbkNYcmNoTE1uM1d1dy1DZnZua25ra0FzX0FtcDZkS3BFX25GOFNrRmtyME9QU2RfMDlUbGtDN21scmVkaEQ5UnVUdlV2WG5QV0tOZEhrVU5rMXRXdmViQnFOSXFGeXFld0xVU1lFOS0tMWxCcEhyal9NZnhOM2lVVXJHM2ZnU1QxTHNJSFhlUkdPWFhHWk5QeXlGMmEyc0FxWTZuWUUzZw?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T18:49:00.000Z"
+      },
+      {
+        "titre": "Preview: Nice vs Lens",
+        "source": "Sports Mole",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFJrMlAydkd3TVA1UEEzUk9mZktnTU12RE5PNFBsN2NPYk5rd2F3YUROSU1Pak1IanFQQVVXZHN2anp3dHZhWXpSaGxlVFowbHVpT2p1VTdNa0ZNOHN2QldtN0EzeEhXMmVscmh2c0JJRi1oa0tQdmJjZnVPd3gwdnY5bWFyQU5GaG5LS3dQek1oUzFKU1p4LXJudFpZVEF5MUtwYWlrVQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-09T23:41:38.000Z"
+      },
+      {
+        "titre": "Official | Two OGC Nice employees leave club following racist incident in Marseille",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZveXJLWDVSZEZ4c2JiYWdLVHI5RF9zZ3pEMlJtWlp2NmJMT0xQNHlEWkZjdWM4YTJMZ3FZWjFSVDdFRktUSHJyRlBYZm5seHNVa1E2TElNbDFQSjBHNGVSMVJMNzVsbXpUR2pFUWh6Z251TVBNMVZkVVBJNmRPUkVoYjZWMk1ZdnNBY3JSdU9IQQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:26:00.000Z"
+      },
+      {
+        "titre": "French league to open disciplinary case over alleged racist remarks by Nice employee at Marseille",
+        "source": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd2dTSlFVZTNsdFpqZGRwM2twYmliMDdvZmFwOHJKUkdjSkhzbWM2dk9BOGtnNkhzMVpLeHRnRWptbWRkcXBsdUQyMkQxMFJkNjdVVWxhc2hXU01fcjg5VWI1c3V2ZHFGcnh2eEFza1RJbjEzOWc2MW1QcE1laWgxcEQtVVBQZ09lNmNGZ0VhRGpyN3hTbDVBRkl3YWRsa1dhY2czZHhlV1pzS05DTm1iVkU2cHV4Rmc0QjRqV3RMVkVYZnVuaWhsZWVKRHJLTVI3bTFNLUpPd1NZUDI2d29TXw?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T11:51:39.000Z"
+      },
+      {
+        "titre": "PLAYER RATINGS | OGC Nice 1-2 Lens: Didier Digard makes winning return to Nice to cap impressive week",
+        "source": "Get French Football News",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmVxX0FsaWFpMkJPcy1sdWhuWUVPMG9GblBKMl9kSjNFSUxlS21ERzdSV1pTdWVkVXVyb1lLZGxYRmkwUnhRSHRYU1NURnZBa1dXUkRoRXZwOU1TTG1EdmtWaDQ2dFZDaVBucTc5bkZoQjNnblAyUXVPbTMtaFhmTlE1MmNtM19TeXBZWWRBWXBUY0szZVpPa0NQb2dMeEVvR3RDdG82b3RmQUdublZtMFJBYS1ENTctVTZ3dzh3NGhhWkU3bkZ1Um1mQlNuYTVOcVppbVRLdlZiUQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T21:49:07.000Z"
+      },
+      {
+        "titre": "How to get Monaco vs Nice tickets: ligue 1 prices, fixture information, last-minute sales & more",
+        "source": "Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2dpZ0FtaHhpaG9HVkhHVnhvbHh1bk85S2dCcHBjMWVKbXNKdjNTTWlvNjBwazhrVXE3NS1GSkVZa3NCZHJBakpiR3YzUmpBXzNIdk9WWW41RXJBNExwTUh5SjNRY1lMNFdnQWZFS0hrSTNXQ1ZfRThqVEFyemFiOTdBZDlTdlk2Q2pNRnh2OA?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T17:33:58.000Z"
+      },
+      {
+        "titre": "Lens predicted XI v OGC Nice: Jhoanner Chavez out, Jean-Clair Todibo to start",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUl6bDV6c2Zub0owejlqenp5YzNlSkNmdkYwWXdVd2VWbUhiZ2RNb2xFR3FCRDNEbElScFNtaXRMclg3dzMtYWJwVF9wYXZxR1dTWjVseC1IWUVYZVhZUWV5Qmt0TnZtajQ5c2wyRVpQTlFDbE9KRmduVUFzYWM4MXdPSmg2Zw?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T09:28:00.000Z"
+      },
+      {
+        "titre": "OGC Nice predicted XI v Lens: Hicham Boudaoui a doubt, Sofiane Diop out",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSWhiR0FBeENUaWs2SXYzcEhCT3U0emkyQjJZU0ZFUTNPNFIyaG42RXExbncyQUVIQVNnNklTLVJoME5sOXBPNUVMZ1hRN0dZdFlGUmExV0ZWZi0xY241UjUxR3pKUlhmLUlnM3RUWkxhckxFN2Z0YXc5bnp6azcwc0hDX1A1Zw?oc=5",
+        "resume": "",
+        "heure": "2026-12-12T09:19:00.000Z"
+      },
+      {
+        "titre": "RC Celta - OGC Nice Related Matches: Live Football Updates",
+        "source": "TNT Sports",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3lMbG0tWVA3Q2E4Q2ZQdUVsZndLQ2Q2TTRMS19fVmpiUHZVOUtlVG9LbnFXZ0pZS3kwdGNjTG8zSURvMTE4VWxYZEdONmtiQS15TmNpbVZhaDhPWEYza3V2dFpVcmdJVjVXRUtyM1JvbXltSmJLWXhnLWFtal9QeER1YmM0d0NjMWtvd0JLNnN0aUZZeDBhWUM3eXE4QWFHZDVTNXRiUURsMjZsZEs4bmZCTQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-11T22:24:25.000Z"
+      },
+      {
+        "titre": "RC Lens - OGC Nice Related Videos: Live Football Updates",
+        "source": "TNT Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYS1hemp5OXhtOENGSDY5aHA0S0lfWGs4aWFFVVhHeDNpN3kxVGpVMXNXUm94VXU4U1hobnEtNWJFR3RqTGVxd0RuckxWdU9nLWhZQXpQLTIxSnZiLVBwRElHdHp2bXFRTXhnRWVsNGpuaDI0TWZReU5vWU9lcklyc3g5bnlROXdLQmRrT3kybkdUWVFvaG9fNDVDZ0NYbUNfZlE?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T14:12:49.000Z"
+      },
+      {
+        "titre": "GFC Ajaccio - OGC Nice 2 Live - National 3 - Corse-Méditerranée: Football Scores & Highlights",
+        "source": "TNT Sports",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN0ZDWWdmX0RQekVlOVFjRndmT3h1YXVtRWhfenFkdmRmUVhjQzY2MVBLUndIZENlM3ZabE1PRzMzbk1KeDJSWDYyYUw1bjVzTElOSlhHUWpadU9wQm5nRm1LX3ZuX1JPbWlac3JNbGZrUDg5MW9JQUhOUEpJbEI4blItLXpaNzBTVlE2djVGNTc1eUZTcFAxZnFxNnYtQkx6WXc0S1NmUGZKVmhwMUZBMmYtWnBJY252VW9VazJB?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:13:27.000Z"
+      },
+      {
+        "titre": "OGC Nice – RC Lens: to get their heads back on straight",
+        "source": "www.nice-premium.com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGJLNkZTNE9uaVkzdFlRTXo2dEJ6ck1ldEdmR1U2QnRiUzd6QThwUFo1bXVQcXFBNkhNTnBuclpXYzZJb0E0Wk5BaDl6TWZ5RmFRVVFzNXAzeGRoMjBzN1RPWGdYX1FacHdwN3hCVUswVVBKMU5YU1lvUjlxMEo5WXBoOEV5WTFCQlE?oc=5",
+        "resume": "",
+        "heure": "2026-12-11T17:12:00.000Z"
+      }
+    ],
+    "redige": true,
+    "chemin": "/en/sport/2026/12/13/hebdo-sport/"
+  },
+  {
+    "id": "2026-12-13-hebdo-sport",
+    "lang": "fr",
+    "date": "2026-12-13",
+    "section": "Sport",
+    "rubrique": "La semaine",
+    "emoji": "⚽",
+    "type": "article",
+    "genre": "hebdo",
+    "auteur": "Inès Morel",
+    "titre": "Sport : ce qu’il faut retenir de la semaine du 7 au 13 décembre",
+    "chapo": "57 informations publiées par 25 médias en sept jours. Au programme : « Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis », « Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme » et « L’ancien capitaine de l’équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans ».",
+    "corps": [
+      "Du 7 décembre au 13 décembre, la rédaction a suivi l’actualité sportive à travers les publications de franceinfo, Le Monde, La Provence, Ouest-France, Le Monde.fr et RTL notamment. Voici les sujets qui ont marqué la semaine, du plus suivi au plus singulier.",
+      "À la une de la semaine, « Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis », titrait franceinfo mardi. Le média précise : « Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l’OGC Nice, tenir des propos tels que \"Ça pue\" ou \"Ça sent le sarrasin\", avant le match qui a opposé Marseille et Nice, dimanche. » Le sujet a également été traité par La Provence, Ouest-France, Le Monde, Le Monde.fr, RTL, ici.fr, L’Équipe, Foot Mercato, Nice-Matin, Orange Actualités, Jean-Marc Morandini, France 3 Régions, Libération, MSN et Le Figaro.",
+      "Autre sujet marquant, « Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme », titrait franceinfo mercredi. Extrait : « Sur ICI Provence, Dominique Sopo s’inquiète de la banalisation de la parole raciste après la condamnation des deux membres de la délégation de l’OGC Nice qui ont tenu des propos racistes au stade Vélodrome. » Le sujet a également été traité par Football Club de Marseille, Foot Mercato, L’Équipe, Onze Mondial, Nice Premium, Nice-Matin, Le Monde et Le Monde.fr.",
+      "Dans un autre registre, « L’ancien capitaine de l’équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans », titrait franceinfo vendredi. On peut y lire : « Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d’une riche carrière. » Le sujet a également été traité par France 3 Régions, L’Équipe, Le Monde, Nice-Matin et MadeInFoot.",
+      "Par ailleurs, « « J’ai adoré la vie à Nice » : Renato Civelli retrace ses meilleurs souvenirs de son époque OGC Nice avant de retrouver les supporters face à Lens », titrait Nice-Matin vendredi. Le sujet a également été traité par Orange Actualités et OGC Nice.",
+      "Toujours cette semaine, « Propos racistes en marge d’OM-OGC Nice : Thomas Portes réagit à la condamnation des deux niçois », titrait BFM jeudi. Le sujet a également été traité par Le Figaro et MadeInMarseillais.",
+      "À noter également, « OGC Nice-RC Lens : Solidaires (1-2) », titrait RC Lens samedi. Le sujet a également été traité par OGC Nice.",
+      "Enfin, « Nice-Lens: semaine parfaite pour les Sang et Or qui retrouvent la victoire en Ligue 1 », titrait RMC Sport samedi. Le sujet a également été traité par MadeInFoot.",
+      "Cette revue de presse hebdomadaire est établie à partir des articles des médias cités : leurs titres et extraits sont reproduits entre guillemets, et les articles complets sont accessibles par les liens en fin de page."
+    ],
+    "sources": [
+      "franceinfo",
+      "Le Monde",
+      "La Provence",
+      "Ouest-France",
+      "Le Monde.fr",
+      "RTL",
+      "ici.fr",
+      "L'Équipe",
+      "Foot Mercato",
+      "Nice-Matin",
+      "Orange Actualités",
+      "Jean-Marc Morandini",
+      "France 3 Régions",
+      "Libération",
+      "MSN",
+      "Le Figaro",
+      "Football Club de Marseille",
+      "Onze Mondial",
+      "Nice Premium",
+      "MadeInFoot",
+      "OGC Nice",
+      "BFM",
+      "MadeInMarseillais",
+      "RC Lens",
+      "RMC Sport"
+    ],
+    "liens": [
+      {
+        "titre": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/societe/racisme/l-ogc-nice-se-separe-des-deux-personnes-ayant-tenu-des-propos-racistes-au-stade-velodrome_8319840.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"Ça pue\" ou \"Ça sent le sarrasin\", avant le match qui a opposé Marseille et Nice, dimanche. Ils ont aussi été sanctionnés par le club de football.",
+        "heure": "2026-12-08T15:02:33.000Z"
+      },
+      {
+        "titre": "Ligue 1 : l’OGC Nice annonce se séparer des deux personnes ayant tenu des propos racistes lors du match contre Marseille",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/football/article/2026/12/08/ligue-1-l-ogc-nice-annonce-se-separer-des-deux-personnes-ayant-tenu-des-propos-racistes-lors-du-match-contre-marseille_6819466_1616938.html",
+        "resume": "Les deux hommes, toujours retenus à Marseille, ont, selon le parquet, accepté le principe d’une comparution sur reconnaissance préalable de culpabilité.",
+        "heure": "2026-12-08T11:27:03.000Z"
+      },
+      {
+        "titre": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
+        "heure": "2026-12-07T20:35:12.000Z"
+      },
+      {
+        "titre": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/sport/article/2026/12/07/deux-salaries-de-l-ogc-nice-places-en-garde-a-vue-pour-des-propos-racistes-en-marge-du-match-contre-l-om_6819152_3242.html",
+        "resume": "Une enquête pour « injures publiques et provocation à la haine dans une enceinte sportive » a été ouverte, lundi 7 décembre, au lendemain d’une rencontre au Stade-Vélodrome, avant laquelle Frédéric Braquet, référent supporteur, et Patrick Vallauri, vacataire du service de sécurité, s’étaient filmés en train de tenir des propos racistes.",
+        "heure": "2026-12-07T17:45:46.000Z"
+      },
+      {
+        "titre": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
+        "heure": "2026-12-07T16:21:38.000Z"
+      },
+      {
+        "titre": "OM-Nice : deux hommes en garde à vue pour des propos racistes tenus avant la rencontre",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/foot/om-nice-deux-hommes-en-garde-a-vue-pour-des-propos-racistes-tenus-avant-la-rencontre_8318424.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Deux hommes ont été filmés en train de tenir des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre, avant le match de football entre l'Olympique de Marseille et l'OGC Nice. L'un d'eux est salarié du club niçois. Ils ont été placés en garde à vue.",
+        "heure": "2026-12-07T14:10:44.000Z"
+      },
+      {
+        "titre": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
+        "heure": "2026-12-07T12:15:32.000Z"
+      },
+      {
+        "titre": "On refait la semaine à Marseille : la palme d’or de la honte pour les racistes de l’OGC-Nice",
+        "source": "La Provence",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQUR3VXVlSTA5cDJWM1l3Mlc5eXZxYjFoUm5oTmJ1Y3h4SUtSdjNvcERMakFqRXV4T3IzaHMwaGxfbGEtLUo1ZXo1emlDbDczbTVTRTJSbHNQY3NRRVFTZFB1amlHLVF3ZlUyVlJwZU1fblY5aFFqdURXLVhyendwaV93NGo3cHZDN2pSWVV0b0tnQlc2cGtXb1V6QWxodlo0alRERU1sZ3AyU1FQLXpYTnZKekZVTTlkeEdBZ0UyZy1SaVNpWWZIY3pTSzJuSmtWS3FFN3VqeHJ0eXV5NUc1SjBjMmM?oc=5",
+        "resume": "",
+        "heure": "2026-12-13T06:18:58.000Z"
+      },
+      {
+        "titre": "OM - OGC Nice. Une peine de prison avec sursis pour les deux personnes ayant tenu des propos à caractère raciste au Vélodrome",
+        "source": "Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQldkZHVHWmcwUUVLNU91V3Rmd1JHdlQ4UFpXNFVWWlAwbnZLUzdOdmNqZm5aeVJvUDl0YVJXaHhLRGVTb1FXanRHdzFhN2JKanNTZE1WWS1BbkdJekJhSk1zTGtmbVQzajlKdVlLWWZPS3dsRlpIYmxWTW5pd3BIb1REU3NRdmZ0QTB1LTJwc3R1cW5RRmIzdnJmck5RSnpHWm5SaTBpLThoSFRqdUtOOXVwdXJFcWNGRERoYTFYTzF1cVpUMG82V0o2ZHNCbnNWX3B3WEpSTkxvTnFMMzFkRFRXNzR6ZXJOZm10Yl9TRDRMc2xka2FEenduQ2g0clQtVzJXR2tiWGFfUjE1M2NkMG9rejJGRzRZR3pucGpyalNfa2ZVUnJYekNRVU5odW5QbmNaaC13?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T14:19:40.000Z"
+      },
+      {
+        "titre": "Ligue 1 : l’OGC Nice annonce se séparer des deux personnes ayant tenu des propos racistes lors du match contre Marseille",
+        "source": "Le Monde.fr",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX2d2b2pkV0VJYk8xdDJCamRjNVJjZFEtQ3VaUjI5ay00aS1Pc3hoMmtMNFZ3d1JjdmdtTzBheW9uRzVNaG4ydFYxczRicVQtVzhzcEFHYnl2MnVvZUhzaXJxNE5OX3FBNDMwREM3STh3QVBrNFM2RnktVVQwMzNGUGQtLTdQaHRmaGtiaDlBaGNxUHcxM25zUlVGa1VpeGx6N0FjT2dlaVU4UTZkVUdmTTctX2g0WFdqNGZKNGliQndaMGVpQXl1NnZMdkFmeTZVUzlodi0zd2tQdjRiNU9tYXcxWVA4RHYwQU1wc0Y0dHBjRVRub2M1dk9saGZDUXp6MHR5bGd5N04yb1B2VkJBOXJaWnA5Um56MFE?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T11:27:03.000Z"
+      },
+      {
+        "titre": "\"Ça sent le sarrasin\" : le club de Nice se sépare des deux personnes ayant tenu des propos racistes au stade Vélodrome",
+        "source": "RTL",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbDJDaUJTNEd1Rk03RnhfcHR4aHdfNDdHMWdMakJUc0pNQWdvRHdqR1dVb09OWkRGanp3NEpVeXpmSU81cWlRN0JUaE82ZkRNUjlLdVNfM196dEU3R0wwb2FvcVRoTzJKX3lxcHk2S0xrdU41MVQ1SXdRdlItTUp4bHdVSmY1N01rVHkwWXVvaWtxTTdtV0h1SEN6N3dvdXo4OGJXWjJCd045UjRGVDktcnh5WE8zb21PQWNic0RpaUVGSVF5WERGOWV0aGFXMHYzTWxIS0s1c29PZUpzYkhQaThLUDB3WmliRjd0ZWx4UUg?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T11:15:47.000Z"
+      },
+      {
+        "titre": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
+        "source": "franceinfo",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:42:43.000Z"
+      },
+      {
+        "titre": "Ligue 1. L’OGC Nice se sépare de ses deux salariés ayant tenu des propos à caractère raciste au Vélodrome",
+        "source": "Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPY2s0YlhPQTg2cDE4SUFLTEhzNmd0MXdQOFhwcHhHeXQzTUx2TW1iTHUwNW40NDI1SXd2cWFSV05HLU5oR2M0WDdvQ1pDQWU1TFRWMVh3cTFPLVFuRWZUZF9DOXJ4LTd2Z01MWU5zUnJuQ1pEV0NzWHNFX2x6OXJFX3JON0JjVVhsZ2ZpV2J2RzlXNVFrNjJjd2tEeXQ2OHFxaTlWRXVuM3pjanNMZ0hYekEzQzRXNXpqdUJoRER3UTJySFViSkFJcUtNVzdSOE5wUEFXbnpSeDZCdnZMUWZGeGpIS0pYTzY3Mk9EQUMtTll0aFNpT0pMTjg3dHdWSlkwSVFzT0lfT0R3N3c1TGctUF9vRkVlQjBQczU4Zg?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:39:02.000Z"
+      },
+      {
+        "titre": "Propos racistes à Marseille : l'OGC Nice écarte les deux mis en cause",
+        "source": "ici.fr",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbllGaDlsVTc1VDlCWjZGdUVDM1lhdnIzOGZwTl94SzY4WXpLc3NmUTNHOTVLWERzTEI5eWlFNXpDTVZEU0pnTEpoZTd4b3E4TjE4SjBocmhvQjJXM1VkVmQ0Y2J2NnhXZEN3YTVfSm10VXp4bXZtRXpFMVphb3lDSDEyaWJfNjhNanNhRnJhQlZvbEEzaVo0ZjYxZDh5amZHLUJnMkg4czZoekZFNkdYbzhtdFZxMGRNZ3loVzdnc3JmcHExTjV4NnNfanFnVWhhVFlpRDJ0ZUtvUG80dFE?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:10:04.000Z"
+      },
+      {
+        "titre": "Les deux auteurs de propos racistes au Vélodrome ne font plus partie de l'organisation de l'OGC Nice",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnhuNlJ1cUR0M1BqOC12VUN3OUQxUXp6SXl4ang1T2I2a28yNTQ3VDRrX3BhOWkwN0dZUy1oSHduUFluMVRyVGdiQXFOUkpjNnRjUXJMMFBQNXBMM1pxZkg5aU5sWHNNbG55cDNhbzU4akdjQkZ1VmZHMEZYbnJpYndmOHJHak1pbG9wdk1rSGpGc3VLdXdaOHZnUXg4bVNGNncyV2RGWXVPRFpUY3J6VC03Y1pmT2RNRE80UzZ6eTZtWnBLRUZNU2dJM1dyRnFxLXFfNk5ZQVFSSkVKa3J5WEJUUm9yZw?oc=5",
+        "resume": "",
+        "heure": "2026-12-08T10:07:25.000Z"
+      },
+      {
+        "titre": "OM-Nice : la défense complètement lunaire des deux hommes de la vidéo raciste",
+        "source": "Foot Mercato",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ212M0xwVEEzbG4xeDJNSzZ6TDBDLTkzQ2VaTWFtLUxDTmFNVlQyUGpTOUpoRWdyRE9YRzlWck9ueE1KcWQ3QldSeXFWYWVteFk3Q0VBVGVielFDWVp2U3JUWk9zZmJ5b3NDTHlMSXpCb1NLUWJ2NDJDcVFaLWZHZFJaRmVWN3pRd1gxUjN0MlJ6QUFuOVhfdmIweWtqUjFFLTZqbzRRcFBSVVNnWnBnbzlseVhSS1l6ZzQxZURxMjZtUQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T18:41:50.000Z"
+      },
+      {
+        "titre": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
+        "source": "Le Monde.fr",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2Vjd3RaQk1zZ0E5S2p0YjB1dXNBTkpfT1JmWGJvVHNKdWM1RHFfd1FyaG9pVlFPejR0a1BHX04zd0lLLVlSaGV4aHVRb0NWRi1YX0NBLWc0TFZLajkxOW5WYTRBSjA2c01qelhfZUhUQVBXZjk1Z1plSE9aemFMU09NcVhobGY2eGRTSWJQMVVqZTRiY0ZvTllIOUFFVFVHQTRPSXRhTUQ5d0NjcE1ScUt4WWtGekdqTnU5bjhVM0sycllnWmJ3alFIalRFNlNDMURnQjRmWUgwZW5DSWV0ZmNKdXRNbFJ5ellTVURvbG41T2NPYk15QkJYamhSOVk?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T17:45:46.000Z"
+      },
+      {
+        "titre": "Qui est Frédéric Braquet, le salarié de l’OGC Nice placé en garde à vue pour des propos racistes en marge d’OM",
+        "source": "Nice-Matin",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVA3NVRYaU5rQnJLRXdyLXVSakVuQlZ1OXdzcFdERm56VTNQUTlXeFZEWlJmMS1falpteENoelhCOFBuTS10N2NtV3I3VmhCYjhuU0pjTzNZSU1sMko2aWI5QzZCd2J6UW54S0RGbVFTcDZMdUxNTDF1ZEpDTER4Vmh3SHJQNkZtSG1XOGo0ZUY3cWN0a2dIQW1RYS1VQWZMelRzUndJb3kzNi1RbXAtR05hajU0ZXE3M282TTR1c0NoYmlIbFZBaTdyYmNTQndVVTd6MjhfRE13Q1U0c3hLLTg2SWhSX0lwSTR2ODd3?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T15:22:12.000Z"
+      },
+      {
+        "titre": "\"Ça pue vraiment ici, ça sent le sarrasin\" : les auteurs des propos racistes lors d'OM-Nice voient leur garde à vue prolongée",
+        "source": "La Provence",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRVpuQkR0blNzNjVZRmxvZHFRUDA2S3djMl9BR095LVY4M2o3cDM2MUw2TWtjVWU1QVpCX0dQNTRZbVItS29HVFhCVEN3bUdMSE82ekIwRHl4d19IeGJrRDVVSVVzUGI3NGI3cjNqUlc5VWVZc0NXdDlzWnlYZnFIS0pmX3BTaFFsNkVWTUd6dVFhZk1BZTBDNDRCVXFuYjJWM0pHWHRsWld6X0VUMDhRRWw4bi00dm92cldzTVF0VGlSenFoQ3VhLXRERHVnRE50TFBla2czREF3akVmX3BibW1iWHlPQQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T12:27:38.000Z"
+      },
+      {
+        "titre": "Deux hommes arrêtés après la diffusion d'une vidéo raciste en marge du match OM-Nice",
+        "source": "Orange Actualités",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbi1kQXhqaTRxVXhwVEFpMDI1V1hQS0dPc0x3RnRJMUNJQXQxaVZJQVV0VG5NVTc0R2NlX2F6bFlZMEpSanh0Tkt0Tjd4WW8wbmJnTlZmSURwSkJfbTM4czc4TTlXbm5MRTZWYlhraGxMVUtlNndsb1hGZzhMelNYX3hZcTZXYmFEOExrME1GMThnbXRXWFhoR3B2Nm02VW1MOUlTVEFhYzQ0YzA2RHNOTWttejFOV2dDWUdJS0pNZ18yaG9JWHJpQlEwaE91Z0IxdDRnOWpDcjhDZ0lJSWxyQWRneVItYnBLZzVsYQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-07T12:26:45.000Z"
+      }
+    ],
+    "redige": true,
+    "imageCommons": [
+      "Nice stade",
+      "Marseille stade",
+      "Nice",
+      "Marseille"
+    ],
+    "chemin": "/sport/2026/12/13/hebdo-sport/"
   },
   {
     "id": "2026-12-12-actu-business",
@@ -34583,130 +35367,6 @@
     "chemin": "/en/riviera/2026/11/17/press-review/"
   },
   {
-    "id": "2026-11-17-en-actu-sorties",
-    "lang": "en",
-    "date": "2026-11-17",
-    "section": "Sorties",
-    "rubrique": "Going out",
-    "emoji": "🎟️",
-    "type": "revue",
-    "titre": "This Nice hotel is a Belle Époque landmark with a restaurant worth travelling for",
-    "chapo": "Where to go and what to do: outings, shows, festivals and tips on the French Riviera. Our round-up for 17 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "This Nice hotel is a Belle Époque landmark with a restaurant worth travelling for",
-        "source": "The Independent",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3YyTzVRS1lqbnQzeUlaamJablNXalVCdDVUdnFwbHdSQ05rZWF0R2Z1OU5SekNqc0RqR1R6bXdEdmlVSjRWcjJOUXY3YmczZGtvaTFOcHFxMWx5bEVsTlVBOG8yNHZNT1pOT2VZbkd5STJsX3FWeDZXdF9IanpZaExKYzZNYnF5ay14VG1BaVNMX1F6SjQ4VXJTWVNuNElzT2dwVXhYWQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-17T14:14:00.000Z"
-      },
-      {
-        "titre": "Indian Actress and Director Nandita Das, Syrian Star Taim Hassan to Be Honored by Doha Film Festival",
-        "source": "Variety",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlBtT01NeHlfZW1MTXJjNHQzaVB5ZUNZTFkta1RjMUNSTHNEc3pnVXNHMUxxYmRLUGJuTUVtRnlOd3lFTFo1VmdVZzMxZXVtMUI4ajJreHdtcllrcl9oLWZ5QVhmRWt1T2hsaUJwWWozZ05MNkJGQkJUdGVFM0I4RWpFQV9ndmZkMjkyeDFqdTBONlFaeEFOMDladjJHcTRnV1NMaA?oc=5",
-        "resume": "",
-        "heure": "2026-11-17T09:49:00.000Z"
-      },
-      {
-        "titre": "Exclusive: Formula E chairman planning multi-company event extravaganza",
-        "source": "RacingNews365",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUdheEFuckdqemNKRlAyVE9mNW9zcS11OEg5NXlNaFZOZWZaRjJFMklMazVXTnBObEk3b2s0QjRubEU1LXFpcnpqMkk3SHlZYW0yaFBuQmR3VEZqc0c0a21VWW5KLXdXVi1nVnc3MlhCNFVhSndDTmNMUWhvc1kyOEgzMjJxcXFvanJmaHVJdG1OX2FnUkxxRWcwclI?oc=5",
-        "resume": "",
-        "heure": "2026-11-17T09:30:00.000Z"
-      },
-      {
-        "titre": "Jung Ho-yeon Eyes Historic Bond Girl Role",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODdjQnRqZzJhTXRaMVpoQm5keHpEbjAwME5kLTJOa3lmT3FGYkg4MWFFeEluZ1NMZWdwMHVaOFlZZUdKWE9DZlhpRTJaNlFIdXlzRktSNUxmQWo0eTk4WUFmRWl5Nm1wb3NUSjk0cHhCRjY4RUJRN3dfRWNXUkpGeHRMM1dvaV9rcUlNNVFB?oc=5",
-        "resume": "",
-        "heure": "2026-11-17T06:34:12.000Z"
-      },
-      {
-        "titre": "What's on at Afrika Eye Film Festival?",
-        "source": "epigram.org.uk",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKRmh4eGlSYlBGUHJma1ZERG1KSnpvWVBPeEFxcGs4ck1aRlk1Tl9paHNKeXJMZ0ZvODdMTUJMSk02TEFJMjdhazRyY2FFSGF6TlppV2V0VHZnZlRzZzAtMnBaRVFkQ0Fo?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T19:25:54.000Z"
-      }
-    ],
-    "auteur": "Théo Marchal",
-    "sources": [
-      "The Independent",
-      "Variety",
-      "RacingNews365",
-      "조선일보",
-      "epigram.org.uk"
-    ],
-    "chemin": "/en/going-out/2026/11/17/press-review/"
-  },
-  {
-    "id": "2026-11-17-en-actu-sport",
-    "lang": "en",
-    "date": "2026-11-17",
-    "section": "Sport",
-    "rubrique": "Sport",
-    "emoji": "⚽",
-    "type": "revue",
-    "titre": "Republic of Ireland talisman Parrott caps dream year with two more goals",
-    "chapo": "Results, transfers and the big moments in sport. Our round-up for 17 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Republic of Ireland talisman Parrott caps dream year with two more goals",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqzjr3yr2z0eo?at_medium=RSS&at_campaign=rss",
-        "resume": "Republic of Ireland striker Troy Parrott reflects on a transformative 12 months for both club and country after scoring a double in the win against Kosovo.",
-        "heure": "2026-11-17T23:10:33.000Z"
-      },
-      {
-        "titre": "Humphries and Van Gerwen into Grand Slam knockouts",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/c6jd7el8d9kyo?at_medium=RSS&at_campaign=rss",
-        "resume": "Luke Humphries and Michael van Gerwen book their places in the last 16 of the Grand Slam of Darts with victories in their final group matches.",
-        "heure": "2026-11-17T22:57:02.000Z"
-      }
-    ],
-    "auteur": "Inès Morel",
-    "sources": [
-      "BBC News"
-    ],
-    "chemin": "/en/sport/2026/11/17/press-review/"
-  },
-  {
-    "id": "2026-11-17-en-actu-tech",
-    "lang": "en",
-    "date": "2026-11-17",
-    "section": "Tech",
-    "rubrique": "Tech",
-    "emoji": "💻",
-    "type": "revue",
-    "titre": "How new US chip restrictions on South East Asia will hit China",
-    "chapo": "Start-ups, cybersecurity and digital life: the latest from the tech world. Our round-up for 17 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "How new US chip restrictions on South East Asia will hit China",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cwq6e2qgvmlgo?at_medium=RSS&at_campaign=rss",
-        "resume": "The new rules restrict chip exports and also access to their computing power, which China relies on heavily.",
-        "heure": "2026-11-17T14:25:45.000Z"
-      },
-      {
-        "titre": "NHS data contract to stay with Palantir until 2029",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg27zpm8w8o?at_medium=RSS&at_campaign=rss",
-        "resume": "Despite calls from some Labour MPs to end the arrangement with Palantir, ministers say a new contract will not be awarded until 2029.",
-        "heure": "2026-11-17T12:00:12.000Z"
-      }
-    ],
-    "auteur": "Nathan Belkacem",
-    "sources": [
-      "BBC News"
-    ],
-    "chemin": "/en/tech/2026/11/17/press-review/"
-  },
-  {
     "id": "2026-11-17-en-hebdo-nice-cote-d-azur",
     "lang": "en",
     "date": "2026-11-17",
@@ -35098,705 +35758,6 @@
       }
     },
     "chemin": "/nice/2026/11/17/hebdo-nice-cote-d-azur/"
-  },
-  {
-    "id": "2026-11-16-actu-business",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Business",
-    "rubrique": "Business",
-    "emoji": "💼",
-    "type": "revue",
-    "titre": "En France, la qualité des soins ne saurait se mesurer à l’accès aux nouveaux médicaments",
-    "chapo": "Entreprises, emploi, stratégie : l’essentiel de l’actualité économique. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "En France, la qualité des soins ne saurait se mesurer à l’accès aux nouveaux médicaments",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/idees/article/2026/11/16/en-france-la-qualite-des-soins-ne-saurait-se-mesurer-a-l-acces-aux-nouveaux-medicaments_6811771_3232.html",
-        "resume": "L’industrie pharmaceutique réclame des mises sur le marché plus rapides pour ses médicaments, arguant d’une perte de chance, non vérifiée, pour les Français. A l’heure où le projet de loi de financement de la Sécurité sociale est examiné au Parlement, les entreprises tentent de faire bouger les lignes en leur faveur.",
-        "heure": "2026-11-16T13:00:11.000Z"
-      },
-      {
-        "titre": "Cibles des attaques de drones iraniens, les pays du Golfe veulent multiplier les infrastructures souterraines",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/economie/article/2026/11/16/cibles-des-attaques-de-drones-iraniens-les-pays-du-golfe-veulent-multiplier-les-infrastructures-souterraines_6811769_3234.html",
-        "resume": "Les projets d’enfouissement d’infrastructures critiques se multiplient dans la région, même si la tendance avait commencé bien avant la guerre au Moyen-Orient. Un nouveau marché de la construction en sous-sol s’ouvre aux puissances étrangères.",
-        "heure": "2026-11-16T13:00:05.000Z"
-      },
-      {
-        "titre": "\"Nous pouvons sortir de la dette\" plaide François Villeroy de Galhau",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/nous-pouvons-sortir-de-la-dette-plaide-francois-villeroy-de-galhau_8284859.html#xtor=RSS-3-%5Beconomie%5D",
-        "resume": "François Villeroy de Galhau, ancien Gouverneur de la Banque de France, estime que malgré la situation des finances publiques, la France peut parvenir à régler son problème de la dette. Pour ses jeunes !",
-        "heure": "2026-11-16T12:43:02.000Z"
-      },
-      {
-        "titre": "Le projet de loi sur le logement examiné à l'Assemblée \"va uniquement dans le sens des bailleurs\", dénonce la Fondation pour le logement des défavorisés",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/le-projet-de-loi-sur-le-logement-examine-a-l-assemblee-va-uniquement-dans-le-sens-des-bailleurs-denonce-la-fondation-pour-le-logement-des-defavorises_8284769.html#xtor=RSS-3-%5Beconomie%5D",
-        "resume": "Le directeur de la Fondation, Manuel Domergue, estime que le projet de loi qui doit permettre la remise sur le marché locatif des passoires énergétiques sous conditions de travaux est un \"sursis supplémentaire\" pour les propriétaires.",
-        "heure": "2026-11-16T11:29:37.000Z"
-      }
-    ],
-    "auteur": "Camille Rostand",
-    "sources": [
-      "Le Monde",
-      "franceinfo"
-    ],
-    "chemin": "/economie/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-culture",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Culture",
-    "rubrique": "Culture",
-    "emoji": "🎭",
-    "type": "revue",
-    "titre": "Les excuses \"profondes et sincères\" de Gérard Depardieu après avoir renoncé à son procès en appel pour agressions sexuelles",
-    "chapo": "Expositions, musées, théâtre, cinéma et musique : la vie culturelle, de la Côte d’Azur au reste du monde. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Les excuses \"profondes et sincères\" de Gérard Depardieu après avoir renoncé à son procès en appel pour agressions sexuelles",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-excuses-profondes-et-sinceres-de-gerard-depardieu-apres-avoir-renonce-a-son-proces-en-appel-pour-agressions-sexuelles_8284877.html#xtor=RSS-3-%5Bculture%5D",
-        "resume": "Gérard Depardieu opère un revirement de taille dans sa défense. Il renonce finalement à faire appel de sa condamnation à 18 mois de prison avec sursis pour agressions sexuelles. Les faits s’étaient déroulés lors d’un tournage en 2021. Il dit aujourd’hui assumer cette condamnation.",
-        "heure": "2026-11-16T13:17:58.000Z"
-      },
-      {
-        "titre": "Les excuses de Gérard Depardieu",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/culture/cinema/depardieu/les-excuses-de-gerard-depardieu_8284874.html#xtor=RSS-3-%5Bculture%5D",
-        "resume": "Gérard Depardieu se désiste de son procès en appel pour avoir agressé sexuellement deux femmes lors du tournage du film \"Les volets verts\" en 2021. Ce qui rend définitive sa condamnation à 18 mois de prison avec sursis prononcée en mai 2025. L'acteur présente ses \"excuses\".",
-        "heure": "2026-11-16T13:11:41.000Z"
-      },
-      {
-        "titre": "Le Dix-Huit : nouvelle salle de spectacle !",
-        "source": "France Télévisions",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjdIVDNKalhWa3JybUtsU0o3X3hlTW9CZUVIbEdXU0xTcU9saGxGV2RIR1NNLUkyV3BwQ2NVeng3SXFlelBWaTZDRXB6djV1YzhYdVFzLXRxdV95TXN4b1ZDUWlleTZpZWV0U09vdlBCZFg3ellUUjlqNVV1Q3RydFdoQUxXejk2RkxFNVhaVWU2MmN5X0lucU1zOHowYkRVdE5kQ0tjTUt5QUhrUktMM3MwQ3dJTlJaWk5NY0xMSnNia2VhTGpBU3ZXcXQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T09:54:44.000Z"
-      },
-      {
-        "titre": "La Belle Époque dévoile ses coulisses au Musée des Beaux-Arts Jules Chéret de Nice",
-        "source": "Radio Monaco",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFdDbEZvTzlGT3pNUlBfeWlVcF9RSHhmQVR3RlZwLWstakk1TWh6dUVIUjlsS196NGd1aGZIRWxVZWp2Z0RZd0liZVNva2VTWllYQ0ZIT1NwWmEwWEdrOE8xQkpSdGJGUWhGSENRYmJRYUpWRndjZ2lveVg0blItZXR4UW5vNlcwY0ttSGR2OVdOeGx0cm1ZcGNwSDBIVXBiblZ6ZUZxcFM2RmRPWmttc21Uc3lhcms?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:38:09.000Z"
-      }
-    ],
-    "auteur": "Clara Venturini",
-    "sources": [
-      "franceinfo",
-      "France Télévisions",
-      "Radio Monaco"
-    ],
-    "chemin": "/culture/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-evenementiel",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Événementiel",
-    "rubrique": "Événementiel",
-    "emoji": "🎪",
-    "type": "revue",
-    "titre": "François Vitrani : « Est-ce qu’Emmanuel Macron va liquider la Maison de l’Amérique latine ? »",
-    "chapo": "Salons, festivals, concerts, grands rendez-vous : l’actualité de l’événementiel. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "François Vitrani : « Est-ce qu’Emmanuel Macron va liquider la Maison de l’Amérique latine ? »",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/culture/article/2026/11/16/francois-vitrani-est-ce-qu-emmanuel-macron-va-liquider-la-maison-de-l-amerique-latine_6811685_3246.html",
-        "resume": "Le directeur général de cette institution diplomatique et artistique parisienne, qui risque d’être expulsée de son adresse historique après 80 ans d’existence, souligne, dans un entretien au « Monde », l’importance culturelle de son lieu.",
-        "heure": "2026-11-16T10:00:09.000Z"
-      },
-      {
-        "titre": "Gérard Depardieu renonce à faire appel et « assume » sa condamnation pour agressions sexuelles",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/societe/article/2026/11/16/gerard-depardieu-renonce-a-faire-appel-et-assume-sa-condamnation-pour-agressions-sexuelles_6811634_3224.html",
-        "resume": "« J’ai été reconnu coupable. Je l’entends et j’assume cette condamnation », écrit l’acteur, qui présente des « excuses, profondes et sincères » à celles et à ceux qui ont « pu en souffrir ».",
-        "heure": "2026-11-16T08:30:29.000Z"
-      }
-    ],
-    "auteur": "Léa Fontaine",
-    "sources": [
-      "Le Monde"
-    ],
-    "chemin": "/evenementiel/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-finance",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Finance",
-    "rubrique": "Finance",
-    "emoji": "📈",
-    "type": "revue",
-    "titre": "Miser sur les risques de catastrophes naturelles rapporte moins",
-    "chapo": "Bourse, marchés, taux, crypto et argent au quotidien : ce qui a bougé. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Miser sur les risques de catastrophes naturelles rapporte moins",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/economie/article/2026/11/16/miser-sur-les-risques-de-catastrophes-naturelles-rapporte-moins_6811732_3234.html",
-        "resume": "Portés par des rendements proches de 10 % en 2023, les « cat bonds » attirent toujours plus d’investisseurs. Ce succès provoque une érosion de leur rémunération au moment même où le risque climatique s’intensifie.",
-        "heure": "2026-11-16T12:00:03.000Z"
-      },
-      {
-        "titre": "Les bons réflexes à avoir en cas de fuite de données",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/pixels/article/2026/11/16/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
-        "resume": "« Données personnelles, la grande fuite » (4/9). Impossible d’empêcher les fuites lorsque l’on confie ses données à des administrations ou à des entreprises. Mais quelques réflexes avant et après la fuite sont cependant bénéfiques.",
-        "heure": "2026-11-16T09:00:50.000Z"
-      },
-      {
-        "titre": "Prudence en Bourse avant les grands rendez-vous de Nvidia et d'Anthropic cette semaine",
-        "source": "Investir Les Echos",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN2xTSFVzMWpDeWFOLWlmaVNoQl84U3R6TlZ2ajVCbW5DZDBDbDliaEFZOU1wQ2t3eTNnZkdJLUI3Uy1SZGt0eHdIeWttUWVxVlNQTmw0a0NJUWtXWkRkWFRRU1pucExjeHpQYzQ3UlkzLVRLOXBmTlNzcVFPRERzUjcwcno0emdTWWlUeHJIUTEzY2dxRXR3aElHWGVKSnZtdm9XeDVMZ0lwcDdRTlE4MWVXazBpMnY5VGplTmtMalpOTkxyUnJKN2ExVDhIclRZblNwTHJmcXFSREI4Y1BTemZHdGhmUk94NUtXSQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T07:35:49.000Z"
-      }
-    ],
-    "auteur": "Hugo Marchetti",
-    "sources": [
-      "Le Monde",
-      "Investir Les Echos"
-    ],
-    "chemin": "/finance/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-monde",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Monde",
-    "rubrique": "Monde",
-    "emoji": "🌍",
-    "type": "revue",
-    "titre": "Des militaires français opèrent désormais en Ukraine",
-    "chapo": "Le tour du monde de l’actualité en quelques titres. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Des militaires français opèrent désormais en Ukraine",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/11/16/des-militaires-francais-operent-desormais-en-ukraine_6811865_3210.html",
-        "resume": "De petits contingents de militaires français assurent des rotations en Ukraine pour de la formation et de la réparation de matériel de guerre, a confirmé au « Monde » une source proche du dossier, à la suite des informations de RFI.",
-        "heure": "2026-11-16T13:42:56.000Z"
-      },
-      {
-        "titre": "Belgique : sans accord budgétaire, le premier ministre, Bart De Wever, obtient un nouveau délai d’une semaine du roi",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/11/16/belgique-sans-accord-budgetaire-le-premier-ministre-bart-de-wever-obtient-un-nouveau-delai-d-une-semaine-du-roi_6811864_3210.html",
-        "resume": "Quatre des cinq partis de la coalition se sont entendus sur un effort de 10 milliards d’euros, mais les socialistes flamands de Vooruit jugent encore insuffisante la contribution demandée aux plus hauts revenus.",
-        "heure": "2026-11-16T13:40:20.000Z"
-      },
-      {
-        "titre": "L'UE \"salue l'initiative\" de cinq pays souhaitant créer les premiers \"hubs de retour\" pour des personnes migrantes expulsées d'Europe",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-salue-l-initiative-de-cinq-pays-souhaitant-creer-les-premiers-hubs-de-retour-pour-des-personnes-migrantes-expulsees-d-europe_8284862.html#xtor=RSS-3-%5Bmonde%5D",
-        "resume": "Ces pays doivent détailler les débuts de ce projet en conférence de presse, lundi après-midi.",
-        "heure": "2026-11-16T13:29:01.000Z"
-      },
-      {
-        "titre": "\"Une très grosse problématique morale et éthique\" : 128 pays réunis à l'ONU pour tenter d'encadrer les \"robots tueurs\"",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/societe/armee-securite-defense/une-tres-grosse-problematique-morale-et-ethique-128-pays-reunis-a-l-onu-pour-tenter-d-encadrer-les-robots-tueurs_8284838.html#xtor=RSS-3-%5Bmonde%5D",
-        "resume": "Face au développement des armes capables de frapper sans intervention humaine, une réunion internationale se tient cette semaine aux Nations unies à Genève.",
-        "heure": "2026-11-16T13:23:03.000Z"
-      }
-    ],
-    "auteur": "Sofia Delmas",
-    "sources": [
-      "Le Monde",
-      "franceinfo"
-    ],
-    "chemin": "/international/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-nice-cote-d-azur",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Nice & Côte d'Azur",
-    "rubrique": "Nice & Côte d'Azur",
-    "emoji": "🌴",
-    "type": "revue",
-    "titre": "Savez-vous vraiment ce que sont les néonicotinoïdes ? À Nice, quatre étudiants en biologie lancent un grand test citoyen",
-    "chapo": "Ce qui se passe près de chez nous, de Nice à Monaco. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Savez-vous vraiment ce que sont les néonicotinoïdes ? À Nice, quatre étudiants en biologie lancent un grand test citoyen",
-        "source": "Nice-Matin",
-        "url": "https://www.nicematin.com/sante/savez-vous-vraiment-ce-que-sont-les-neonicotinoides-a-nice-quatre-etudiants-en-biologie-lancent-un-grand-test-citoyen-10759124",
-        "resume": "Quatre étudiants en biologie de l’université Côte d’Azur sondent actuellement les citoyens pour mesurer leur perception des néonicotinoïdes et de la disparition des pollinisateurs.",
-        "heure": "2026-11-16T13:30:08.000Z"
-      },
-      {
-        "titre": "Edito. Votez Sylvain Durif",
-        "source": "Nice-Matin",
-        "url": "https://www.nicematin.com/societe/politique/edito-votez-sylvain-durif-10762424",
-        "resume": "« Si j’étais président de la République... » On ignore si la quarantaine de prétendants lancés dans l’opération séduction afin de conquérir l’Élysée chantent du Gérard Lenorman dans leur salle de bains, et pas qu’en se rasant.",
-        "heure": "2026-11-16T13:29:29.000Z"
-      },
-      {
-        "titre": "112 euros de loyer par mois au-dessus de Menton : ce village perché cherche d'urgence un repreneur pour son épicerie",
-        "source": "France 3 Côte d'Azur",
-        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/112-euros-de-loyer-par-mois-au-dessus-de-menton-ce-village-perche-cherche-d-urgence-un-repreneur-pour-son-epicerie-3449649.html",
-        "resume": "Inoccupée depuis plusieurs mois, l'épicerie située place de la République au cœur du village de Gorbio (Alpes-Maritimes) attend son futur exploitant. La municipalité a officiellement lancé un appel à candidatures avec un loyer particulièrement attractif pour relancer ce commerce de proximité essentiel.",
-        "heure": "2026-11-16T11:59:55.000Z"
-      },
-      {
-        "titre": "TÉMOIGNAGES. EN IMAGES. \"J'ai entendu les gens crier dans les couloirs\", à Nice, 75 étudiants évacuent en urgence leur résidence touchée par un violence incendie",
-        "source": "France 3 Côte d'Azur",
-        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/en-images-j-ai-entendu-les-gens-crier-dans-les-couloirs-a-nice-un-violent-incendie-provoque-l-evacuation-des-75-occupants-d-une-residence-etudiante-3450267.html",
-        "resume": "Le feu s'est déclaré vers 22h45 ce dimanche 15 novembre au dernier étage d'un immeuble en plein centre-ville de Nice. 500 m² de toiture sont partis en fumée. Les 75 occupants, des étudiants, ont été évacués en pleine nuit et ne savent pas à quelle échéance ils pourront retrouver leur logement.",
-        "heure": "2026-11-16T11:57:16.000Z"
-      },
-      {
-        "titre": "Émission du 16 novembre 2026",
-        "source": "BFM Nice Côte d'Azur",
-        "url": "https://www.bfmtv.com/cote-d-azur/replay-emissions/bonjour-cote-d-azur/video-emission-du-16-novembre-2026_VN-202611160327.html",
-        "resume": "Ce 16 novembre 2026, Laurie Canac vous donne rendez-vous pour démarrer la journée avec un tour de l’actualité locale de la métropole nicoise.",
-        "heure": "2026-11-16T08:00:00.000Z"
-      }
-    ],
-    "auteur": "Lucas Giordano",
-    "sources": [
-      "Nice-Matin",
-      "France 3 Côte d'Azur",
-      "BFM Nice Côte d'Azur"
-    ],
-    "chemin": "/nice/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-sorties",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Sorties",
-    "rubrique": "Sorties & loisirs",
-    "emoji": "🎟️",
-    "type": "revue",
-    "titre": "« Un vrai, avec une scène, des rideaux rouges, des paillettes et des lumières » : cette auberge près d’Antibes a été rachetée et transformée en cabaret",
-    "chapo": "Que faire, où aller : sorties, spectacles, fêtes et bons plans sur la Côte d’Azur. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "« Un vrai, avec une scène, des rideaux rouges, des paillettes et des lumières » : cette auberge près d’Antibes a été rachetée et transformée en cabaret",
-        "source": "Nice-Matin",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZ1JhRnpqcVBrUGk4aVAxWVlEWUVkdlRINlVSS3RUMzE1bVhscXNLTmRTX25fY08xM0ZZV0J4Q0hMcVFtRzVmQ1lHT01rcFVXZUM4bE5tVkVuemxiS1hDZmJXZjJydVpndEN0REUycTZhMDhQMGlIYy1JUjVlUWtFNHZvZkZ2LVkzX1N1YU8wTVlpeWhHSlFubW81UVNBX19aaG9UTnRQdjFZQnFIZUZkR2p6ZlI5Y3FKblFzXzNRNHk0RWg0V0c1cEpiYVYwWmM4eVM5MDVIXzJXbGJmdzl3MzZrcmVLSXg5cUNZb090NzI2OUMwdEVGNW1WNWhWNm8ybWN4bHMyVlhwNlVtLUdXNTc3M1Q3emVCMDlXMmtXTE9YQQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:30:09.000Z"
-      },
-      {
-        "titre": "Noctua Riviera : épicerie de nuit de Cannes à Monaco",
-        "source": "Nice-Presse",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KQnZUcTNIaG40UjFSbDU5Rm1Edk9BZGxidlJXanFkUmlYYWFwZDUyOEF5eEJBLWUyUE9Db2FfNVZ6a0haYXBiUS1ERUt2YXd6S05CM2wwUm1LR1M1dXVuMHJB?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T05:58:49.000Z"
-      },
-      {
-        "titre": "Cet ancien restaurateur très connu à Nice est devenu artiste et fait de la poésie avec presque rien",
-        "source": "Nice-Matin",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa3BFS0FOTUxLQVJHVVZBdTZIaG1hTTMxOUNxZ2p5eEloVmw4dEpGM2pQMnVVYks4WHRyZC1hbFZyWm1NOUJRQjNackhaU0QyYjVkdnZ2a0M4anIxVGZUbnJVblhxZUxLTHQ2bk5jYld0MFAxc2o3LWxhekF4UkdkMExkRy1vOVZiQVR0bjNKQlcyUXRxaGlvNHNKU3o4Y1lNS3hxV0NFMjBuT19xeDl4cFd2V2tMbmRlNmNZazFmdlVfUkVUaWd5a0MxUUc0cVpBRWxBMzZldEYxQQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-15T09:45:03.000Z"
-      },
-      {
-        "titre": "Festival Femmes en Scènes : projection ciné-concert à la Cinémathèque de Nice",
-        "source": "jds.fr",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXdoNmZSVVhXU2pzX24xWmxXZUFVa1BHSE5DOUQtcDU2RHRZd1l0OWhUMzhqNV9vWEUwQWNrSFgwZ2g0aEZVcFpEcC1vVlNmREoweUlyVE1iUndZdmROcXNSWV9WRkdEV1hWakJtdjN3d1drVFJDbEFDNEQzYjhiVF96WjdPUktnVzJYMVM3R2YwNjBUekFfZGxuWUppNmJSc2lYQnFYNTdXeDEteVJNNURjZmJqclNFdVZneVVDTEkwd3RXaFE?oc=5",
-        "resume": "",
-        "heure": "2026-11-15T00:45:41.000Z"
-      },
-      {
-        "titre": "Concert de nyckelharpa au Palais Lascaris de Nice",
-        "source": "jds.fr",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWtrQnBydWFtZGthampWOEFXN3VyeE1yQTdLbXlxRlRKWlRMajM0VzRyT25ScDVhbHNRQmx0QWp4UHZpX2pQUl9ldUl2aERXVl9jQ0lHbWtVbmpGenJfLUpMX1RxWFRRYXpYU3h0dklubjZ5dXRvT0QtYjV1dUMtSzdRZFVwSE5kbjdqTThDRk0zVGFILWJJ?oc=5",
-        "resume": "",
-        "heure": "2026-11-14T23:10:33.000Z"
-      }
-    ],
-    "auteur": "Théo Marchal",
-    "sources": [
-      "Nice-Matin",
-      "Nice-Presse",
-      "jds.fr"
-    ],
-    "chemin": "/sorties/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-sport",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Sport",
-    "rubrique": "Sport",
-    "emoji": "⚽",
-    "type": "revue",
-    "titre": "L’attaquant Romelu Lukaku, meilleur buteur de l’histoire de la sélection belge, annonce la fin de sa carrière internationale",
-    "chapo": "Résultats, transferts et grands moments du sport. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "L'attaquant Romelu Lukaku, meilleur buteur de l'histoire de la sélection belge, annonce la fin de sa carrière internationale",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/foot/l-attaquant-romelu-lukaku-meilleur-buteur-de-l-histoire-de-la-selection-belge-annonce-la-fin-de-sa-carriere-internationale_8284667.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Le joueur de 33 ans a partagé la nouvelle, lundi, sur ses réseaux sociaux.",
-        "heure": "2026-11-16T12:04:11.000Z"
-      },
-      {
-        "titre": "Du tennis au pied des tours dans les quartiers Nord de Marseille",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/tennis/du-tennis-au-pied-des-tours-dans-les-quartiers-nord-de-marseille_8284646.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Guy Pinna installe depuis vingt ans des filets de tennis au pied des immeubles des quartiers Nord de Marseille pour faire découvrir la discipline à de jeunes enfants issus de familles modestes.",
-        "heure": "2026-11-16T12:00:02.000Z"
-      },
-      {
-        "titre": "Pour Jürgen Klopp, le sélectionneur allemand, « un changement aurait du sens » à la tête de la FIFA",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/sport/article/2026/11/16/pour-jurgen-klopp-le-selectionneur-allemand-un-changement-aurait-du-sens-a-la-tete-de-la-fifa_6811702_3242.html",
-        "resume": "L’entraîneur de la Mannschaft a appelé, dimanche, au départ de Gianni Infantino, estimant que le patron du football mondial « a fait pire » que son prédécesseur. Les postulants à l’élection à la FIFA ont jusqu’à mercredi pour déposer leur candidature.",
-        "heure": "2026-11-16T11:33:06.000Z"
-      },
-      {
-        "titre": "Nice-PSG, le 21 novembre 2026 : à quelle heure et où regarder le match à la télévision ou en streaming, en France et à l’étranger",
-        "source": "Sortir à Paris",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVmVFaW5EblJJRGJBdXYzaXBNcmxRbkZJa0Jpd29nc0Z6UVFtNHdBREZPWE9YbHFocHdSNExYYzBYM3BaQTRNcW1uZ3d1UDJPV1dKUHI3ZE5WLXlVZXJkclhaY0hobTZjYmI2bWRwdVFjMnBRZFJWR1ZzVlYwVmFwc1JPZnd0TmlCQ0E4cUlXLUJIU0JYWWFuRFJDS2k4Q0YwZEQxUWE2cUZQdkE3aUhrM25CaXhXSVRjZWxxRUdtTlA2cVdITTQ3Y2tqaThFeHJaOTIzTVBKSExZdEdGVHhCUUk0ZU5MVnRaY1dBdGpucWl5VU41ZTkwX3Y4UmNlV0JrYmx1THdJaFl0YzhvWFI5SnBB?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T11:02:46.000Z"
-      },
-      {
-        "titre": "Nice – PSG : Des retours pour le match de ce weekend ?",
-        "source": "Paris Supporters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDVIT1NPdGZ0eGMyY1hZRmNvY0ZDRWVTekRnMnE0bDFPYkxBXy1UNzdGdkpJZkZDOXdRMWxpdWpqYlNidEtubDFXRDdYY0ZKUlJPc0l6eEY2RXF0UUZ5bDAzWDF6Mm9PRFFKMHFUWXhTTlA0YWlaVFk5UTBoQ0IteW9TMEJ1ankybnkxUHFjLV9yd1dpbWk0ckZlM0VGcWktM2hSbEZFYkQ4bVRPdkE?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T10:33:02.000Z"
-      }
-    ],
-    "auteur": "Inès Morel",
-    "sources": [
-      "franceinfo",
-      "Le Monde",
-      "Sortir à Paris",
-      "Paris Supporters"
-    ],
-    "chemin": "/sport/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-actu-tech",
-    "lang": "fr",
-    "date": "2026-11-16",
-    "section": "Tech",
-    "rubrique": "Tech",
-    "emoji": "💻",
-    "type": "revue",
-    "titre": "Cyberattaque contre des réfrigérateurs: l’Union européenne pourrait annoncer ses sanctions d’ici un mois, c’est en tout cas ce qu’espère Jean-Noël Barrot, ministre des Affaires étrangères",
-    "chapo": "Intelligence artificielle, start-up, cybersécurité : les nouvelles du numérique. Le point du 16 novembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Cyberattaque contre des réfrigérateurs: l'Union européenne pourrait annoncer ses sanctions d'ici un mois, c'est en tout cas ce qu'espère Jean-Noël Barrot, ministre des Affaires étrangères",
-        "source": "BFM",
-        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQMVdHRTRMVHk1U3c3dlpseTFFUlc4ZHp3OGF2aWkwUVFWVkM0ZnhYdTBzZGlqSldNZEt0WTNWdnpSWXYwbFN3V0hWWFh1TGl6NThsRnltRnRUMng5dU41bDZ2WFdpWU5GR1ZBRVFzNTJkSDNsWDZDTFRvT0FJSlplUnZWQ0t3d190bU5UOVBtNGE2dFl2LUZDMWc2RG4wT2kwVjZCMWd4d3Q0LXpuVWdZVmk1cG9lYmVTOTY5VnU1ZlY0SUpFUkJDcFY4anRqUjJmZS1RNFhEZ20yeW50VnJqOFN0THZYQnR0dWMtQ1c0a2dTdUIxaDhaV3JkU3VtZmQzVzFHWmpoc0VBNW5KTkNnZWxTNUl1NndTejUzYk92aklHbk5KaDVmSi1sUVVuNHJ0R2FlZ2pqMFV5MFVCN2dNZ2FYLVVHeFhOUUd6OEkyZTFnVUtWZkd1a3JlZG1VRVRBclp6eg?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T13:40:32.000Z"
-      },
-      {
-        "titre": "Les médias de LVMH, dont « Le Parisien » et « Les Echos », signent un accord avec OpenAI",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/pixels/article/2026/11/16/les-medias-de-lvmh-dont-le-parisien-et-les-echos-signent-un-accord-avec-openai_6811772_4408996.html",
-        "resume": "Les contenus des médias du groupe LVMH seront mis en valeur dans ChatGPT, l’agent conversationnel d’OpenAI. Parallèlement, l’accord prévoit le « déploiement des outils OpenAI et de ChatGPT Enterprise pour les équipes » des médias concernés.",
-        "heure": "2026-11-16T13:06:21.000Z"
-      },
-      {
-        "titre": "La séance est ouverte ! - Cybersécurité et résilience : vote solennel - 17/11/2026",
-        "source": "LCP-Assemblée nationale",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjJmMEIxUXFocWF4R3FnQzg1dEtYSVlRc1JkVWt6aEtJQ0xKS0ZnZV9RcXBnaUItLUloWHFqazdlcldSakl6Nm5PYjViNENxUER2dDVwMGFreTBwLUt4MExNZ2hVbjJBYThaNmlrdG1UNlUwcGZRYXdsM1NGNWM2TDFVWXZIWmZCRVRHUll2U25aZlVGVFhXU2owUlFKQVpnQTN3TTNtcmY?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T12:46:15.000Z"
-      },
-      {
-        "titre": "La Jordanie interdit Telegram, accusé de contribuer à « l’extrémisme », après l’attaque meurtrière d’une église",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/pixels/article/2026/11/16/la-jordanie-interdit-telegram-accuse-de-contribuer-a-l-extremisme-apres-l-attaque-meurtriere-d-une-eglise_6811768_4408996.html",
-        "resume": "Le royaume souhaite contrer « toute tentative de propagation de la radicalisation et de l’extrémisme » et appelle ses citoyens à la vigilance sur les réseaux sociaux.",
-        "heure": "2026-11-16T12:36:45.000Z"
-      },
-      {
-        "titre": "Cybersécurité : pourquoi les PME de la Côte d’Azur prennent un risque majeur",
-        "source": "Nice Premium",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWpFbnQ4UXlubUZuZ3BpSWlNb09weWZLUl9wcElMeTViRklNTlhvbGtONERSSkV3eGt2NHJXTm93WlBHQXY4WlVWbnkxOWhoWm8ya0lCRUY4ZzU3VXV2RF93R0xFWElYNFR0SFlwdnA3Z1dwS0d6aVBtblBRUWVkZDg3V1Z5TUZpOUt6VU8yOWV3dTBVaFduQlQ3VjRFQXFCX3dXMXJKaTBoa2pISTlUU1hNVQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:04:15.000Z"
-      }
-    ],
-    "auteur": "Nathan Belkacem",
-    "sources": [
-      "BFM",
-      "Le Monde",
-      "LCP-Assemblée nationale",
-      "Nice Premium"
-    ],
-    "chemin": "/tech/2026/11/16/revue-de-presse/"
-  },
-  {
-    "id": "2026-11-16-en-actu-business",
-    "lang": "en",
-    "date": "2026-11-16",
-    "section": "Business",
-    "rubrique": "Business",
-    "emoji": "💼",
-    "type": "revue",
-    "titre": "Create more jobs for under-25s by cutting National Insurance, key report urges",
-    "chapo": "Companies, jobs and strategy: the business news that matters. Our round-up for 16 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Create more jobs for under-25s by cutting National Insurance, key report urges",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
-        "resume": "Some parents are so desperate for their children to find a job that they've offered to pay their wages, one hairdresser has told the BBC.",
-        "heure": "2026-11-16T13:19:33.000Z"
-      },
-      {
-        "titre": "Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidia boss",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-        "resume": "A number of tech figures want the board of the AI chip giant to give Jensen Huang his job back.",
-        "heure": "2026-11-16T12:20:49.000Z"
-      },
-      {
-        "titre": "Marisa Vetula joins OhioSE Business Development Team",
-        "source": "The Highland County Press",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalBCdGRGQzBOME5XLVZ5U2xOQWJ5ZUdXMWNvWThQY1lsNjhvY0stTjRuc19PSDZ6QXVKaTFZRV9qb0tKSDY2cUJOU3pNZ0p4Wm1ZYWtkc1JsUDM3N2w1UHFtanhvTzRrcDNuRXVQQTM1WVBuUDhjYlNVVllFU2ljZXJUeUQtZW5rTmh4WHdwTS15T0J4Q2VJWk9B?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T02:51:18.000Z"
-      }
-    ],
-    "auteur": "Camille Rostand",
-    "sources": [
-      "BBC News",
-      "The Highland County Press"
-    ],
-    "chemin": "/en/business/2026/11/16/press-review/"
-  },
-  {
-    "id": "2026-11-16-en-actu-culture",
-    "lang": "en",
-    "date": "2026-11-16",
-    "section": "Culture",
-    "rubrique": "Culture",
-    "emoji": "🎭",
-    "type": "revue",
-    "titre": "Art exhibition in Storrington",
-    "chapo": "Exhibitions, museums, theatre, film and music: cultural life, from the Riviera to the world. Our round-up for 16 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Art exhibition in Storrington",
-        "source": "SussexWorld",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3V3Z3M4WGtFUzJMX2FnN2hvbWlDZ0FrVm9IN1E0Xy1xd0xTUk1MR3dDTVpReFd5NVM3dzhwWkFWWUxIN0dlLTVBR3Y5ODZvcEF1R0piZHVJMjdmSjRUdDhNVXVCNU1waHFCNEtELVdwcVNLMlRFTV9mWWZnejhndmlvMjlQQQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T10:11:00.000Z"
-      },
-      {
-        "titre": "Édith Piaf Comes Back to Life in Monaco: Nathalie Lermitte Stars in a Free Show on November 18, 2026",
-        "source": "Montecarlo Living",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUmlvd1NJNkY5bm9GVDhKSkdITWJqcEE3SWVsbWxvdUp4WmNOejVsY2FnamdQTWNCajV6b3ktME93OTdqYkZ6VTVvZjdyMG5hX09XdGZHQWx4NkNURDhpQ3JQSmJVOGNCTG92dXJ5QVZtaWlyTjRqdkZlUTc4MFFEclcwNjRDLWlEem52a0tIaTR6YUs1eWpmRnZPM1AzTVZ5aWJpYlp1QU5VZTBQMGxHNF93V0ZQVnBNeVpIbHMtMHNwSzgwcW1ua2xTWGt4Vk10QjhFV3RTSEU4VnppUlE?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:03:37.000Z"
-      },
-      {
-        "titre": "Reclaiming Mary Cassatt: putting overlooked American artist back at heart of impressionism",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTENIODNWRTJHMVdPWTFabm1zRXdWVlJfeXNPVG9VeXdxRHlrdC05b1JXUGlZaXNDbVM1YWtvOWR5QkdRTmpMTG9mbFdNM3V6X0YzMElPTGV0Rjdlc0VLZWROOGRVanZULVNzYUhWOVlzbTRPVjdGRmw5NlFEN1A2TGVfZXNna2tQTnF1RWxjRHY3VXcyT2FYVHgtY0RqTmwtb21kRTByVXlubjlfYU00SkZfaWRKSkdINVhJcEY2UE4zeFFxeWphX0NoaUx1aFZtQ3N6Qmh4YTBHQQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T02:30:00.000Z"
-      },
-      {
-        "titre": "Francis Picabia Exhibition, Mediterranean, the Azure Studio, at La Malmaison in Cannes",
-        "source": "Arts in the City",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMk5ycjBXYWxjWEdUSEFvZ21ZQ3VwMjJfdUV3QlFPZ2VkcFZZNWZSMHBfSU1wV3RRNFQ1V3otQmJfeHlYWkJVd1R2ekhfZXhIT25fMHEtSDd4amZ2anhpWjk4MXdYNm9GaUY0d2VHdzVKbUNJbDN6ZGlUTU0wQ2pHWDlmS2ZDWTU0eXJTUUQ2SlNTbU1GeWhhcUFnbVBRd2ozYS1ieWlVX3RGTF9qUHk4Y3ZWbXhxZFRBUE9VUE1Cdjdadw?oc=5",
-        "resume": "",
-        "heure": "2026-11-15T20:03:17.000Z"
-      },
-      {
-        "titre": "ARTnews Awards 2026 Best Thematic Museum Exhibition: “MONUMENTS”",
-        "source": "ARTnews.com",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1dNZXljbGd2SlFIaG9CQ1NWUW9xZzVQRE1iWmxlUmVnelIzV2hvLVY2aXIwd25BS0pJdWd2eEFwNlNvTGx1eW0tU1g4UGgtQlczRWphdmtBam5vdEd6V2p2QkJSekFoeTRVNTRnTHhkR0lMWVZiS1ZSU0FlZ1ZhQWlXYlZEOC15UTUzcUdkTnNXdmdxeFQxQUlaZ3k5X3lSMHUzV01GTnpSbWhT?oc=5",
-        "resume": "",
-        "heure": "2026-11-14T22:50:00.000Z"
-      }
-    ],
-    "auteur": "Clara Venturini",
-    "sources": [
-      "SussexWorld",
-      "Montecarlo Living",
-      "The Guardian",
-      "Arts in the City",
-      "ARTnews.com"
-    ],
-    "chemin": "/en/culture/2026/11/16/press-review/"
-  },
-  {
-    "id": "2026-11-16-en-actu-evenementiel",
-    "lang": "en",
-    "date": "2026-11-16",
-    "section": "Événementiel",
-    "rubrique": "Events",
-    "emoji": "🎪",
-    "type": "revue",
-    "titre": "Russell Brand prison message denying rape 'appalling' and being investigated, No 10 says",
-    "chapo": "Trade shows, festivals, concerts and big gatherings: the events industry today. Our round-up for 16 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Russell Brand prison message denying rape 'appalling' and being investigated, No 10 says",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm9d7pe8y559o?at_medium=RSS&at_campaign=rss",
-        "resume": "The victims' commissioner for London says the message, broadcast by Brand's wife on their YouTube show, will \"certainly retraumatise his victims\".",
-        "heure": "2026-11-16T13:40:27.000Z"
-      },
-      {
-        "titre": "Shakespeare chief threatens to resign over Birmingham move",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm752wdrw0zqo?at_medium=RSS&at_campaign=rss",
-        "resume": "Michael Dobson says he is \"very unhappy\" as Stratford is where \"people go to dream of Shakespeare\".",
-        "heure": "2026-11-16T12:20:52.000Z"
-      },
-      {
-        "titre": "Live: A series of events on science and technology, innovation, and digital transformation in the construction industry.",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVFHdV91NkVfMVBYVHVXLTZCWmJJblhHbWFUMjFjZFA4d09JUzg3NkY3QjZTSEZOSjZDR3lWM3U1djlLdHlLRnRxZ1BQUFBlQkFVTDdrX2djaWtYOUpEeVlQaHY4WC1MV1QyeEZqeU5UNEZzdFotTU50dUJ0UjRRVk40UHRfdUJwekFrN1hIVGFOeDNXSnFGTkh0cmxxTWVwWHk0dW5n?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T01:44:01.000Z"
-      }
-    ],
-    "auteur": "Léa Fontaine",
-    "sources": [
-      "BBC News",
-      "Vietnam.vn"
-    ],
-    "chemin": "/en/events/2026/11/16/press-review/"
-  },
-  {
-    "id": "2026-11-16-en-actu-finance",
-    "lang": "en",
-    "date": "2026-11-16",
-    "section": "Finance",
-    "rubrique": "Finance",
-    "emoji": "📈",
-    "type": "revue",
-    "titre": "Nasus Pharma appoints Nir Sassi as chief financial officer By Investing.com",
-    "chapo": "Stocks, markets, interest rates and crypto: what moved today. Our round-up for 16 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Nasus Pharma appoints Nir Sassi as chief financial officer By Investing.com",
-        "source": "Investing.com UK",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0F2RXVCcmpmTVMtWlZmWGJVY1J5aTU1Ujg4dHRVbzNxXzVheHB1azlZa2RGLUpNSlctMFBabVlQQXUyUDk2Nk1iSDN4Vk1Hb1hrekNRaHZobnB5UGxoZHIxVXh2dUFXVDNxT1JrU3lLdExPNTlYMGl6clI5S0JuaXdUdUYtSFdBeWtuQ2xlX1FaLWgwQkE3Y1RSQ1FiclZwSWNnaVpHYXdYN09IMmMxWWFqTXZIMHFCbC1n?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T13:10:00.000Z"
-      },
-      {
-        "titre": "Form 4 Globalstar Inc: Rebecca Clary (VP & Chief Financial Officer) For: 10 November",
-        "source": "Investing.com UK",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMDl5NWpzaEwwZnpJUm5BVUNWVXB1dXlSclJJSHdtZndGSURzMDFsWUxiRU9WSlJLN1hpTllYZW55Y1RmSTBKYUJSZ3RnNXJ2Z0ZUcTVBLXpEOVhfanRuRGYyM3NOQzF0ZWpVQlNlVkVXWUpBWnJJTVg2ODZ3ZllWemJKeG5HYTg4a1h5YlduaDg0a1dGVjZMdHloSEZHWVl3Tlh5RmpYOGFEazJSRVFJYnhndmhGM1V0Z2Z3b1hvMDBBMEgwRlBqNWVOSTV2WUluRWtQd3dsNA?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T12:20:00.000Z"
-      },
-      {
-        "titre": "If the stock market tanks this week, watch this FTSE 100 share",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQi1qSTRwNlY4QzVaWk85MkdwTlg2WG5ONEtIcGt3NUhfeFBkZlQwTVRwOVBmZE1Gc094TzItNjJ4RVp6aVRaSmY3Yi1kOW40VVVkcmY0MjFWZTBjMGVURXVXd3U0N1cwaVo0NzZSbGsyVkRYcmYyX19rRXU5UUdtMGlVcGE?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T11:35:31.000Z"
-      },
-      {
-        "titre": "Financial Markets Daily Report 16 November 2026",
-        "source": "CaixaBank Research",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjNubXlqYm9mSGlDLVlGSDhUVHc2TThULVFHOFpwbXllR2lKSmpYWUNQcV9XamxXekdtbXp3YS02UlY1YXVES19IQXM1UFVRcWxYNWIydlFBWnkxc3RiVWhjbVdfUmk1ZnFROXhKMXFsZGxNWm16S2lkMUNqX0FLTVNJUHE2TG1hZVpMS21STlZVd0tjT2pfYm5KVEhCZw?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:11:27.000Z"
-      },
-      {
-        "titre": "CIO Weekly - Earnings season: Solid earnings growth broadens out",
-        "source": "Coutts",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkRuZC1DX21IeHFpNzV0TGJUVHNwWkMtQVRDdHpFMXNOWklhUWZWQzJ5b25qMVRMQ2JYRUxRUTNvcmo0NElVdTY2OGVFUzVvc2dHZG1SeEhNbExrd3JJU3RnM1ZzSUtQSjNaSF90UTM4ZjlidDQ5dXQ4N2J2WXYxUHdPYUM3WE9DN2dnbEhpWG80N0U0RDlEVTR0SmViZw?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T08:03:03.000Z"
-      }
-    ],
-    "auteur": "Hugo Marchetti",
-    "sources": [
-      "Investing.com UK",
-      "Yahoo Finance UK",
-      "CaixaBank Research",
-      "Coutts"
-    ],
-    "chemin": "/en/finance/2026/11/16/press-review/"
-  },
-  {
-    "id": "2026-11-16-en-actu-monde",
-    "lang": "en",
-    "date": "2026-11-16",
-    "section": "Monde",
-    "rubrique": "World",
-    "emoji": "🌍",
-    "type": "revue",
-    "titre": "China: World peace is objective of our meeting with Trump and Putin",
-    "chapo": "Around the world in a few headlines. Our round-up for 16 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "China: World peace is objective of our meeting with Trump and Putin",
-        "source": "The Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREdSa0JHMGdyZllsTy1aLTVlVnIzSmptdFlyR2hLUzZkMVZ4dEZUam9BVzRnSGdrMWZFRnZHYy1nLUhsMGZLbk15dTlZLUtmMnd1emNneVZlUFRRVXV5WkRaMW1hd0xrZzh3cVJVTl9XSUJnRmROU1FZd3ljWXVMeEswVUtKS0IzVHgzMEgzQ05Hc1pQc0k0cm0yRjE5NlNQbkM3ZFhMejAtc0U?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T13:30:00.000Z"
-      },
-      {
-        "titre": "Ukraine hits Kerch bridge between Russia and occupied Crimea",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTEZvZ1pFSGNkdXh4bXdESEZXLVpHdHFIMWJnd0VLVDhrMHBaUVF3c2VHNVZEOU95cWk1UzE5RWFyQmJFLUFfTjlEbzRteXBOa0RVdFFtTzdQN183V2htYzBMSGprcEZQVHdWTDgzbnRpY1pSUjhpeW5adklHMU02VDFfZkhTQUNoZEhkSEZ3TXU3cWw5VExLdHRJRQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T13:14:00.000Z"
-      },
-      {
-        "titre": "Five EU countries expected to announce migrant deportation centre in Rwanda",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cw987343352go?at_medium=RSS&at_campaign=rss",
-        "resume": "Germany, Denmark, Austria, Greece and the Netherlands are expected to announce a \"return hub\" for failed asylum seekers.",
-        "heure": "2026-11-16T12:54:44.000Z"
-      },
-      {
-        "titre": "Ashes of exiled Nobel Laureate Miguel Ángel Asturias returned to Guatemala",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cvde1klewg88o?at_medium=RSS&at_campaign=rss",
-        "resume": "The poet, writer and diplomat died in Europe in 1974 having been forced to leave his native country.",
-        "heure": "2026-11-16T12:42:14.000Z"
-      },
-      {
-        "titre": "Registrations officially open for the inaugural FIM Yamaha R7 BLU CRU World Cup",
-        "source": "WorldSBK",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEpoQXBBWDZBOTAyVlpQRUMtZnFsR2hGZWN0VXdLb1RsWkJaMm80SnpmTmE0UDlITm5yR2Qtdm9OQ19hTVFQS0ZzTkJmbGVuOGFaYVR3bTUzUXBkdk5KU0RCX2ozLXQ2NER4VnByNUVMSVRjME5FVE5FYmxBRmI2V2h2R09SdXVRM2NEZHZ1TGFkUkFBZUo5VTFublZSb190QlN2LWhUeWtHdjNxcGlGaW5OOGlUckR4cHptYXd0a0Z5dmpmX3phVUhXTQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-16T11:13:34.000Z"
-      }
-    ],
-    "auteur": "Sofia Delmas",
-    "sources": [
-      "The Telegraph",
-      "The Guardian",
-      "BBC News",
-      "WorldSBK"
-    ],
-    "chemin": "/en/world/2026/11/16/press-review/"
   },
   {
     "id": "2026-11-16-agenda-semaine",
