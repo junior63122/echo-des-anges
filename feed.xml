@@ -5,9 +5,27 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 06:25:42 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 22:54:01 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>L’agenda de la semaine sur la Côte d’Azur, du 14 au 20 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/14/agenda-semaine/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/14/agenda-semaine/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-14-agenda-semaine.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>International : ce qu’il faut retenir de la semaine du 8 au 14 décembre</title>
+    <link>https://echodesanges.fr/international/2026/12/14/hebdo-international/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/international/2026/12/14/hebdo-international/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+    <category>International</category>
+    <description>75 informations publiées par 2 médias en sept jours. Au programme : « Raoni, le visage de l’Amazonie, est décédé », « guerre en Ukraine : La Russie et…</description>
+    <media:content url="https://echodesanges.fr/img/stock/monde-5.jpg" medium="image"/>
+  </item>
   <item>
     <title>Sport : ce qu’il faut retenir de la semaine du 7 au 13 décembre</title>
     <link>https://echodesanges.fr/sport/2026/12/13/hebdo-sport/</link>
@@ -439,24 +457,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>Le maire de Nice a rendu publiques jeudi les conclusions de l’audit financier de la Ville et de la Métropole. Dette élevée, dépenses importantes, travaux…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/audit-des-finances-de-nice-eric-ciotti-charge-la-gestion-est.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Agression à l’école Clément-Roassal : les enseignants en grève, la mère d’élève en détention</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/agression-a-l-ecole-clement-roassal-les-enseignants-en-greve/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/agression-a-l-ecole-clement-roassal-les-enseignants-en-greve/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:20:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>Quatre jours après l’agression de la directrice et d’une enseignante de l’école maternelle niçoise, le personnel du groupe scolaire a cessé le travail…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/agression-a-l-ecole-clement-roassal-les-enseignants-en-greve.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Vie chère : après les 5 000 manifestants de jeudi, les syndicats appellent à un « acte IV » samedi à Nice</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/vie-chere-apres-les-5-000-manifestants-de-jeudi-les-syndicat/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/vie-chere-apres-les-5-000-manifestants-de-jeudi-les-syndicat/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:10:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>La mobilisation contre la vie chère ne faiblit pas sur la Côte d’Azur. Salariés, retraités, étudiants et lycéens ont défilé jeudi à Nice et à Cannes ; un…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/vie-chere-apres-les-5-000-manifestants-de-jeudi-les-syndicat.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
