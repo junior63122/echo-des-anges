@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 16 Dec 2026 07:42:18 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 16:05:26 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Économie : ce qu’il faut retenir de la semaine du 10 au 16 décembre</title>
+    <link>https://echodesanges.fr/economie/2026/12/16/hebdo-economie/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/12/16/hebdo-economie/</guid>
+    <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Économie</category>
+    <description>17 informations publiées par 3 médias en sept jours. Au programme : « Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort…</description>
+    <media:content url="https://echodesanges.fr/img/stock/business-azur-1.jpg" medium="image"/>
+  </item>
   <item>
     <title>Nice et la Côte d’Azur : les faits marquants de la semaine du 10 au 16 décembre</title>
     <link>https://echodesanges.fr/nice/2026/12/16/hebdo-nice-cote-d-azur/</link>
@@ -448,15 +457,6 @@
     <category>Événementiel</category>
     <description>De janvier à mars, Monaco et Cannes enchaînent les grands rendez-vous internationaux. Les dates déjà annoncées par les organisateurs.</description>
     <media:content url="https://echodesanges.fr/img/entreprises/calendrier-hiver-2027-rallye-cirque-midem-mipim.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Agnès Costa, la sœur qui porte Fragonard jusqu’à son centenaire</title>
-    <link>https://echodesanges.fr/economie/2026/11/07/portrait-agnes-costa-fragonard-centenaire/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/11/07/portrait-agnes-costa-fragonard-centenaire/</guid>
-    <pubDate>Sat, 07 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>Avec Françoise et Anne, elle dirige la maison grassoise fondée par son arrière-grand-père en 1926. Le parfumeur fête ses cent ans avec une exposition à…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/portrait-agnes-costa-fragonard-centenaire.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
