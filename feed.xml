@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Tue, 15 Dec 2026 12:40:50 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 01:21:49 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Nice et la Côte d’Azur : les faits marquants de la semaine du 10 au 16 décembre</title>
+    <link>https://echodesanges.fr/nice/2026/12/16/hebdo-nice-cote-d-azur/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/12/16/hebdo-nice-cote-d-azur/</guid>
+    <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Nice &amp; Côte d'Azur</category>
+    <description>69 informations publiées par 15 médias en sept jours. Au programme : « Comptes de l’Office de tourisme de Nice : l’opposition réclame des…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-16-hebdo-nice-cote-d-azur.jpg" medium="image"/>
+  </item>
   <item>
     <title>L’agenda de la semaine sur la Côte d’Azur, du 14 au 20 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/14/agenda-semaine/</link>
@@ -448,15 +457,6 @@
     <category>Économie</category>
     <description>Avec Françoise et Anne, elle dirige la maison grassoise fondée par son arrière-grand-père en 1926. Le parfumeur fête ses cent ans avec une exposition à…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/portrait-agnes-costa-fragonard-centenaire.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Audit des finances de Nice : Éric Ciotti charge la gestion Estrosi, qui conteste les chiffres</title>
-    <link>https://echodesanges.fr/nice/2026/11/06/audit-des-finances-de-nice-eric-ciotti-charge-la-gestion-est/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/06/audit-des-finances-de-nice-eric-ciotti-charge-la-gestion-est/</guid>
-    <pubDate>Fri, 06 Nov 2026 12:30:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>Le maire de Nice a rendu publiques jeudi les conclusions de l’audit financier de la Ville et de la Métropole. Dette élevée, dépenses importantes, travaux…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/audit-des-finances-de-nice-eric-ciotti-charge-la-gestion-est.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
