@@ -40,7 +40,9 @@ jobs:
       - name: Photos des nouveaux articles (passe courte)
         env:
           PHOTOS_MINUTES: ${{ github.event.schedule == '17 5 * * *' && '6' || '3' }}
-        run: node scripts/fetch-article-images.mjs
+        run: |
+          npm install --no-save --no-audit --no-fund sharp@0.33.5
+          node scripts/fetch-article-images.mjs
       - name: Couvertures graphiques pour les articles sans photo juste
         run: |
           npm install --no-save --no-audit --no-fund sharp@0.33.5

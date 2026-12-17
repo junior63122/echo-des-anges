@@ -14,6 +14,21 @@ const DIR = join(ROOT, "img", "entreprises");
 const DB = join(ROOT, "articles.json");
 const UA = "EchoDesAnges/1.0 (https://echodesanges.fr/) Node.js";
 const LICENCES_OK = /^(cc0|public domain|pd|cc by(-sa)? \d|cc-by(-sa)?-\d)/i;
+// Détection des doublons visuels (même photo publiée sous deux adresses Commons).
+let sharp = null;
+try { sharp = (await import("sharp")).default; } catch {}
+export const SEUIL_DOUBLON = 20; // bits différents sur 256
+export async function empreinte(buf) {
+  if (!sharp) return null;
+  try {
+    const px = await sharp(buf).greyscale().resize(17, 16, { fit: "fill" }).raw().toBuffer();
+    let h = 0n;
+    for (let i = 0; i < 256; i++) { const y = i >> 4, x = i & 15; if (px[y * 17 + x] > px[y * 17 + x + 1]) h |= 1n << BigInt(i); }
+    return h;
+  } catch { return null; }
+}
+export const distance = (a, b) => { let x = a ^ b, n = 0; while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
+const empreintes = [];
 const stripHtml = (s) => String(s || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 
 async function api(params) {
@@ -61,6 +76,13 @@ async function main() {
   const exclues = existsSync(join(DIR, "exclues.json")) ? JSON.parse(readFileSync(join(DIR, "exclues.json"), "utf8")) : [];
   const articles = JSON.parse(readFileSync(DB, "utf8"));
   const prises = new Set(articles.map((a) => a.image?.page).filter(Boolean));
+  // Empreinte visuelle de chaque photo déjà publiée (16 x 16 niveaux de gris), pour refuser les doublons.
+  for (const x of articles) {
+    if (x.lang === "en" || !x.image?.src || x.image.couverture || !existsSync(join(ROOT, x.image.src))) continue;
+    const e = await empreinte(readFileSync(join(ROOT, x.image.src)));
+    if (e !== null) empreintes.push(e);
+  }
+  if (!sharp) console.warn("sharp absent : pas de contrôle visuel des doublons (seulement par adresse).");
   let n = 0;
   // Nouveaux articles sans recherche de photo : requêtes tirées du titre (noms propres, lieux), du plus précis au plus général.
   const LIEUX = ["Sophia Antipolis", "Saint-Tropez", "Saint-Laurent-du-Var", "Villefranche-sur-Mer", "Cagnes-sur-Mer", "Juan-les-Pins", "Monte-Carlo", "Antibes", "Cannes", "Nice", "Monaco", "Menton", "Grasse", "Fréjus", "Toulon", "Marseille", "Mougins", "Vence", "Hyères", "Isola 2000"];
@@ -81,23 +103,41 @@ async function main() {
     // Recherche déjà tentée sans succès avec les mêmes requêtes : on ne la refait pas à chaque passe.
     if (a.imageEchec && a.imageEchec === JSON.stringify(a.imageCommons)) continue;
     const demandes = [].concat(a.imageCommons);
-    let choix = null;
-    for (const q of demandes) {
-      try {
-        const res = q.startsWith("File:") ? await api({ titles: q }) : await api({ generator: "search", gsrnamespace: "6", gsrsearch: `${q} filetype:bitmap`, gsrlimit: "20" });
-        choix = res.find((x) => convient(x, q.startsWith("File:")) && (q.startsWith("File:") || pertinent(x.titre, q)) && !exclues.includes(x.page) && !prises.has(x.page));
-      } catch (e) { console.warn(`  ${a.id} ✗ Commons « ${q} » : ${e.message}`); }
-      if (!choix && !q.startsWith("File:")) {
-        try { choix = (await openverse(q)).find((x) => pertinent(x.titre, q) && !exclues.includes(x.page) && !prises.has(x.page)); }
-        catch (e) { console.warn(`  ${a.id} ✗ Openverse « ${q} » : ${e.message}`); }
+    // Une même photo peut avoir plusieurs adresses sur Commons : on compare aussi l'image elle-même
+    // avec celles déjà publiées, et on passe au candidat suivant si c'est un doublon.
+    const refusees = new Set();
+    let choix = null, contenu = null, echecTelechargement = false;
+    for (let essai = 0; essai < 4 && !contenu; essai++) {
+      choix = null;
+      const libre = (x) => !exclues.includes(x.page) && !prises.has(x.page) && !refusees.has(x.page);
+      for (const q of demandes) {
+        try {
+          const res = q.startsWith("File:") ? await api({ titles: q }) : await api({ generator: "search", gsrnamespace: "6", gsrsearch: `${q} filetype:bitmap`, gsrlimit: "20" });
+          choix = res.find((x) => convient(x, q.startsWith("File:")) && (q.startsWith("File:") || pertinent(x.titre, q)) && libre(x));
+        } catch (e) { console.warn(`  ${a.id} ✗ Commons « ${q} » : ${e.message}`); }
+        if (!choix && !q.startsWith("File:")) {
+          try { choix = (await openverse(q)).find((x) => pertinent(x.titre, q) && libre(x)); }
+          catch (e) { console.warn(`  ${a.id} ✗ Openverse « ${q} » : ${e.message}`); }
+        }
+        if (choix) break;
       }
-      if (choix) break;
+      if (!choix) break;
+      const r = await fetch(choix.thumb, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) { console.warn(`  ${a.id} ✗ téléchargement HTTP ${r.status}`); echecTelechargement = true; break; }
+      const buf = Buffer.from(await r.arrayBuffer());
+      const e = await empreinte(buf);
+      if (e !== null && empreintes.some((x) => distance(x, e) <= SEUIL_DOUBLON)) {
+        console.warn(`  ${a.id} ✗ « ${choix.titre} » : photo déjà utilisée par un autre article, candidat suivant`);
+        refusees.add(choix.page);
+        continue;
+      }
+      if (e !== null) empreintes.push(e);
+      contenu = buf;
     }
-    if (!choix) { console.warn(`- ${a.id} : aucune photo libre trouvée`); a.imageEchec = JSON.stringify(a.imageCommons); continue; }
-    const r = await fetch(choix.thumb, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20000) });
-    if (!r.ok) { console.warn(`  ${a.id} ✗ téléchargement HTTP ${r.status}`); continue; }
+    if (echecTelechargement) continue;
+    if (!contenu) { console.warn(`- ${a.id} : aucune photo libre trouvée`); a.imageEchec = JSON.stringify(a.imageCommons); continue; }
     const fichier = `img/entreprises/${a.id.slice(0, 80)}.jpg`; // identifiant complet, date comprise : aucun fichier partagé
-    writeFileSync(join(ROOT, fichier), Buffer.from(await r.arrayBuffer()));
+    writeFileSync(join(ROOT, fichier), contenu);
     const image = { src: fichier, credit: `${choix.auteur} / ${choix.source || "Wikimedia Commons"} (${choix.licence})`, page: choix.page, paysage: choix.w > choix.h, legende: a.imageLegende || { fr: "", en: "" } };
     // La traduction anglaise partage la même photo.
     for (const x of articles) if (x === a || (x.lang === "en" && x.id.replace(/^((?:archive-)?\d{4}-\d\d-\d\d)-en-/, "$1-") === a.id)) x.image = image;
@@ -110,4 +150,4 @@ async function main() {
   enregistrer();
   console.log(`${n} photo(s) ajoutée(s).`);
 }
-main();
+if (process.argv[1] === fileURLToPath(import.meta.url)) main();

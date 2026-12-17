@@ -29,7 +29,9 @@ jobs:
         # Passe de 10 minutes, une fois par semaine.
         env:
           PHOTOS_MINUTES: "10"
-        run: node scripts/fetch-article-images.mjs
+        run: |
+          npm install --no-save --no-audit --no-fund sharp@0.33.5
+          node scripts/fetch-article-images.mjs
       - name: Couvertures graphiques pour les articles sans photo juste
         run: |
           npm install --no-save --no-audit --no-fund sharp@0.33.5
