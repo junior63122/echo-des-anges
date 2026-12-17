@@ -311,11 +311,8 @@ const dimAttr = (src) => { const d = dimensions(src); return d ? ` width="${d.w}
 function image(a) {
   if (a.photo === false) return null;
   if (a.image) return { src: a.image.src, credit: a.image.credit, couverture: !!a.image.couverture, page: a.image.page, legende: (a.image.legende || {})[langOf(a)] || "" };
-  const pool = credits[a.section] || [];
-  if (!pool.length) return null;
-  const p = pool[hash(twinKey(a)) % pool.length];
-  const org = p.origine === "wikimedia" ? "Wikimedia Commons" : p.origine === "pexels" ? "Pexels" : p.origine;
-  return { src: `img/stock/${p.fichier}`, credit: `${p.auteur} / ${org} (${p.licence})`, page: p.page, legende: "" };
+  // Pas de photo de réserve partagée : une photo ne sert qu'à un seul article.
+  return null;
 }
 // Adresse de la licence d'une photo (données structurées : badge « licence » de Google Images).
 function licenceUrl(credit) {

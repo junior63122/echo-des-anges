@@ -171,11 +171,8 @@
   function imageFor(a) {
     if (a.photo === false) return null; // sujets tragiques : pas de photo d'illustration
     if (a.image) return { src: absSrc(a.image.src), credit: `${a.image.couverture ? T.illustration : T.photo} : ${a.image.credit}`, legende: (a.image.legende || {})[lang] || "", alt: (a.image.legende || {})[lang] || a.titre };
-    const pool = photos[a.section] || [];
-    if (!pool.length) return null;
-    const p = pool[hash(twinKey(a)) % pool.length];
-    const origine = p.origine === "wikimedia" ? "Wikimedia Commons" : p.origine === "pexels" ? "Pexels" : p.origine;
-    return { src: `/img/stock/${p.fichier}`, credit: `${T.photo} : ${p.auteur} / ${origine} (${p.licence})`, href: p.page, legende: "", alt: a.titre };
+    // Pas de photo de réserve partagée : une photo ne sert qu'à un seul article.
+    return null;
   }
   function figure(img, cls) {
     if (!img) return "";
@@ -274,7 +271,7 @@
       : (lead.liens || []).slice(1, 5).map((l, i) => ({ titre: l.titre, source: l.source, href: artLink(lead, i + 1) }));
     const leadHref = lead.type === "article" ? artLink(lead) : artLink(lead, lead.liens ? 0 : null);
     const featureHtml = (a, badge) => `<article class="feature">
-        ${a.type === "article" ? `<a href="${artLink(a)}" tabindex="-1" aria-hidden="true">${thumb(imageFor(a), "portrait")}</a>` : ""}
+        ${a.type === "article" && imageFor(a) ? `<a href="${artLink(a)}" tabindex="-1" aria-hidden="true">${thumb(imageFor(a), "portrait")}</a>` : ""}
         <span>${badge ? `<span class="badge">${esc(badge)}</span>` : `<span class="kicker">${kickerHtml(a)}</span>`}</span>
         <h3><a href="${artLink(a)}">${esc(a.titre)}</a></h3>
         <p>${esc(a.chapo)}</p>
@@ -291,7 +288,7 @@
             <div>
               <p class="chapo">${esc(!lead.redige && lead.liens && lead.liens[0].resume ? lead.liens[0].resume : lead.chapo)}</p>
               <p class="byline">${esc(T.by)} ${esc(lead.auteur)} ${SEP}<span class="when">${esc(quand(lead))}</span></p>
-              ${imageFor(lead) ? `<a href="${leadHref}" tabindex="-1" aria-hidden="true">${thumb(imageFor(lead), "lead-img")}</a>` : `<div class="wave" role="presentation"></div>`}
+              ${imageFor(lead) ? `<a href="${leadHref}" tabindex="-1" aria-hidden="true">${thumb(imageFor(lead), "lead-img")}</a>` : ""}
             </div>
             ${leadAlso.length ? `<ul class="also">${leadAlso.map((l) => `<li><a href="${l.href}">${esc(l.titre)}</a><span class="src">${esc(l.source)}</span></li>`).join("")}</ul>` : ""}
           </div>
@@ -406,7 +403,7 @@
     return `<section class="block">
       <div class="block-head"><h2><a href="${secLink(a.section)}">${esc(secName(a.section))}</a></h2><a class="more" href="${secLink(a.section)}">${esc(T.more)}</a></div>
       <div class="block-grid">
-        <div class="main">${vignette(a)}<h3><a href="${artLink(a, 0)}">${esc(main.titre)}</a></h3>${main.resume ? `<p>${esc(main.resume)}</p>` : ""}<span class="src">${esc(T.by)} ${esc(a.auteur)}${a.redige ? "" : `${SEP}${esc(T.source)} : ${esc(main.source)}`}</span></div>
+        <div class="main">${thumb(imageFor(a))}<h3><a href="${artLink(a, 0)}">${esc(main.titre)}</a></h3>${main.resume ? `<p>${esc(main.resume)}</p>` : ""}<span class="src">${esc(T.by)} ${esc(a.auteur)}${a.redige ? "" : `${SEP}${esc(T.source)} : ${esc(main.source)}`}</span></div>
         ${side.length ? `<ul class="side-list">${side.map((l, i) => `<li><h3><a href="${artLink(a, i + 1)}">${esc(l.titre)}</a></h3>${l.resume ? `<p>${esc(l.resume.length > 160 ? l.resume.slice(0, 157).replace(/\s+\S*$/, "") + "…" : l.resume)}</p>` : ""}<span class="src">${esc(l.source)}</span></li>`).join("")}</ul>` : ""}
       </div>
     </section>`;

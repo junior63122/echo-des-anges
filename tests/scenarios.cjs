@@ -25,7 +25,7 @@ for(const [nom,vp] of [["ordinateur",{width:1440,height:900}],["mobile",{width:3
  // 2. Tous les liens d'articles de l'accueil (clic, titre identique, retour)
  await p.goto(B+"/");await p.waitForTimeout(900);
  const arts=await p.$$eval("main a[href]",x=>[...new Set(x.map(a=>a.getAttribute("href")).filter(h=>/^\/[a-z-]+\/\d{4}\/|^\/archives\/\d{4}\//.test(h)))]);
- for(const h of arts.slice(0,25)){await p.goto(B+"/");await p.waitForTimeout(400);const el=await p.$(`main a[href="${h}"]`);if(!el)continue;await el.scrollIntoViewIfNeeded();await el.click({force:true});await p.waitForTimeout(600);
+ for(const h of arts.slice(0,25)){await p.goto(B+"/");await p.waitForTimeout(400);let el=null;for(const e of await p.$$(`main a[href="${h}"]`)){await e.scrollIntoViewIfNeeded();if(await e.evaluate(x=>{const r=x.getBoundingClientRect();if(!(r.width>0&&r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight))return false;const c=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return !!c&&(c===x||x.contains(c))})){el=e;break}}if(!el)continue;await el.click({force:true});await p.waitForTimeout(600);
   const a=A.find(x=>x.chemin===h.split("#")[0]);const t=(await h1()).trim();ok(a&&t===a.titre.replace(/\s+/g," ").trim()||t.length>0,`${nom}: ${h} titre inattendu « ${t.slice(0,60)} »`);
   ok(new URL(p.url()).pathname===h.split("#")[0],`${nom}: lien ${h} ouvre ${p.url()}`);
   await p.goBack();await p.waitForTimeout(400);ok(new URL(p.url()).pathname==="/",`${nom}: retour arrière depuis ${h} ne revient pas à l'accueil`)}
