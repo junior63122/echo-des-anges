@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/finance/2026/12/17/hebdo-finance/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:00:00+01:00</news:publication_date>
+      <news:title>Finance: what mattered this week, 11 to 17 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/finance/2026/12/17/hebdo-finance/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:00:00+01:00</news:publication_date>
+      <news:title>Finance : ce qu’il faut retenir de la semaine du 11 au 17 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/business/2026/12/16/hebdo-economie/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>

@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 16 Dec 2026 23:02:43 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 11:46:04 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Finance : ce qu’il faut retenir de la semaine du 11 au 17 décembre</title>
+    <link>https://echodesanges.fr/finance/2026/12/17/hebdo-finance/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/finance/2026/12/17/hebdo-finance/</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>7 informations publiées par 5 médias en sept jours. Au programme : « La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des…</description>
+    <media:content url="https://echodesanges.fr/img/stock/finance-azur-2.jpg" medium="image"/>
+  </item>
   <item>
     <title>Économie : ce qu’il faut retenir de la semaine du 10 au 16 décembre</title>
     <link>https://echodesanges.fr/economie/2026/12/16/hebdo-economie/</link>
@@ -448,15 +457,6 @@
     <category>Sorties</category>
     <description>La Promenade des Anglais et la Croisette accueillent le marathon des Alpes-Maritimes dimanche, La Malmaison referme son exposition estivale et le musée…</description>
     <media:content url="https://echodesanges.fr/img/couvertures/2026-11-07-ce-week-end-marathon-nice-cannes-di-rosa-matisse.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Rallye, cirque, Midem, Mipim : le calendrier de l’hiver 2027 sur la Côte d’Azur</title>
-    <link>https://echodesanges.fr/evenementiel/2026/11/07/calendrier-hiver-2027-rallye-cirque-midem-mipim/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/evenementiel/2026/11/07/calendrier-hiver-2027-rallye-cirque-midem-mipim/</guid>
-    <pubDate>Sat, 07 Nov 2026 12:50:00 GMT</pubDate>
-    <category>Événementiel</category>
-    <description>De janvier à mars, Monaco et Cannes enchaînent les grands rendez-vous internationaux. Les dates déjà annoncées par les organisateurs.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/calendrier-hiver-2027-rallye-cirque-midem-mipim.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
