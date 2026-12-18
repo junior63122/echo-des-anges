@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 17 Dec 2026 20:34:24 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:27:38 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de l’événementiel en 7 sujets, du 12 au 18 décembre</title>
+    <link>https://echodesanges.fr/evenementiel/2026/12/18/hebdo-evenementiel/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/evenementiel/2026/12/18/hebdo-evenementiel/</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Événementiel</category>
+    <description>8 informations publiées par 5 médias en sept jours. Au programme : « Au Musée Matisse, à Nice, les œuvres de l’Américain Alex Katz dialoguent avec celles…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-18-hebdo-evenementiel.jpg" medium="image"/>
+  </item>
   <item>
     <title>Finance : ce qu’il faut retenir de la semaine du 11 au 17 décembre</title>
     <link>https://echodesanges.fr/finance/2026/12/17/hebdo-finance/</link>
@@ -429,15 +438,6 @@
     <category>Culture</category>
     <description>Expositions à Nice et à Monaco, ballet de Noël à l’Opéra, comédie musicale au Grimaldi Forum : le programme jusqu’aux fêtes, alors que le MAMAC reste…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/fin-annee-culture-matisse-katz-brauner-belle-au-bois-dormant.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Marathon Nice-Cannes, dernier jour pour Di Rosa, Matisse et Katz : que faire ce week-end</title>
-    <link>https://echodesanges.fr/sorties/2026/11/07/ce-week-end-marathon-nice-cannes-di-rosa-matisse/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/07/ce-week-end-marathon-nice-cannes-di-rosa-matisse/</guid>
-    <pubDate>Sat, 07 Nov 2026 13:00:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>La Promenade des Anglais et la Croisette accueillent le marathon des Alpes-Maritimes dimanche, La Malmaison referme son exposition estivale et le musée…</description>
-    <media:content url="https://echodesanges.fr/img/couvertures/2026-11-07-ce-week-end-marathon-nice-cannes-di-rosa-matisse.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
