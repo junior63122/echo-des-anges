@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 18 Dec 2026 20:31:33 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 10:52:25 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine culturelle en 7 sujets, du 13 au 19 décembre</title>
+    <link>https://echodesanges.fr/culture/2026/12/19/hebdo-culture/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/culture/2026/12/19/hebdo-culture/</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Culture</category>
+    <description>16 informations publiées par 12 médias en sept jours. Au programme : « Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée », « La…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-19-hebdo-culture.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine de l’événementiel en 7 sujets, du 12 au 18 décembre</title>
     <link>https://echodesanges.fr/evenementiel/2026/12/18/hebdo-evenementiel/</link>
@@ -429,15 +438,6 @@
     <category>Sorties</category>
     <description>« Vive l’Amour » sera le thème du Carnaval de Nice, du 9 au 28 février. À Menton, la 93e Fête du Citron se tiendra du 13 au 28 février.</description>
     <media:content url="https://echodesanges.fr/img/entreprises/carnaval-de-nice-fete-du-citron-2027-dates.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Matisse et Katz, Brauner, « La Belle au bois dormant » : les rendez-vous culturels de la fin d’année</title>
-    <link>https://echodesanges.fr/culture/2026/11/07/fin-annee-culture-matisse-katz-brauner-belle-au-bois-dormant/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/culture/2026/11/07/fin-annee-culture-matisse-katz-brauner-belle-au-bois-dormant/</guid>
-    <pubDate>Sat, 07 Nov 2026 13:10:00 GMT</pubDate>
-    <category>Culture</category>
-    <description>Expositions à Nice et à Monaco, ballet de Noël à l’Opéra, comédie musicale au Grimaldi Forum : le programme jusqu’aux fêtes, alors que le MAMAC reste…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/fin-annee-culture-matisse-katz-brauner-belle-au-bois-dormant.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
