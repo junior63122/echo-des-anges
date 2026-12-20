@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sat, 19 Dec 2026 19:50:26 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 10:55:39 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine des sorties en 7 sujets, du 14 au 20 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/20/hebdo-sorties/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/20/hebdo-sorties/</guid>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>19 informations publiées par 10 médias en sept jours. Au programme : « Guerre en Ukraine : la communauté ukrainienne fête Noël dans les Alpes-Maritimes…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-20-hebdo-sorties.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine culturelle en 7 sujets, du 13 au 19 décembre</title>
     <link>https://echodesanges.fr/culture/2026/12/19/hebdo-culture/</link>
@@ -429,15 +438,6 @@
     <category>Sorties</category>
     <description>Le village de Noël de Nice et celui de Cannes ouvrent le 27 novembre et dureront jusqu’au 3 janvier. Monaco et Antibes n’ont pas encore dévoilé leur…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-07-marches-de-noel-2026-nice-cannes-monaco-dates.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Carnaval de Nice et Fête du Citron 2027 : les dates à noter dès maintenant</title>
-    <link>https://echodesanges.fr/sorties/2026/11/07/carnaval-de-nice-fete-du-citron-2027-dates/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/07/carnaval-de-nice-fete-du-citron-2027-dates/</guid>
-    <pubDate>Sat, 07 Nov 2026 13:20:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>« Vive l’Amour » sera le thème du Carnaval de Nice, du 9 au 28 février. À Menton, la 93e Fête du Citron se tiendra du 13 au 28 février.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/carnaval-de-nice-fete-du-citron-2027-dates.jpg" medium="image"/>
   </item>
 </channel>
 </rss>

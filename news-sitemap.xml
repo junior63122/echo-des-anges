@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/going-out/2026/12/20/hebdo-sorties/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T08:00:00+01:00</news:publication_date>
+      <news:title>The week in going out: the key stories, 14 to 20 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/sorties/2026/12/20/hebdo-sorties/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-20T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine des sorties en 7 sujets, du 14 au 20 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/culture/2026/12/19/hebdo-culture/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-19T08:00:00+01:00</news:publication_date>
       <news:title>La semaine culturelle en 7 sujets, du 13 au 19 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/events/2026/12/18/hebdo-evenementiel/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T08:00:00+01:00</news:publication_date>
-      <news:title>The week in events: the key stories, 12 to 18 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/evenementiel/2026/12/18/hebdo-evenementiel/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine de l’événementiel en 7 sujets, du 12 au 18 décembre</news:title>
     </news:news>
   </url>
 </urlset>
