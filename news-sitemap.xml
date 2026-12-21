@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/going-out/2026/12/21/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
+      <news:title>What’s on this week on the French Riviera, 21 to 27 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/sorties/2026/12/21/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
+      <news:title>L’agenda de la semaine sur la Côte d’Azur, du 21 au 27 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/en/tech/2026/12/21/hebdo-tech/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
+      <news:title>The week in tech: the key stories, 15 to 21 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/tech/2026/12/21/hebdo-tech/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine de la tech en 7 sujets, du 15 au 21 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/going-out/2026/12/20/hebdo-sorties/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +46,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-20T08:00:00+01:00</news:publication_date>
       <news:title>La semaine des sorties en 7 sujets, du 14 au 20 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/culture/2026/12/19/hebdo-culture/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T08:00:00+01:00</news:publication_date>
-      <news:title>The week in culture: the key stories, 13 to 19 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/culture/2026/12/19/hebdo-culture/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine culturelle en 7 sujets, du 13 au 19 décembre</news:title>
     </news:news>
   </url>
 </urlset>

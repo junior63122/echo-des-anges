@@ -5,9 +5,26 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sun, 20 Dec 2026 20:02:39 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:12:07 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>L’agenda de la semaine sur la Côte d’Azur, du 21 au 27 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/21/agenda-semaine/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/21/agenda-semaine/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-21-agenda-semaine.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>La semaine de la tech en 7 sujets, du 15 au 21 décembre</title>
+    <link>https://echodesanges.fr/tech/2026/12/21/hebdo-tech/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/12/21/hebdo-tech/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Tech</category>
+    <description>21 informations publiées par 17 médias en sept jours. Au programme : « Google lance Titanium, son premier modèle de pointe dédié à la cybersécurité », «…</description>
+  </item>
   <item>
     <title>La semaine des sorties en 7 sujets, du 14 au 20 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/20/hebdo-sorties/</link>
@@ -420,24 +437,6 @@
     <category>Économie</category>
     <description>20 informations publiées par 4 médias en sept jours. Au programme : « Le gouvernement annonce une augmentation du smic de 1,6% dès le 1er décembre, pour…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-09-hebdo-economie.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Nice et la Côte d’Azur : les faits marquants de la semaine du 2 au 8 novembre</title>
-    <link>https://echodesanges.fr/nice/2026/11/08/hebdo-nice-cote-d-azur/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/11/08/hebdo-nice-cote-d-azur/</guid>
-    <pubDate>Sun, 08 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Nice &amp; Côte d'Azur</category>
-    <description>39 informations publiées par 12 médias en sept jours. Au programme : « Marathon Nice-Cannes 2026 : "Je ne m’attendais pas à ce chrono", Manon Gras…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/hebdo-nice-cote-d-azur.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Marchés de Noël 2026 : les dates à Nice, Cannes et Monaco</title>
-    <link>https://echodesanges.fr/sorties/2026/11/07/marches-de-noel-2026-nice-cannes-monaco-dates/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/07/marches-de-noel-2026-nice-cannes-monaco-dates/</guid>
-    <pubDate>Sat, 07 Nov 2026 13:30:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>Le village de Noël de Nice et celui de Cannes ouvrent le 27 novembre et dureront jusqu’au 3 janvier. Monaco et Antibes n’ont pas encore dévoilé leur…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-07-marches-de-noel-2026-nice-cannes-monaco-dates.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
