@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Mon, 21 Dec 2026 23:00:37 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 12:48:51 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sport : ce qu’il faut retenir de la semaine du 16 au 22 décembre</title>
+    <link>https://echodesanges.fr/sport/2026/12/22/hebdo-sport/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sport/2026/12/22/hebdo-sport/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sport</category>
+    <description>63 informations publiées par 19 médias en sept jours. Au programme : « Marseille Endoume hérite de l’OL, Concarneau affrontera le PSG, un derby breton…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-22-hebdo-sport.jpg" medium="image"/>
+  </item>
   <item>
     <title>L’agenda de la semaine sur la Côte d’Azur, du 21 au 27 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/21/agenda-semaine/</link>
@@ -428,15 +437,6 @@
     <category>Sorties</category>
     <description>Du High Club de Nice au You de Juan-les-Pins, plusieurs établissements de nuit azuréens ont été fermés par l’État ces dernières années. Depuis l’incendie…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-09-cote-d-azur-fermetures-discotheques-bilan-2026.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>La semaine économique en 7 sujets, du 3 au 9 novembre</title>
-    <link>https://echodesanges.fr/economie/2026/11/09/hebdo-economie/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/11/09/hebdo-economie/</guid>
-    <pubDate>Mon, 09 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Économie</category>
-    <description>20 informations publiées par 4 médias en sept jours. Au programme : « Le gouvernement annonce une augmentation du smic de 1,6% dès le 1er décembre, pour…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-09-hebdo-economie.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
