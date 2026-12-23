@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/world/2026/12/23/hebdo-international/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:00:00+01:00</news:publication_date>
+      <news:title>World: what mattered this week, 17 to 23 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/international/2026/12/23/hebdo-international/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:00:00+01:00</news:publication_date>
+      <news:title>International : ce qu’il faut retenir de la semaine du 17 au 23 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/sport/2026/12/22/hebdo-sport/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,38 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-22T08:00:00+01:00</news:publication_date>
       <news:title>Sport : ce qu’il faut retenir de la semaine du 16 au 22 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/sorties/2026/12/21/agenda-semaine/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
-      <news:title>L’agenda de la semaine sur la Côte d’Azur, du 21 au 27 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/going-out/2026/12/21/agenda-semaine/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
-      <news:title>What’s on this week on the French Riviera, 21 to 27 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/tech/2026/12/21/hebdo-tech/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
-      <news:title>The week in tech: the key stories, 15 to 21 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/tech/2026/12/21/hebdo-tech/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine de la tech en 7 sujets, du 15 au 21 décembre</news:title>
     </news:news>
   </url>
 </urlset>
