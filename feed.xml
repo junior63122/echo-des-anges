@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 21:19:17 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:36:46 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de Nice et de la Côte d’Azur en 7 sujets, du 18 au 24 décembre</title>
+    <link>https://echodesanges.fr/nice/2026/12/24/hebdo-nice-cote-d-azur/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/nice/2026/12/24/hebdo-nice-cote-d-azur/</guid>
+    <pubDate>Thu, 24 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Nice &amp; Côte d'Azur</category>
+    <description>108 informations publiées par 14 médias en sept jours. Au programme : « Fermeture de la réanimation pédiatrique à Lenval : le plan blanc activé », «…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-24-hebdo-nice-cote-d-azur.jpg" medium="image"/>
+  </item>
   <item>
     <title>International : ce qu’il faut retenir de la semaine du 17 au 23 décembre</title>
     <link>https://echodesanges.fr/international/2026/12/23/hebdo-international/</link>
@@ -427,15 +436,6 @@
     <pubDate>Tue, 10 Nov 2026 07:00:00 GMT</pubDate>
     <category>Finance</category>
     <description>9 informations publiées par 7 médias en sept jours. Au programme : « En Inde, l’opérateur télécom Jio Platforms est devenu le nouveau joyau boursier de…</description>
-  </item>
-  <item>
-    <title>L’agenda de la semaine sur la Côte d’Azur, du 9 au 15 novembre</title>
-    <link>https://echodesanges.fr/sorties/2026/11/09/agenda-semaine/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/09/agenda-semaine/</guid>
-    <pubDate>Mon, 09 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/agenda-semaine.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
