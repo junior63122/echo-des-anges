@@ -7,7 +7,7 @@ Cycle : analyser, corriger, retester, noter, recommencer. Ne jamais déclarer un
 1. Construire le site comme en production :
    `node scripts/build-static.mjs && ESBUILD=node_modules/.bin/esbuild node scripts/preparer-site.mjs`
 2. Servir `_site` : `node tests/serveur.cjs _site 8765`
-3. Lancer les cinq suites (toutes doivent finir par « 0 problème ») :
+3. Lancer toutes les suites (toutes doivent finir par « 0 problème ») :
    - `node tests/liens.cjs _site` : chaque lien interne, image, script et feuille de style de chaque page ;
    - `node tests/scenarios.cjs http://localhost:8765` : boutons, menu, recherche piégée, langue, retour/avance, clics rapides, filtres, sans JavaScript, mode sombre (mobile et ordinateur) ;
    - `node tests/audit.cjs http://localhost:8765` : 9 tailles d'écran (320 px à 2560 px, portrait et paysage), cibles tactiles WCAG 2.2, axe (WCAG 2.2 AA) clair et sombre, clavier et lien d'évitement, réseau lent, coupé, erreur 500 et JSON invalide, mouvement réduit, XSS, stabilité visuelle (CLS) ;
@@ -17,7 +17,7 @@ Cycle : analyser, corriger, retester, noter, recommencer. Ne jamais déclarer un
 4. Lighthouse en mobile et ordinateur sur l'accueil, une rubrique, un article, les archives, une fiche sujet, l'anglais.
 5. Ces tests se lancent ici, sur la machine de travail, jamais sur GitHub Actions (`qualite.yml` n'est lancé qu'à la demande explicite du propriétaire).
 
-6. Veille hebdomadaire (tâche programmée de Claude, mercredi 10 h 37) : outils seo-news-discover, technical-seo-code-audit, seo-hreflang, seo-schema, seo-geo, site-audit, accessibility-review et revue de sécurité ; chaque constat est rejoué, corrigé puis retesté avec les cinq suites ; corrections sur une branche `veille/AAAA-MM-JJ`, rapport dans `audits/AAAA-MM-JJ.md`.
+6. Veille mensuelle (tâche programmée de Claude, le 3 du mois à 10 h 37, depuis le 15/12/2026) : outils seo-news-discover, technical-seo-code-audit, seo-hreflang, seo-schema, seo-geo, site-audit, accessibility-review et revue de sécurité ; chaque constat est rejoué, corrigé puis retesté avec toutes les suites ; corrections sur une branche `veille/AAAA-MM-JJ`, rapport dans `audits/AAAA-MM-JJ.md`. Mise en ligne sans redemander quand toutes les suites sont à 0 problème (propriétaire, 24/12/2026 : « met tout en ligne quand c'est bon ») : même commit poussé sur `main`, puis une seule publication du site (`deploy-site.yml`).
 
 Limites connues : seul Chromium est disponible pour les tests (pas de Safari/WebKit ni Firefox réels) ; le site n'a pas de vidéo ni de formulaire d'envoi (contact par adresse électronique, recherche locale).
 
