@@ -17,6 +17,14 @@ const LICENCES_OK = /^(cc0|public domain|pd|cc by(-sa)? \d|cc-by(-sa)?-\d)/i;
 // Détection des doublons visuels (même photo publiée sous deux adresses Commons).
 let sharp = null;
 try { sharp = (await import("sharp")).default; } catch {}
+// Auteur affiché dans le crédit : sans les liens de pages Wikipédia (« ( talk · contribs ) », « User: »), sans tiret
+// cadratin (règle éditoriale) ni entité HTML restée dans la fiche Commons (veille du 23/12/2026).
+export function nettoyerAuteur(t) {
+  return String(t || "").replace(/&amp;/g, "&").replace(/\(\s*(?:talk|discussion|contribs?|contributions)(?:\s*[·|]\s*(?:talk|contribs?|contributions))*\s*\)/gi, "")
+    .replace(/\s+on\s+[a-z-]*\s*Wikipedia(?:-[a-z]+)?\s*\.?/gi, "").replace(/\bUser:\s*/g, "").replace(/\s*\[\s*\d+\s*\]/g, "")
+    .replace(/\s*[—·]\s*/g, ", ").replace(/\s+([.,;:)])/g, "$1").replace(/\(\s+/g, "(").replace(/\s{2,}/g, " ").replace(/^[\s,.;:]+|[\s,;:]+$/g, "").slice(0, 80);
+}
+
 export const SEUIL_DOUBLON = 20; // bits différents sur 256
 export async function empreinte(buf) {
   if (!sharp) return null;
@@ -40,7 +48,7 @@ async function api(params) {
   return pages.sort((a, b) => (a.index || 0) - (b.index || 0)).map((p) => {
     const ii = p.imageinfo?.[0] || {}; const m = ii.extmetadata || {};
     return { titre: p.title, mime: ii.mime, w: ii.width, h: ii.height, thumb: ii.thumburl, page: ii.descriptionurl,
-      licence: stripHtml(m.LicenseShortName?.value), auteur: stripHtml(m.Artist?.value).slice(0, 80), restrictions: stripHtml(m.Restrictions?.value) };
+      licence: stripHtml(m.LicenseShortName?.value), auteur: nettoyerAuteur(stripHtml(m.Artist?.value)), restrictions: stripHtml(m.Restrictions?.value) };
   });
 }
 // Repli : Openverse (catalogue de photos sous licence Creative Commons, dont Wikimedia et Flickr).
@@ -52,7 +60,7 @@ async function openverse(q) {
   return (JSON.parse(txt).results || []).filter((x) => x.url && /\.jpe?g($|\?)/i.test(x.url) && (x.width || 0) >= 1200 && (x.width || 0) <= 3200 && x.creator).map((x) => ({
     titre: x.title, mime: "image/jpeg", w: x.width, h: x.height, thumb: x.url, page: x.foreign_landing_url,
     licence: `${x.license === "pdm" ? "Domaine public" : x.license === "cc0" ? "CC0" : `CC ${x.license.toUpperCase()} ${x.license_version || ""}`.trim()}`,
-    auteur: String(x.creator).slice(0, 80), source: x.source === "wikimedia" ? "Wikimedia Commons" : x.source === "flickr" ? "Flickr" : x.provider || x.source, restrictions: "",
+    auteur: nettoyerAuteur(x.creator), source: x.source === "wikimedia" ? "Wikimedia Commons" : x.source === "flickr" ? "Flickr" : x.provider || x.source, restrictions: "",
   }));
 }
 

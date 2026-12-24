@@ -13,6 +13,7 @@ Cycle : analyser, corriger, retester, noter, recommencer. Ne jamais déclarer un
    - `node tests/audit.cjs http://localhost:8765` : 9 tailles d'écran (320 px à 2560 px, portrait et paysage), cibles tactiles WCAG 2.2, axe (WCAG 2.2 AA) clair et sombre, clavier et lien d'évitement, réseau lent, coupé, erreur 500 et JSON invalide, mouvement réduit, XSS, stabilité visuelle (CLS) ;
    - `node tests/pages.cjs http://localhost:8765 _site` puis `LARGE=1 …` : toutes les pages ouvertes en mobile et en ordinateur (erreurs JS, débordement, image cassée, titre).
    - `node tests/doublons-photos.mjs` (avec sharp) : aucune photo publiée sur deux articles, comparée à l'œil près (empreinte visuelle), même sous deux adresses Commons différentes.
+   - `node tests/robots.mjs` (sans réseau) : filtres des robots (infos hors rubrique, pages de billets ou de statistiques, titres coupés, même info dans deux rubriques, crédits photo).
 4. Lighthouse en mobile et ordinateur sur l'accueil, une rubrique, un article, les archives, une fiche sujet, l'anglais.
 5. Ces tests se lancent ici, sur la machine de travail, jamais sur GitHub Actions (`qualite.yml` n'est lancé qu'à la demande explicite du propriétaire).
 

@@ -95,8 +95,9 @@ const MEDIAS = { "lemonde.fr": "Le Monde", "francetvinfo.fr": "franceinfo", "fee
 
 // Contenus écartés : pronostics et paris sportifs, publicités déguisées ; depuis le 27/11/2026 (audit News/Discover :
 // contenus « minces » ou automatiques), déclarations boursières d'initiés (« CFO sells $16,808 in common stock »),
-// appels à témoignages et pages de billetterie présentées comme des informations.
-const HORS_SUJET = /\bpronostics?\b|paris sportifs?|\bbookmakers?\b|cotes? (?:du match|boostées?)|code promo|sportytrader|\b(?:sells|buys|acquires)\s+\$[\d,.]+[kmb]?\s+(?:in|of|worth)\b[^|]*\bstock\b|appel (?:à|a) t[ée]moignages?|[|–-]\s*billetterie\b/i;
+// appels à témoignages et pages de billetterie présentées comme des informations ; depuis le 23/12/2026, pages de vente
+// de billets (« Billets Nice-Le Havre : prix… ») et pages de statistiques automatiques (« Stats: Football Scores »).
+const HORS_SUJET = /\bpronostics?\b|paris sportifs?|\bbookmakers?\b|cotes? (?:du match|boostées?)|code promo|sportytrader|\b(?:sells|buys|acquires)\s+\$[\d,.]+[kmb]?\s+(?:in|of|worth)\b[^|]*\bstock\b|appel (?:à|a) t[ée]moignages?|[|–-]\s*billetterie\b|^billets\b[^|]*\b(?:prix|ventes?)\b|\b(?:stats|related videos)\s*:\s*(?:live )?football\b/i;
 
 export function parseFeed(xml, feedUrl = "") {
   const host = (() => { try { return new URL(feedUrl).hostname.replace(/^www\./, ""); } catch { return ""; } })();
@@ -123,7 +124,19 @@ export function parseFeed(xml, feedUrl = "") {
     if (resume.length > 600) resume = resume.slice(0, 597).replace(/\s+\S*$/, "") + "…";
     const d = Date.parse(clean(tag(b, "pubDate") || tag(b, "published") || tag(b, "updated") || tag(b, "dc:date")));
     return { titre, source, url: link, resume, date: Number.isNaN(d) ? null : d };
-  }).filter((i) => i.titre && /^https?:\/\//.test(i.url) && !HORS_SUJET.test(`${i.titre} ${i.source}`));
+  }).filter((i) => i.titre && /^https?:\/\//.test(i.url) && !HORS_SUJET.test(`${i.titre} ${i.source}`) && dansLaRubrique(i.url, feedUrl));
+}
+
+// Les flux de franceinfo (sports.rss, monde.rss…) mêlent les « à la une » de tout le site : une info de politique ou de
+// diplomatie arrivait ainsi en Sport ou en Business (veille du 23/12/2026, 69 cas en un mois). On ne garde que les articles
+// de la rubrique du flux, plus les replays (JT, radio, magazines), choisis par franceinfo pour cette rubrique.
+const RUBRIQUES_FRANCEINFO = { sports: ["sports", "les-jeux-olympiques", "jeux-olympiques"], monde: ["monde"], economie: ["economie"], culture: ["culture"] };
+export function dansLaRubrique(url, feedUrl = "") {
+  const f = feedUrl.match(/^https?:\/\/(?:www\.)?francetvinfo\.fr\/([a-z-]+)\.rss$/);
+  if (!f || !RUBRIQUES_FRANCEINFO[f[1]]) return true;
+  const u = url.match(/^https?:\/\/(?:www\.)?(?:franceinfo|francetvinfo)\.fr\/([a-z0-9-]+)\//);
+  if (!u) return true;
+  return RUBRIQUES_FRANCEINFO[f[1]].includes(u[1]) || u[1].startsWith("replay-");
 }
 
 export async function fetchFeed(url) {
@@ -150,7 +163,7 @@ export function buildArticle(rub, items, date, dejaVus = new Set(), lang = "fr")
     .sort((a, b) => (b.date ?? 0) - (a.date ?? 0))
     .filter((i) => {
       const k = norm(i.titre).slice(0, 70);
-      if (seen.has(k) || dejaVus.has(i.url)) return false;
+      if (seen.has(k) || dejaVus.has(i.url) || dejaVus.has("t:" + k)) return false; // même info sous une autre adresse Google News
       if ((parSource[i.source] = (parSource[i.source] || 0) + 1) > 2) return false; // 2 infos max par média
       seen.add(k);
       return true;
@@ -166,7 +179,8 @@ export function buildArticle(rub, items, date, dejaVus = new Set(), lang = "fr")
     rubrique: L.nom,
     emoji: rub.emoji,
     type: "revue",
-    titre: choisis[0].titre,
+    // Titre de la revue : la première info dont le titre est complet (pas « Les brèves de décembre – », coupé par le flux).
+    titre: (choisis.find((i) => i.titre.length >= 30 && !/[–-]\s*$/.test(i.titre)) || choisis[0]).titre,
     chapo: `${L.intro} ${lang === "fr" ? "Le point du" : "Our round-up for"} ${dateLang(date, lang)}.`,
     corps: [],
     liens: choisis.map(({ titre, source, url, resume, date: d }) => ({ titre, source, url, resume, heure: d ? new Date(d).toISOString() : null })),
@@ -183,7 +197,7 @@ async function main() {
   const db = existsSync(DB) ? JSON.parse(readFileSync(DB, "utf8")) : [];
   const ids = new Set(db.map((a) => a.id));
   // On évite de republier un lien déjà paru les jours précédents.
-  const dejaVus = new Set(db.filter((a) => a.date !== date).flatMap((a) => (a.liens || []).map((l) => l.url)));
+  const dejaVus = new Set(db.filter((a) => a.date !== date).flatMap((a) => (a.liens || []).flatMap((l) => [l.url, "t:" + norm(l.titre).slice(0, 70)])));
 
   const fil = existsSync(FIL) ? JSON.parse(readFileSync(FIL, "utf8")) : [];
   const filUrls = new Set(fil.map((x) => x.url));
@@ -207,7 +221,7 @@ async function main() {
     }
     const art = buildArticle(rub, items, date, dejaVus, lang);
     if (!art) { console.warn(`! [${lang}] ${L.nom} : aucune info récente, article ignoré`); continue; }
-    art.liens.forEach((l) => dejaVus.add(l.url)); // une info = une seule rubrique
+    art.liens.forEach((l) => { dejaVus.add(l.url); dejaVus.add("t:" + norm(l.titre).slice(0, 70)); }); // une info = une seule rubrique
     const i = db.findIndex((a) => a.id === art.id);
     // Relancer le même jour = mise à jour. Si les dépêches n'ont pas changé,
     // on garde l'article déjà rédigé (anciens articles rédigés à la main).

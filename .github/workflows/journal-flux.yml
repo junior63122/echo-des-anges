@@ -11,6 +11,10 @@ on:
         description: "Afficher toutes les infos de chaque flux (oui/non)"
         default: "non"
 
+# Lecture seule : ce robot ne fait qu'afficher le résultat (veille du 23/12/2026).
+permissions:
+  contents: read
+
 jobs:
   flux:
     runs-on: ubuntu-latest
