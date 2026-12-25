@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 21:18:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:22:30 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Économie : ce qu’il faut retenir de la semaine du 19 au 25 décembre</title>
+    <link>https://echodesanges.fr/economie/2026/12/25/hebdo-economie/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/economie/2026/12/25/hebdo-economie/</guid>
+    <pubDate>Fri, 25 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Économie</category>
+    <description>20 informations publiées par 3 médias en sept jours. Au programme : « Avec un nouvel emprunt de 340 milliards d’euros, la dette française va battre un…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-25-hebdo-economie.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine de Nice et de la Côte d’Azur en 7 sujets, du 18 au 24 décembre</title>
     <link>https://echodesanges.fr/nice/2026/12/24/hebdo-nice-cote-d-azur/</link>
@@ -428,14 +437,6 @@
     <pubDate>Wed, 11 Nov 2026 07:00:00 GMT</pubDate>
     <category>Événementiel</category>
     <description>9 informations publiées par 4 médias en sept jours. Au programme : « Les films à l’affiche : « Everytime », « Izolyatsia », « 15/18 », « Scrooge », « Il…</description>
-  </item>
-  <item>
-    <title>La semaine financière en 7 sujets, du 4 au 10 novembre</title>
-    <link>https://echodesanges.fr/finance/2026/11/10/hebdo-finance/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/finance/2026/11/10/hebdo-finance/</guid>
-    <pubDate>Tue, 10 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Finance</category>
-    <description>9 informations publiées par 7 médias en sept jours. Au programme : « En Inde, l’opérateur télécom Jio Platforms est devenu le nouveau joyau boursier de…</description>
   </item>
 </channel>
 </rss>
