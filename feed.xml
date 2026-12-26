@@ -5,9 +5,17 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 25 Dec 2026 21:19:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 11:46:37 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Finance : ce qu’il faut retenir de la semaine du 20 au 26 décembre</title>
+    <link>https://echodesanges.fr/finance/2026/12/26/hebdo-finance/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/finance/2026/12/26/hebdo-finance/</guid>
+    <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>15 informations publiées par 4 médias en sept jours. Au programme : « Le Cac 40 s’offre une sixième hausse avant Noël, la détente commerciale l’emporte…</description>
+  </item>
   <item>
     <title>Économie : ce qu’il faut retenir de la semaine du 19 au 25 décembre</title>
     <link>https://echodesanges.fr/economie/2026/12/25/hebdo-economie/</link>
@@ -429,14 +437,6 @@
     <category>Culture</category>
     <description>13 informations publiées par 11 médias en sept jours. Au programme : « Pour les fêtes, offrez Nice Côte d’Azur en cadeau ! », « Le Dix-Huit : un nouvel…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-12-hebdo-culture.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Événementiel : les faits marquants de la semaine du 5 au 11 novembre</title>
-    <link>https://echodesanges.fr/evenementiel/2026/11/11/hebdo-evenementiel/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/evenementiel/2026/11/11/hebdo-evenementiel/</guid>
-    <pubDate>Wed, 11 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Événementiel</category>
-    <description>9 informations publiées par 4 médias en sept jours. Au programme : « Les films à l’affiche : « Everytime », « Izolyatsia », « 15/18 », « Scrooge », « Il…</description>
   </item>
 </channel>
 </rss>
