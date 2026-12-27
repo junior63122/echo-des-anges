@@ -1,5 +1,823 @@
 [
   {
+    "id": "2026-12-27-actu-business",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Business",
+    "rubrique": "Business",
+    "emoji": "💼",
+    "type": "revue",
+    "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+    "chapo": "Entreprises, emploi, stratégie : l’essentiel de l’actualité économique. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+        "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
+        "heure": "2026-12-27T18:09:48.000Z"
+      },
+      {
+        "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
+        "resume": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
+        "heure": "2026-12-27T18:00:05.000Z"
+      },
+      {
+        "titre": "Dario Amodei personnalité de l’année du magazine \"Time\"",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/dario-amodei-personnalite-de-l-annee-du-magazine-time_8305218.html#xtor=RSS-3-%5Beconomie%5D",
+        "resume": "Le magazine américain d’actualité \"Time\" désigne chaque mois de décembre sa personnalité de l’année. Cette année, ce titre revient à un maître de l’IA, Dario Amodei. (Un rendez-vous en partenariat avec le magazine \"Sciences et Avenir\")",
+        "heure": "2026-12-27T16:00:02.000Z"
+      },
+      {
+        "titre": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
+        "resume": "Après 170 ans d’existence, le BHV, magasin emblématique de la capitale, ferme définitivement ses portes ce dimanche 27 décembre, faute de repreneur. Déserté par les clients et placé en redressement judiciaire, l'enseigne a vu sa chute s'accélérer après son partenariat avec la plateforme chinoise Shein.",
+        "heure": "2026-12-27T12:41:58.000Z"
+      }
+    ],
+    "auteur": "Camille Rostand",
+    "sources": [
+      "Le Monde",
+      "franceinfo"
+    ],
+    "chemin": "/economie/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-culture",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Culture",
+    "rubrique": "Culture",
+    "emoji": "🎭",
+    "type": "revue",
+    "titre": "Mortiers d’artifice : les contrôles et les saisies se multiplient à l’approche du Nouvel An",
+    "chapo": "Expositions, musées, théâtre, cinéma et musique : la vie culturelle, de la Côte d’Azur au reste du monde. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Mortiers d’artifice : les contrôles et les saisies se multiplient à l’approche du Nouvel An",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html#xtor=RSS-3-%5Bculture%5D",
+        "resume": "Les mortiers d'artifice sont sous haute surveillance à l'approche du 31 décembre. Comme chaque année, de nombreux arrêtés sont pris pour interdire leur utilisation. Ces derniers jours, les contrôles et les saisies se multiplient.",
+        "heure": "2026-12-27T20:09:14.000Z"
+      },
+      {
+        "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-%5Bculture%5D",
+        "resume": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
+        "heure": "2026-12-27T17:15:04.000Z"
+      },
+      {
+        "titre": "Le légendaire Train Bleu qui reliait la Côte d’Azur à la Riviera ligure",
+        "source": "Nos Alpes - Le nostre Alpi",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakIzZk56UGQ4VTdscDY5eVo5dmtFUmk0TGRNcWl0MWhfb1RIbUgycFA5ZXhzR25hWFdNUmN0VjA0TWhCcXcwU0dzNXZDX3RKcUh6bEcxU014OFIyZGxZTnptbV9veFVJWVpCSUNXcS1DTVRsRzVMTVpqNzcybmdrQkZHQ01rMGUzTmRVVk5MYnd3QlNLZ1VQVDREek1LMWNSZjh4NWh4Smw?oc=5",
+        "resume": "",
+        "heure": "2026-12-26T06:00:00.000Z"
+      }
+    ],
+    "auteur": "Clara Venturini",
+    "sources": [
+      "franceinfo",
+      "Nos Alpes - Le nostre Alpi"
+    ],
+    "chemin": "/culture/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-evenementiel",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Événementiel",
+    "rubrique": "Événementiel",
+    "emoji": "🎪",
+    "type": "revue",
+    "titre": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+    "chapo": "Salons, festivals, concerts, grands rendez-vous : l’actualité de l’événementiel. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+        "resume": "Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola.",
+        "heure": "2026-12-27T16:52:59.000Z"
+      },
+      {
+        "titre": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html",
+        "resume": "Jean-Frédéric Thibault consacre à l’acteur italien aux 140 films un documentaire qui donne toute sa place à sa complexité.",
+        "heure": "2026-12-27T16:30:19.000Z"
+      }
+    ],
+    "auteur": "Léa Fontaine",
+    "sources": [
+      "Le Monde"
+    ],
+    "chemin": "/evenementiel/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-finance",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Finance",
+    "rubrique": "Finance",
+    "emoji": "📈",
+    "type": "revue",
+    "titre": "La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025",
+    "chapo": "Bourse, marchés, taux, crypto et argent au quotidien : ce qui a bougé. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025",
+        "source": "https://www.crypto-insiders.fr/",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVl0UkIxQzJ1RGVoX0ZCUndxbUVsenk4a29ZcU8xZktncUVydkdWdi1qOTZZQWlUd1dnbWFDMGdXdTZubmI1NEJRYzBDRWtZblplY01SVVpQWm9WeGlyYURrZ2NxeTNnYWdyMGhjVlJ0SmFZbFJ3QUdYMmJ3aWxDX1gtZ1I2SEdBZTFORTUzR1Q?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T12:16:00.000Z"
+      },
+      {
+        "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+        "resume": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
+        "heure": "2026-12-27T10:42:57.000Z"
+      }
+    ],
+    "auteur": "Hugo Marchetti",
+    "sources": [
+      "https://www.crypto-insiders.fr/",
+      "Le Monde"
+    ],
+    "chemin": "/finance/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-monde",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Monde",
+    "rubrique": "Monde",
+    "emoji": "🌍",
+    "type": "revue",
+    "titre": "Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens",
+    "chapo": "Le tour du monde de l’actualité en quelques titres. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
+        "resume": "Un missile chargé d’explosifs a survolé la Finlande, mercredi 23 décembre. Trois jours plus tard, un drone s’est écrasé en Pologne, et un autre, dimanche 27 décembre, en Moldavie. Les incursions aériennes attribuées à la Russie se multiplient, renforçant les craintes d’une extension de la guerre en Ukraine sur le continent européen.",
+        "heure": "2026-12-27T20:06:51.000Z"
+      },
+      {
+        "titre": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant ; des routes de nouveau bloquées",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
+        "resume": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale, selon les organisateurs.",
+        "heure": "2026-12-27T20:06:00.000Z"
+      },
+      {
+        "titre": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+        "resume": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi.",
+        "heure": "2026-12-27T19:48:54.000Z"
+      },
+      {
+        "titre": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html#xtor=RSS-3-%5Bmonde%5D",
+        "resume": "Les enquêteurs cherchent désormais à établir quelle était la destination finale de ce missile et quelle était la quantité d'explosifs.",
+        "heure": "2026-12-27T19:38:57.000Z"
+      }
+    ],
+    "auteur": "Sofia Delmas",
+    "sources": [
+      "franceinfo",
+      "Le Monde"
+    ],
+    "chemin": "/international/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-nice-cote-d-azur",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Nice & Côte d'Azur",
+    "rubrique": "Nice & Côte d'Azur",
+    "emoji": "🌴",
+    "type": "revue",
+    "titre": "« C’est dur à accepter, mais je suis fier des gars » : le Hyères-Toulon Var basket battu au buzzer à Blois (88-87)",
+    "chapo": "Ce qui se passe près de chez nous, de Nice à Monaco. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "« C’est dur à accepter, mais je suis fier des gars » : le Hyères-Toulon Var basket battu au buzzer à Blois (88-87)",
+        "source": "Nice-Matin",
+        "url": "https://www.nicematin.com/sports/basket/c-est-dur-a-accepter-mais-je-suis-fier-des-gars-le-hyeres-toulon-var-basket-battu-au-buzzer-a-blois-88-87-10782710",
+        "resume": "Longtemps à la traîne, le HTV a compté jusqu’à dix-huit points de retard ce dimanche à Blois, avant d’entrevoir l’exploit, au prix d’une remontée héroïque. En tête dans les trois dernières minutes, il a finalement rendu les armes dans ce choc au sommet d’Élite 2 sur un dunk au buzzer d’Arthur Bouba. Une défaite 88-87 des plus frustrantes.",
+        "heure": "2026-12-27T19:48:24.000Z"
+      },
+      {
+        "titre": "Le Varois Lenny Martinez chez Decathlon-CMA CGM en 2028 ?",
+        "source": "Nice-Matin",
+        "url": "https://www.nicematin.com/sports/cyclisme/le-varois-lenny-martinez-chez-decathlon-cma-cgm-en-2028-10782799",
+        "resume": "Selon les informations du journal L’Equipe, Lenny Martinez (23 ans) devrait quitter la formation Bahrain Victorious pour rejoindre Decathlon-CMA CGM en 2028, soit à la fin de son contrat.",
+        "heure": "2026-12-27T19:15:30.000Z"
+      },
+      {
+        "titre": "A la veille de la réouverture de la réanimation pédiatrique à Nice, le grand flou pour les soignants et les patients",
+        "source": "France 3 Côte d'Azur",
+        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/a-la-veille-de-la-reouverture-de-la-reanimation-pediatrique-a-nice-le-grand-flou-pour-les-soignants-et-les-patients-3472163.html",
+        "resume": "Cinq jours après la fermeture soudaine du service de réanimation pédiatrique de la fondation Lenval, tous les enfants devraient pouvoir être de nouveau pris en charge à Nice. Mais où ? Dans quelles conditions ? Avec quels moyens ? Faute de communication, l'inquiétude grandit chez le personnel soignant.",
+        "heure": "2026-12-27T18:57:42.000Z"
+      },
+      {
+        "titre": "Un jeune de 16 ans blessé par balle dans le quartier des Moulins, à Nice, les auteurs en fuite",
+        "source": "BFM Nice Côte d'Azur",
+        "url": "https://www.bfmtv.com/cote-d-azur/un-jeune-de-16-ans-blesse-par-balle-dans-le-quartier-des-moulins-a-nice-les-auteurs-en-fuite_AN-202612270223.html",
+        "resume": "Le jeune homme a été pris en charge sans pronostic vital engagé.",
+        "heure": "2026-12-27T18:20:02.000Z"
+      },
+      {
+        "titre": "Un détenu de 58 ans meurt à la maison d'arrêt de Nice dans l'incendie de sa cellule, une enquête ouverte",
+        "source": "BFM Nice Côte d'Azur",
+        "url": "https://www.bfmtv.com/cote-d-azur/un-detenu-de-58-ans-meurt-a-la-maison-d-arret-de-nice-dans-l-incendie-de-sa-cellule-une-enquete-ouverte_AD-202612270185.html",
+        "resume": "\"Ce détenu présentait des problèmes psychiatriques et aurait mis le feu à sa cellule\", a expliqué la procureure de la République de adjointe de Nice.",
+        "heure": "2026-12-27T17:10:05.000Z"
+      }
+    ],
+    "auteur": "Lucas Giordano",
+    "sources": [
+      "Nice-Matin",
+      "France 3 Côte d'Azur",
+      "BFM Nice Côte d'Azur"
+    ],
+    "chemin": "/nice/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-sorties",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Sorties",
+    "rubrique": "Sorties & loisirs",
+    "emoji": "🎟️",
+    "type": "revue",
+    "titre": "Sorties à Cannes ce week-end de Noël du 25 au 27 décembre : voici 8 bons plans à découvrir avant que le canapé ne gagne la partie",
+    "chapo": "Que faire, où aller : sorties, spectacles, fêtes et bons plans sur la Côte d’Azur. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Sorties à Cannes ce week-end de Noël du 25 au 27 décembre : voici 8 bons plans à découvrir avant que le canapé ne gagne la partie",
+        "source": "jds.fr",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbmFfZDVrbkdkaVplVUdYYldqTzZrV3lkeG9zekdsWFVMS0tVOGdvYXlyakRnY19nY3RKVk1BVXJzUk1zSkNZcVN4ZGh6YWZrUG5ObGFvUVJXZEUzbkFDbUZBeGE3WDNLV0pkU1JzLTlyVHE4Y2hoLUxjLWdaU3VaY3RmdlNIcXVLRmZGcGFFU0dZd2gyZ3B2OVd3ZEhyTnZnX3BlWm9oZzdIaklKNUwtYkw0bVl6SmJhM1d3SGg2NnNMQ19nNTAwdjRyeUpXNFRPMTVv?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T17:31:39.000Z"
+      },
+      {
+        "titre": "WEB à Nice 2027 | Concert de WEB : billetterie",
+        "source": "jds.fr",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01eFNmR1RaZG1NQU01Z3ViNTVCSDNFQTRBUnFHWUFGeTQ1RjNPbDdqWGJBVU9WLUNrN2RZVE1IUzhaLVl3ZDJrMFI0ZlBPeEpSZldjSjJhTjh5WkNEXzRqZEtjcTNXdw?oc=5",
+        "resume": "",
+        "heure": "2026-12-26T09:45:31.000Z"
+      }
+    ],
+    "auteur": "Théo Marchal",
+    "sources": [
+      "jds.fr"
+    ],
+    "chemin": "/sorties/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-sport",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Sport",
+    "rubrique": "Sport",
+    "emoji": "⚽",
+    "type": "revue",
+    "titre": "Djibril Coulibaly : pourquoi Nice ne doit pas perdre sa pépite trop tôt sur le mercato",
+    "chapo": "Résultats, transferts et grands moments du sport. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Djibril Coulibaly : pourquoi Nice ne doit pas perdre sa pépite trop tôt sur le mercato",
+        "source": "TOP Mercato",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1ZWSGl3SnEzZ1B5b0w4RDc1UHQwd0YtM2JTa2xGcTVwRE96ekh1dDVZdUNEMWtIclRFM0VreUFKTWJoQXJ0OFh2UlhkZnZYTC1iSmxQYjBpd2tPN1ZfeDJkc1lERktGbDI2Z1hxS2E2eE9sSGFEd29DbE5sNkNUQjZYZGtsaVdYc24yeWR3X05JTGRUNDYyUDkzMjFuczQ1RHhvRkdNTklLVVlyU3ZrRm9fVFV2V2pmTVBhcA?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T19:02:30.000Z"
+      },
+      {
+        "titre": "Regarder AS Monaco vs. OGC Nice sur Ligue 1+ en Direct Live | DAZN FR",
+        "source": "DAZN",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnRHVGlXVHJQWDFUdENCUzltU3lpVV81bzNPVDlneVN4VWFVdGp6THVWRGRNeUU2UFJmOXZ3TWtEVU5nTHlVM1dURjF4RFc4NVdXalJZQ3Y5Ri1CVWhVaVR4ckd2cUgyckJteGoxQ2ZPb2dZYnhBNGVsUWc5dlNjZ0JnTndpQVk0djRlbw?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T18:32:50.000Z"
+      },
+      {
+        "titre": "\"Je ne m'attendais pas à un tel accueil\" : Teddy Riner en campagne sur ses terres, en Guadeloupe",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-ne-m-attendais-pas-a-un-tel-accueil-teddy-riner-en-campagne-sur-ses-terres-en-guadeloupe_8346059.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "À moins de quatre mois du premier tour de l’élection présidentielle, Teddy Riner a donné son premier meeting samedi 26 décembre en Guadeloupe, où il est né. Le champion olympique, sous le feu des critiques, ne parvient pas à décoller dans les sondages.",
+        "heure": "2026-12-27T15:19:34.000Z"
+      },
+      {
+        "titre": "En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8346110.html#xtor=RSS-3-%5Bsports%5D",
+        "resume": "Au moins neuf personnes sont m0rtes dans une bousculade, samedi 26 décembre, à Yaoundé, au Cameroun, alors que des spectateurs tentaient d’accéder à un concert du rappeur français Tiakola.",
+        "heure": "2026-12-27T14:39:42.000Z"
+      },
+      {
+        "titre": "« Les Red Devils sont dans un déni total » : le déclassement historique de Manchester United vu d’Angleterre",
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/sport/article/2026/12/27/les-red-devils-sont-dans-un-deni-total-le-declassement-historique-de-manchester-united-vu-d-angleterre_6825878_3242.html",
+        "resume": "Lanterne rouge du championnat à Noël pour la première fois depuis la saison 1936-1937, le club de football, qui compte parmi les plus emblématiques du Royaume-Uni, voit la menace d’une relégation se préciser après plusieurs années de déclin.",
+        "heure": "2026-12-27T12:30:04.000Z"
+      }
+    ],
+    "auteur": "Inès Morel",
+    "sources": [
+      "TOP Mercato",
+      "DAZN",
+      "franceinfo",
+      "Le Monde"
+    ],
+    "chemin": "/sport/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-actu-tech",
+    "lang": "fr",
+    "date": "2026-12-27",
+    "section": "Tech",
+    "rubrique": "Tech",
+    "emoji": "💻",
+    "type": "revue",
+    "titre": "Axis Bank affirme avoir détecté un incident de cybersécurité sans impact sur ses opérations",
+    "chapo": "Intelligence artificielle, start-up, cybersécurité : les nouvelles du numérique. Le point du 27 décembre.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Axis Bank affirme avoir détecté un incident de cybersécurité sans impact sur ses opérations",
+        "source": "Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeDdTR1UwQUhtNnV6YmZLLXNpcEpFcFFIcUtXTWdQSjgxVGl2MWdUdkpCQm9nTFlhTUNRMWkzMHVKTi1Eb2UySjAzTHJVWjNHblNuUnBmNTk3UjdWNUdpYmwzaVoyUHUxN1hRMW9EQ3UyU1pWYzVEanl6QUc3bUxTSHpmYzVheGtYV096c1FRMlFMMEt6UXh6aTlmbG9MRTh3OXVuMXNVZzcwMmpoSTNtVHFscy11NmxHaEZmeEM5NlNQbnQ5UGtTTU1URDR3aEhmc0tvNXJrODRkUk9NT0h1bTZQUV9MQQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T18:36:11.000Z"
+      },
+      {
+        "titre": "L'opérateur VodafoneThree frappé par une cyberattaque au Royaume-Uni",
+        "source": "Yahoo Finance France",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcU5mMzJjRDFZazlCeDREU3VMZWw4S0VwYjNQclFkZ2kwX3hYaEdqZnZXdTViZ2ZndmY0cGxwTmVQbXV2Wk1uLUVJdlozaUkyNXpFcndkZUgwdG9ldmZjZldmRnpoUk9hVlhPdmNnZFVxX0NtSndTd21TRGY3ejZZcURvbHBCWFpkVzN4amd3dFlpcU92UE84VWZMdWpleUFpV0VFUkVHajg4TWFTQ0Njc2tR?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T18:02:55.000Z"
+      },
+      {
+        "titre": "Programme CaRE et portail cybersécurité ANS : décembre 2026",
+        "source": "dpo partage",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHoxOGpfVkV1OGVJUDVrS0hsN0c2Slo3RHFrWEFNREoxQldUOXQ3OE5GSkRnazRKa3BUNE1pQld4TE5lR3RSc3BvOW1BT3ozOWNIejI1M3VlZktveWxiNDluRi0telBqYXJOQjZ1NU5mSUN4TjRsUlh1ZVpILVpLbkgzSjhVM1ZJUkE?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T14:32:20.000Z"
+      },
+      {
+        "titre": "Springer Nature suspend plusieurs plateformes après un incident de cybersécurité",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObzJsb0w1MWJCeU1iQ2Z5LTJRQm1RYW05RjdLd0tfSnRjVXZTWXNjd3kzNHBTenRBT2JVaHJMOExXeUo4bjhNS0V3TUNZNkRrV0djLTVlZk5nSkhmSml4ckZWR3NDR281Yk1DNFpHS2hvbjJpdGdLb21BNnZkYWlNeHByUVVGWHN4TlVyTFp1OEVUYlI1RE1zY25XazNJMzIxc0JCc1puRFVnS0tlTWFNakt1QnU4T0pBdkl2ZkRUZVNtVmxRX25mZDZrZXFSZ1BuZEFZRA?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T13:04:53.000Z"
+      },
+      {
+        "titre": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
+        "source": "01net.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejRTNm0tRUFjZDUwOE5sbVdSWGtiOTZaVm43ekgwbnV4VlB1cktjcWt4dDVSUjZiX2JDRGpURUU2SUd0SGVzRGlYX1oyQ19NQjNIV3N4N3FkN3l2TDI3dzB2c1p4ekp5eVQ1UDlzb3M2bm9hdExRWkxndlozWl81dDh3bjdKWnVyUWlBdXlBajd2MGNzWGRYMS1sWU0zTVR2U3VUWlpfVkxtREdmcVkw?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T11:01:57.000Z"
+      }
+    ],
+    "auteur": "Nathan Belkacem",
+    "sources": [
+      "Zonebourse Suisse",
+      "Yahoo Finance France",
+      "dpo partage",
+      "Anadolu Ajansı",
+      "01net.com"
+    ],
+    "chemin": "/tech/2026/12/27/revue-de-presse/"
+  },
+  {
+    "id": "2026-12-27-en-actu-business",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Business",
+    "rubrique": "Business",
+    "emoji": "💼",
+    "type": "revue",
+    "titre": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "chapo": "Companies, jobs and strategy: the business news that matters. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+        "resume": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+        "heure": "2026-12-27T19:16:26.000Z"
+      },
+      {
+        "titre": "Historic Paris BHV department store closes after 170 years",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "resume": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+        "heure": "2026-12-27T16:09:39.000Z"
+      },
+      {
+        "titre": "Interview With EBRD’s Matteo Patrone (Part II): Russian Strikes, Business Resilience and a ‘Network Economy’",
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1d0Z6R09YTUR5YnNrMThjTk5PeEdqSWtvNGRaWlc5MnZ6YnlyY0hGYWpqaXJEY09obHdsS1RlTmw1UDJveXZRQU1BVQ?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T06:57:15.000Z"
+      }
+    ],
+    "auteur": "Camille Rostand",
+    "sources": [
+      "BBC News",
+      "Kyiv Post"
+    ],
+    "chemin": "/en/business/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-culture",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Culture",
+    "rubrique": "Culture",
+    "emoji": "🎭",
+    "type": "revue",
+    "titre": "Surrealism at Atelier 17 Puts the Print Workshop Where the Movement Rebuilt Itself in Cleveland",
+    "chapo": "Exhibitions, museums, theatre, film and music: cultural life, from the Riviera to the world. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Surrealism at Atelier 17 Puts the Print Workshop Where the Movement Rebuilt Itself in Cleveland",
+        "source": "stupidDOPE",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkkzVERoWjROWk5NLU9zNV9STWxVcGpKZzF5Wk9xb2c0dDVKdkNXRWtILWNfYVVEbTF6ZjlXLU9wYTFNci1IM0F2Q2hZLWFmM05PSmRSRi15SlZQdGZ4elRDQlA2WFB1UE1kVFZUQXB0LUN3RjlkZWdBeXh2Xy00NU4wRzdGdw?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T11:31:57.000Z"
+      },
+      {
+        "titre": "Painting the French Riviera in Cleveland: 120 Works, March to July 2027",
+        "source": "stupidDOPE",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3F5cUdhUUVEX0tNUW16VmRjMDFBLWNfZk5ydjVxQ0JhSURMLWdLMjFNXzUxbFU0dHlZcU5MbHRSYlE1RkFHNkZYa19PNXBwbWxzazVZeHlVeF9ocmtVM0EwVHBhOHc3TUcyUTluN0dJZFJGc0NZVUxtdUNwajhiRG5pZ1doaEZFMl9nWmhn?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T05:51:31.000Z"
+      }
+    ],
+    "auteur": "Clara Venturini",
+    "sources": [
+      "stupidDOPE"
+    ],
+    "chemin": "/en/culture/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-evenementiel",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Événementiel",
+    "rubrique": "Events",
+    "emoji": "🎪",
+    "type": "revue",
+    "titre": "Rare The Hobbit book found in Oxfam sells for £5,200",
+    "chapo": "Trade shows, festivals, concerts and big gatherings: the events industry today. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Rare The Hobbit book found in Oxfam sells for £5,200",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+        "resume": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+        "heure": "2026-12-27T18:01:34.000Z"
+      },
+      {
+        "titre": "Ruth Jones rules out return of Gavin and Stacey to screens",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+        "resume": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+        "heure": "2026-12-27T15:45:04.000Z"
+      },
+      {
+        "titre": "Eventflutter demo to transform Nigeria's events industry",
+        "source": "Punch Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzN1c2pvQkxJR1FUcmJOaWd0ZEItVWVlcnZ3R2Z6SGFOTC1taDBrR3Y0XzFxQmI0LUVrZTI2cmpfVEtOc1hPbzFPSWVKaVBjWTZnY1VYZGtRTXJLX3VhZ1JteUVhT1hRVjhubDZ1Q2s3VDZ1YjVGaVJmMlZrMER6SUdzbUw3WXlmZVhKYms4VGYyOVBTd19yMUE0ejN2YTBjLU16ekFZWTNXU1Y0ZjVaSy1GbzlxRVhUQlhYakRUNENNMXFLeXRDSW41Ym8zZnFFUTNFMk1CdkozVzJVZVE?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T11:56:10.000Z"
+      }
+    ],
+    "auteur": "Léa Fontaine",
+    "sources": [
+      "BBC News",
+      "Punch Newspapers"
+    ],
+    "chemin": "/en/events/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-finance",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Finance",
+    "rubrique": "Finance",
+    "emoji": "📈",
+    "type": "revue",
+    "titre": "Which stock market sector could be set to surge in 2027?",
+    "chapo": "Stocks, markets, interest rates and crypto: what moved today. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Which stock market sector could be set to surge in 2027?",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2xjWWNQOEhhU1N4VEsxQnptZDY2WFVIeXRVdWNBa2VETlE0d0l4Z0dFMlRpd0ZZaDI0VE5rcEI3aFI4cDhLNlBfX2dJNGMzallIeEJhcUpyLXpPU3BGZVRPMzhiM3RGNjdlbndNOFhBdmFlNUdDTDFkTmcyYkpqdjY3THU?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T16:46:00.000Z"
+      },
+      {
+        "titre": "‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2Z4MVhLaFFHOWhZVFp5U25oT1FvTVNvSHJuYV9UaDlYUzVDOWlnbWFKSlBFU2FEOHVfdG9xT3pYWEFsN3ZUTndqQ2tmaFFQckp3TEx6WS1pVjN4YndEX1ptY3lGOEtBTVRhQzAwQjRJYU1VemNQWVk4R3ltQm1IcW5sRHRLNlhwR1hqZjYybVloVndreHJ5LWw5cFRIMGdOSXRWVFk3ekNGOXJBektjRWtqcFZFaThPcWxXMzFBeTIyNXJEV0hJWHc5VUJoQ25lLXfSAdIBQVVfeXFMTjhGWExtWVNMaHlfX19udzVTT2Zyd1JVdnhwV0VUdDhtMHN5WHJuWmhNUXhJbVJ4dnlPRFRrUmhwUzJZdjlpZjdFcFBTckl3RTg2eGFGdGVCVEVVZVVhMmdLdGoyZnh5Zmo2dzhqcjVtaEU3OU40VEUyOWRuaDBYcDhPQmwtUUZ4MmxFSmo0c3czR1JFNm5jVUFMMkdWT0lGU2taU3BMM1ZxVXBJTkl2X3c5WVdYdGY2a2NOWDVaeDFEYTNBRGFleS1yR2FtU2xoQmhR?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T13:00:08.000Z"
+      },
+      {
+        "titre": "China securities group urges coordinated support to stabilize stock market: report",
+        "source": "Investing.com UK",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0dlVy1QSUdDZlRHNDlLcFN2V3Jybm9mSU85cWpSdjZPdkZpaDE0YkpoOWEzUmVnX0FWaDFZZnNGeHNvQjQ1WjhIY1FzTWE3LVZacU01R01aSlRucmkzbGRjWHVtcVpwMVV3S1BBWVNDckxSUmk2Y0c1SWEzbXhHTkNQNW83VmdEdDlQOHBHMVItX0o5c0VRek83ZEpKOEk3RWp2TG85c3JNampPSGpNSGtkNk0xT0lOcWZtT2t1NGtOVXA2MHJNQ1JRcDNHMy1va0Zn?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T09:26:00.000Z"
+      }
+    ],
+    "auteur": "Hugo Marchetti",
+    "sources": [
+      "Yahoo Finance UK",
+      "South China Morning Post",
+      "Investing.com UK"
+    ],
+    "chemin": "/en/finance/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-monde",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Monde",
+    "rubrique": "World",
+    "emoji": "🌍",
+    "type": "revue",
+    "titre": "Polls close in Serbia’s election for new president weeks after Vučić ousted",
+    "chapo": "Around the world in a few headlines. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "resume": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+        "heure": "2026-12-27T20:01:39.000Z"
+      },
+      {
+        "titre": "Two police motorcyclists seriously injured in M40 crash",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Vdm5lR2xvUlVQTnR3NnB6Mi1ySjdzSERlQ3ZTbG5ya0pqZTc2X2dibWdaU2xSQ25VZGUwd3FPVS04RmlWRTVUUHp0cnZhaTYwdU84dVptX2sydk0?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T19:55:12.000Z"
+      },
+      {
+        "titre": "Caribbean countries offer to mediate talks between Cuba and the US",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHphd0d2X2I4Vm1pOEVYenRKcTJrdEduRU8wWEpJVVg5b1dSdlk5bC13WVVOWDhmc3YyN0FYS0FqWl8tVDIxdjNocE1FcS1jc21pSUZjSzh5WmJtNDZOVlpvY3JDMFI2X0d3dGlIcExMSDhzRlFHSVpteU12X3pObTlYdG1KZGVtZllZc1NDRUg?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T19:54:31.000Z"
+      },
+      {
+        "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "resume": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+        "heure": "2026-12-27T18:18:37.000Z"
+      },
+      {
+        "titre": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1pZdVp4dHNZczJGWE50TVRFZldLcnRtSlNKNXc3LXE1d3A0cng4dFIzd01KWFN0azJzc2t2TDRXWmlGOEcwSkVEZWZHLVpBeXpjMmlxdnVHODZ3dnZpc3RvV3ZKeVNhQnd1NmFFWFd0Vk9qWVZkMzZDMUF0ZVhaaEE2QjVYZmpTMENudThiaDhLcXJHQ015SDh2Wk1vV1g2OVZUTDN2TkJrd0ZoaFFv?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T17:36:00.000Z"
+      }
+    ],
+    "auteur": "Sofia Delmas",
+    "sources": [
+      "BBC News",
+      "BBC",
+      "The Guardian"
+    ],
+    "chemin": "/en/world/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-nice-cote-d-azur",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Nice & Côte d'Azur",
+    "rubrique": "Nice & the Riviera",
+    "emoji": "🌴",
+    "type": "revue",
+    "titre": "PROFILE | Former ‘Problem Child’ Paris Brunner ‘like a son’ to Monaco manager Filipe Luís",
+    "chapo": "What’s happening on the French Riviera, from Nice to Monaco. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "PROFILE | Former ‘Problem Child’ Paris Brunner ‘like a son’ to Monaco manager Filipe Luís",
+        "source": "Get French Football News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHJvcllKalB0Xy05cWJaYURVM1k4ckxKNzdmbGpHSThPSVdRWW5RRWU0SWplcDlIOHFDdWtmTk5DdV9jUXBjS1BTdnBPczhJVjFsdk9fem45Q2YxaTAzenRLd2ZkWkNkYW9HSEVaSTBTU2hUQVhXRW1RN1VPNXRwb0lVNXlmTUg1enk4RVA5Q3dta0hzQzlhMkxyQlh4b09lN2tjNU5Fa2g0U3oxQXpHbElwb1A4SGtIVS16REhKbnp2elJWRGc?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T19:34:43.000Z"
+      },
+      {
+        "titre": "Monaco and Marseille in competition to sign Liverpool striker Jayden Danns",
+        "source": "Get French Football News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmUxLTVRNjcxaEZYaWpGVlZMSjlNd0NiaV9LZVd5dUpCM2oxMzFIYXlhMEdBY3FqWF90aThFWHpLemxvbUIwbnZXSGRLY1NYTmhfS0JrMnJld3hzVXVrNnQwVEZ1NWxLdUhCQVZCek9zLVF1cDVVanlCQ0hLdWdWaW1YbGNZME5KLWM0LWJFUzB4NjF6cWh3U1FXTjMtX1ViVnUxZVJKb2s2NVZOSDI4VjRvUndoRzlObXc?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T17:00:54.000Z"
+      },
+      {
+        "titre": "New Year’s Eve Cocktail Party: Five Easy Recipes for a Successful Celebration",
+        "source": "Nice Premium",
+        "url": "https://www.nice-premium.com/new-year-s-eve-cocktail-party-five-easy-recipes-for-a-successful-celebration/",
+        "resume": "Entertaining for New Year's Eve does not mean spending the whole evening in the kitchen",
+        "heure": "2026-12-27T16:00:00.000Z"
+      },
+      {
+        "titre": "Aéroports de la Côte d’Azur: customer data exposed after a cyberattack at a service provider",
+        "source": "Nice Premium",
+        "url": "https://www.nice-premium.com/aeroports-de-la-cote-d-azur-customer-data-exposed-after-a-cyberattack-at-a-service-provider/",
+        "resume": "Aéroports de la Côte d’Azur announced on 24 December that it had been indirectly affected by a cyberattack targeting Isoskèle, a provider working for La Poste g",
+        "heure": "2026-12-27T14:00:00.000Z"
+      },
+      {
+        "titre": "'I went on a cruise to the French Riviera - I know why British aristocrats loved it in 1800s'",
+        "source": "Yorkshire Post",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX1BkaThrdm91ckYtOGs4TUUtYjBVMHpON3FGZU1hcHRYVVhUa28zcVZGWi1pcXFqUUR5bHRNb2FjZ1VjdU5PRGZtTjlEc0dFUEtWT3hpRFc2TzJYU0xOQ2kwNS00LUdaY0NaVXByRm4weXFNS2V4LTg5SFRCdzFjRGt1bmhzVmowcjl5UnB2dEFYMUpROXFZNTBXSm14Z2w5SFBna2RTRDk5VmJianlUN0l2UlZqS3o5TWVDcGpPWDlzdThGb0FNTFhlNlRnWXlFblE?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T06:00:00.000Z"
+      }
+    ],
+    "auteur": "Lucas Giordano",
+    "sources": [
+      "Get French Football News",
+      "Nice Premium",
+      "Yorkshire Post"
+    ],
+    "chemin": "/en/riviera/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-sorties",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Sorties",
+    "rubrique": "Going out",
+    "emoji": "🎟️",
+    "type": "revue",
+    "titre": "Marrakech Museum Celebrates Four Decades of Yves Saint Laurent-Catherine Deneuve Friendship",
+    "chapo": "Where to go and what to do: outings, shows, festivals and tips on the French Riviera. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Marrakech Museum Celebrates Four Decades of Yves Saint Laurent-Catherine Deneuve Friendship",
+        "source": "The North Africa Post",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbmp2c00yaGdWSWZQUWtwbHNiSFFXSXpvUm8zcVZfVERuWjVHVXIyd0c4OW5WbUtLQ1hrQlFQQ1BiT1VNWDQtdWs0WDl3dXM0czVFVzNzd3lRaXp4Q2JsMUNBSzRGQ1N0Y29NdFFFdWFTcWs0Tjk5bmRrQ3FvdFRVS1pIN2hvc243ckZfSjZ5NzBIQnRFYnR1UnNLajB6OHd1RzlQQWlnUDdMeUpjcHFHeVM5YWdPTmZqUGthQ0NjUTNTWXpjLWNJbTI5bw?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T13:53:02.000Z"
+      },
+      {
+        "titre": "New WRC chief outlines bold vision for rally weekends – music and fashion",
+        "source": "RallyJournal.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMzM1TmoweWFpMS1jbWtLZ2M2QUI5ekd6cGZVZjEyZkRBamVxNEh3VFJfaG9UM2gyTnFNaW9wUzNCZ3lrNFZCVjNXWVc2VWFPdUFlMGViRTJfNTViZDVweENhRTAxZUpUbXBOd1NLaUlEV25KVFJydGlxNkNQTkxxUzJ5ZVFtMGFKQlN4Y09iRmQ5RFJuUk13Zm5JcHkxdw?oc=5",
+        "resume": "",
+        "heure": "2026-12-26T15:00:57.000Z"
+      },
+      {
+        "titre": "Cannes Literary Festival 2027: Marc Levy, David Foenkinos, and Éric-Emmanuel Schmitt Featured",
+        "source": "Entrevue.fr",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVk1PcG5Bcl9TYjJ2em9aQ2RPdEcyLXNkS2MzbVQwY0FKRFJIbkxmaXU1enIyamdkRGFzTzFFTGFnZkFJWTdXODNaQld0QkpiOUlCSXM0NEdUb2dJZS1jMk85ZUJHdnUzMFhLUUd4ckFENzNyNWtoT1N3QzJQSGFFLWVSSmphQ2NNZUkyTUd6M0xzcTE3OHdTdzZldkxCSEUtT0E?oc=5",
+        "resume": "",
+        "heure": "2026-12-26T10:34:00.000Z"
+      }
+    ],
+    "auteur": "Théo Marchal",
+    "sources": [
+      "The North Africa Post",
+      "RallyJournal.com",
+      "Entrevue.fr"
+    ],
+    "chemin": "/en/going-out/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-sport",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Sport",
+    "rubrique": "Sport",
+    "emoji": "⚽",
+    "type": "revue",
+    "titre": "Tigers ransack Bath to storm back to top of Prem",
+    "chapo": "Results, transfers and the big moments in sport. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "Tigers ransack Bath to storm back to top of Prem",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+        "resume": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+        "heure": "2026-12-27T20:27:08.000Z"
+      },
+      {
+        "titre": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+        "resume": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+        "heure": "2026-12-27T20:11:58.000Z"
+      },
+      {
+        "titre": "OGC Nice Côte d'Azur vs Lyon | April 3, 2027 | Ligue 1 Matchup",
+        "source": "theScore",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TbkM0TjhiZFFReHVyMVR0djNxMG5ocFJFTElFOTJxcEsyYmJRNE02ZUZ6V25KT3dCemgtRW5BWnR0SHFDSjBHMW5UYkVjRkFjOVE?oc=5",
+        "resume": "",
+        "heure": "2026-12-26T16:42:19.000Z"
+      }
+    ],
+    "auteur": "Inès Morel",
+    "sources": [
+      "BBC News",
+      "theScore"
+    ],
+    "chemin": "/en/sport/2026/12/27/press-review/"
+  },
+  {
+    "id": "2026-12-27-en-actu-tech",
+    "lang": "en",
+    "date": "2026-12-27",
+    "section": "Tech",
+    "rubrique": "Tech",
+    "emoji": "💻",
+    "type": "revue",
+    "titre": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+    "chapo": "Start-ups, cybersecurity and digital life: the latest from the tech world. Our round-up for 27 December.",
+    "corps": [],
+    "liens": [
+      {
+        "titre": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+        "source": "Security Affairs",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd09MQnFhZVo0LWVFRzRaSmp0WVFRYjJxQlZEUGJxUjZJZUNfWlF2TkNLbzFlZzFUYWJQUHlmZGsyYmRIemFFblBTbUY5ZkJvMkRIYVdpM3ZnZHpuQmF1Nkk5ekJxUEMwOXc2YVRSLTZhN0FZczl3eXBHTVZ5dTFQNU40ZkVxSS0xMjEyOVBZR0ZZMkh6QW5VSUg1YjTSAaIBQVVfeXFMTVdXOWNDdDNBc0FzSUxOWm9qSEdUSE5RN29XNThXUGUxYWs3Y1pzV21pVGRTVmpMVG9yR2FMdlVBQy1tT21FU1lkXzdMOUpyaUYyV0RXV0RFbTRYSGN0T0dNU2JWc1owZmhvTE9qQnh3Z041QnZhNmltaXdVVUNYVDdoampKSmMyTHVQcHdjZHcxYmxvQjBKQ01RSU5obnF4Rldn?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T19:41:15.000Z"
+      },
+      {
+        "titre": "AI start-ups face collapse in funding crunch, British billionaire warns",
+        "source": "The Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLS1kaV91Mkw3WWJtR3ZPbk9rdmNqTUZmU0FoWUZJMlBfWmo0QlhiMVdGREZFOEw3NmR5TVR2QmZnQm1DcjVPWmJpdGpGYl9HVnVuU2RiRzR5eFhVSlBENzdIT28tYTY3aXdVVzVoN1E5dEF2ZVdkUGFDZnJxU0FsYTYyUGhia1RyZkxwdWhoTGlETlBrX1hmZlZqUERXbU5GNEUtbVA2Yw?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T17:32:00.000Z"
+      },
+      {
+        "titre": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
+        "source": "Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQ1NkeEVKOGdUVmpSSmNuRHY2SG9DNzhMXzRUdnpybkx0RXpHc2xNNl81MVZicDVQVUxEd0NqLXlJU3JSU0xXM1praHB1U1N6bVUtYWFHYmZWeXl5dEF0R1RSWDlhaGZmdEdTVXFIMUY0M3BXaEhseEhIT19XRHJXUjE5dWVRc2M3WXotNktrdzU4UTRlRFFjdGFLcktSMVNzSkZhbC1EQnVsOXhPMldlVTM4TnIwcXRPU0E0REhhQ0lidFlUYV9nMFp4ZFYzZTJIM0hzWlk5TnpQNkFlWURNMC1PaXVqcmV1bWlYRC02RmJoTFlyTldLenBPeUtUaGpDQkF2OWhLeHNkR3NPMVFRbGpnbi0?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T16:21:19.000Z"
+      },
+      {
+        "titre": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGdsZEhLNlZQd0o1aFNmaFZNVkpjV0JRcEpZR2R5Y1czZ3I3aDlubEwyaGpGQlpMYkYyeXVKeU1EZlJ5UVpLLWVBd2Rya0IwLVhVSy1QTkNvMWdkQ0tMSDc0MzktODBwNGNtZ1M3RmlMVjZYUGlGMEk5YjA2ZmkxendFLUtTR1dwOEZJWkNzdW9nS3ltN2puSlFjMWFOZWpHVDBweTY0TFZpcktMaHJnOHgxd2gycy1URGpWZi13?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T16:00:00.000Z"
+      },
+      {
+        "titre": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+        "resume": "",
+        "heure": "2026-12-27T15:23:24.000Z"
+      }
+    ],
+    "auteur": "Nathan Belkacem",
+    "sources": [
+      "Security Affairs",
+      "The Telegraph",
+      "Tom's Hardware",
+      "TechCrunch",
+      "The Jerusalem Post"
+    ],
+    "chemin": "/en/tech/2026/12/27/press-review/"
+  },
+  {
     "id": "2026-12-27-en-hebdo-evenementiel",
     "lang": "en",
     "date": "2026-12-27",
@@ -251,681 +1069,6 @@
       }
     },
     "chemin": "/evenementiel/2026/12/27/hebdo-evenementiel/"
-  },
-  {
-    "id": "2026-12-27-actu-business",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Business",
-    "rubrique": "Business",
-    "emoji": "💼",
-    "type": "revue",
-    "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-    "chapo": "Entreprises, emploi, stratégie : l’essentiel de l’actualité économique. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-        "resume": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
-        "heure": "2026-12-27T10:42:57.000Z"
-      },
-      {
-        "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-        "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
-        "heure": "2026-12-27T09:56:13.000Z"
-      },
-      {
-        "titre": "Les parents d'un enfant handicapé vont pouvoir débloquer leur Plan d'épargne-retraite",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D",
-        "resume": "Ce produit est destiné à être débloqué à la retraite, mais il existe quelques motifs de déblocage anticipé.",
-        "heure": "2026-12-27T09:41:51.000Z"
-      },
-      {
-        "titre": "REPORTAGE. \"C'est la chute totale, on est tous tristes\" : après 170 ans d'existence, le BHV vit ses dernières heures",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D",
-        "resume": "Ouvert en 1856 à Paris, le Bazar de l'Hôtel de Ville ferme définitivement ses portes dimanche. Ce grand magasin emblématique de la capitale laisse ses clients et ses salariés faire leurs adieux avec beaucoup de regrets.",
-        "heure": "2026-12-27T08:07:04.000Z"
-      }
-    ],
-    "auteur": "Camille Rostand",
-    "sources": [
-      "Le Monde",
-      "franceinfo"
-    ],
-    "chemin": "/economie/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-culture",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Culture",
-    "rubrique": "Culture",
-    "emoji": "🎭",
-    "type": "revue",
-    "titre": "Nouvel an en Thaïlande : la soupe Tom Yam Kung avec la cheffe Saita Ketchat",
-    "chapo": "Expositions, musées, théâtre, cinéma et musique : la vie culturelle, de la Côte d’Azur au reste du monde. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Nouvel an en Thaïlande : la soupe Tom Yam Kung avec la cheffe Saita Ketchat",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/nouvel-an-en-thailande-la-soupe-tom-yam-kung-avec-la-cheffe-saita-ketchat_8314128.html#xtor=RSS-3-%5Bculture%5D",
-        "resume": "Pour le réveillon du 31, rencontre avec une cheffe thaïlandaise Saita Ketchat, du restaurant Chanee Thai à Paris, et au menu une soupe mondialement reconnue.",
-        "heure": "2026-12-27T08:00:05.000Z"
-      },
-      {
-        "titre": "\"Prendre les séries au sérieux ?\", hommage aux séries qui changent notre regard sur le monde",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/replay-radio/livre-actu/prendre-les-series-au-serieux-hommage-aux-series-qui-changent-notre-regard-sur-le-monde_8305236.html#xtor=RSS-3-%5Bculture%5D",
-        "resume": "Cette semaine, une philosophe montre que les séries ne sont pas des produits culturels mineurs, au contraire : elles sont capables comme nulle autre d'influer sur notre pensée.",
-        "heure": "2026-12-27T08:00:03.000Z"
-      },
-      {
-        "titre": "Le légendaire Train Bleu qui reliait la Côte d’Azur à la Riviera ligure",
-        "source": "Nos Alpes - Le nostre Alpi",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakIzZk56UGQ4VTdscDY5eVo5dmtFUmk0TGRNcWl0MWhfb1RIbUgycFA5ZXhzR25hWFdNUmN0VjA0TWhCcXcwU0dzNXZDX3RKcUh6bEcxU014OFIyZGxZTnptbV9veFVJWVpCSUNXcS1DTVRsRzVMTVpqNzcybmdrQkZHQ01rMGUzTmRVVk5MYnd3QlNLZ1VQVDREek1LMWNSZjh4NWh4Smw?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T06:00:00.000Z"
-      }
-    ],
-    "auteur": "Clara Venturini",
-    "sources": [
-      "franceinfo",
-      "Nos Alpes - Le nostre Alpi"
-    ],
-    "chemin": "/culture/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-evenementiel",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Événementiel",
-    "rubrique": "Événementiel",
-    "emoji": "🎪",
-    "type": "revue",
-    "titre": "« Je suis noir et gay, mon identité est politique » : Noam Sinseau, l’humour tête haute",
-    "chapo": "Salons, festivals, concerts, grands rendez-vous : l’actualité de l’événementiel. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "« Je suis noir et gay, mon identité est politique » : Noam Sinseau, l’humour tête haute",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/je-suis-noir-et-gay-mon-identite-est-politique-noam-sinseau-l-humour-tete-haute_6825790_4500055.html",
-        "resume": "Sur scène et sur Radio Nova, le comédien martiniquais arbore fièrement ses identités queer et noire. Adepte du retournement du stigmate comme les penseurs de la négritude avant lui, il a transformé l’insulte homophobe qu’il entendait enfant en titre de son spectacle, « Makoumè superstar ». Un passé difficile qui nourrit ses engagements de jeune adulte.",
-        "heure": "2026-12-27T06:00:12.000Z"
-      },
-      {
-        "titre": "Les romans préférés des lecteurs du « Monde » en 2026",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
-        "resume": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
-        "heure": "2026-12-27T05:00:23.000Z"
-      }
-    ],
-    "auteur": "Léa Fontaine",
-    "sources": [
-      "Le Monde"
-    ],
-    "chemin": "/evenementiel/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-monde",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Monde",
-    "rubrique": "Monde",
-    "emoji": "🌍",
-    "type": "revue",
-    "titre": "Frappes israéliennes au Liban : le président libanais dénonce une \"dangereuse escalade\"",
-    "chapo": "Le tour du monde de l’actualité en quelques titres. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Frappes israéliennes au Liban : le président libanais dénonce une \"dangereuse escalade\"",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D",
-        "resume": "L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone. Le Liban fait cependant état d'une \"série de frappes\" hors de la zone visée par l'avertissement.",
-        "heure": "2026-12-27T11:48:04.000Z"
-      },
-      {
-        "titre": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-%5Bmonde%5D",
-        "resume": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.",
-        "heure": "2026-12-27T11:36:14.000Z"
-      },
-      {
-        "titre": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
-        "resume": "Le président gabonais Brice Oligui Nguema a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.",
-        "heure": "2026-12-27T11:00:27.000Z"
-      },
-      {
-        "titre": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
-        "resume": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les déplacements et les lieux de villégiature du chef du Kremlin.",
-        "heure": "2026-12-27T11:00:13.000Z"
-      }
-    ],
-    "auteur": "Sofia Delmas",
-    "sources": [
-      "franceinfo",
-      "Le Monde"
-    ],
-    "chemin": "/international/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-nice-cote-d-azur",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Nice & Côte d'Azur",
-    "rubrique": "Nice & Côte d'Azur",
-    "emoji": "🌴",
-    "type": "revue",
-    "titre": "Un canal vidé en Meurthe-et-Moselle pour tenter de retrouver Joy Valentin, 15 ans, disparue la veille de Noël",
-    "chapo": "Ce qui se passe près de chez nous, de Nice à Monaco. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Un canal vidé en Meurthe-et-Moselle pour tenter de retrouver Joy Valentin, 15 ans, disparue la veille de Noël",
-        "source": "Nice-Matin",
-        "url": "https://www.nicematin.com/faits-divers/un-canal-vide-en-meurthe-et-moselle-pour-tenter-de-retrouver-joy-valentin-15-ans-disparue-la-veille-de-noel-10782438",
-        "resume": "Les recherches ont repris ce dimanche à Bauzemont, où la trottinette électrique et le téléphone de l’adolescente ont été retrouvés dans le canal. Le parquet de Nancy privilégie à ce stade la thèse de l’accident.",
-        "heure": "2026-12-27T11:33:09.000Z"
-      },
-      {
-        "titre": "Le corps d’un homme découvert dans la Siagne à Mandelieu, une enquête ouverte",
-        "source": "Nice-Matin",
-        "url": "https://www.nicematin.com/faits-divers/le-corps-d-un-homme-decouvert-dans-la-siagne-a-mandelieu-une-enquete-ouverte-10782336",
-        "resume": "Ce sont des passants qui ont aperçu le corps flottant dans l’eau, samedi 26 décembre aux alentours de 18 heures. La victime, un homme âgé de 20 à 40 ans, n’a pas encore été identifiée.",
-        "heure": "2026-12-27T11:32:52.000Z"
-      },
-      {
-        "titre": "Important éboulement à Utelle : la vallée de La Vésubie coupée à la circulation ce matin",
-        "source": "France 3 Côte d'Azur",
-        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/important-eboulement-a-utelle-la-vallee-de-la-vesubie-coupee-a-la-circulation-3471983.html",
-        "resume": "Un bloc rocheux s'est effondré sur la route, bloquant la circulation en provenance de La Vésubie. Deux déviations ont été mises en place le temps d'expertiser la falaise et de rouvrir la route à la mi-journée.",
-        "heure": "2026-12-27T10:48:50.000Z"
-      },
-      {
-        "titre": "La vallée de la Vésubie de nouveau accessible de Nice à cause d'un éboulement",
-        "source": "ici Azur",
-        "url": "https://www.ici.fr/provence-alpes-cote-d-azur/alpes-maritimes-06/utelle/la-vallee-de-la-vesubie-coupee-de-nice-a-cause-d-un-eboulement-4811729?at_medium=lien_RSS&at_locale=49",
-        "resume": "Un important éboulement s'est produit dans la nuit de samedi à dimanche, à proximité du tunnel de Pagary, sur la commune d'Utelle. Résultat : la route de la Vésubie a été fermée à la circulation dans les deux sens durant la matinée",
-        "heure": "2026-12-27T09:37:25.000Z"
-      },
-      {
-        "titre": "\"C'est le paradis\": une centaine de personnes pour le bain de Noël à Beaulieu-sur-Mer",
-        "source": "ici Azur",
-        "url": "https://www.ici.fr/provence-alpes-cote-d-azur/alpes-maritimes-06/beaulieu-sur-mer/c-est-le-paradis-une-centaine-de-personnes-pour-le-bain-de-noel-a-beaulieu-sur-mer-3303885?at_medium=lien_RSS&at_locale=49",
-        "resume": "Après l'annulation de plusieurs bains de Noël sur la Côte d'Azur en raison de fortes houles le week-end dernier, une centaine de personnes ont piqué une tête à Beaulieu-sur-Mer ce samedi 26 décembre 2026 sur la plage des Fourmis. L'eau était à 15 degrés.",
-        "heure": "2026-12-27T09:16:56.000Z"
-      }
-    ],
-    "auteur": "Lucas Giordano",
-    "sources": [
-      "Nice-Matin",
-      "France 3 Côte d'Azur",
-      "ici Azur"
-    ],
-    "chemin": "/nice/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-sport",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Sport",
-    "rubrique": "Sport",
-    "emoji": "⚽",
-    "type": "revue",
-    "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
-    "chapo": "Résultats, transferts et grands moments du sport. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "Le portier italien des Skyblues, auteur d'une nouvelle bévue, samedi, contre Newcastle, traverse une passe compliquée.",
-        "heure": "2026-12-27T11:07:07.000Z"
-      },
-      {
-        "titre": "Les Spurs annoncent que Victor Wembanyama souffre d'une entorse de la cheville",
-        "source": "franceinfo",
-        "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-annoncent-que-victor-wembanyama-souffre-d-une-entorse-de-la-cheville_8345861.html#xtor=RSS-3-%5Bsports%5D",
-        "resume": "La franchise de San Antonio a expliqué, samedi, que le Français avait été touché face aux Knicks lors du \"match de Noël\".",
-        "heure": "2026-12-27T09:25:41.000Z"
-      },
-      {
-        "titre": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
-        "resume": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
-        "heure": "2026-12-27T05:27:48.000Z"
-      },
-      {
-        "titre": "Football : Hicham Boudaoui dans le viseur de l’AS Monaco",
-        "source": "El Moudjahid",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzlwMnl6SV90WlBCWjdUTHR0QzltTDVzVmQyV29NNUt5M2dKMl9oc2hpd0lsUDRRYldRTHRrdlpJUkwzYkJBUlowNWJINV9KTEloQ2RYTDZBUGFaTFpteGxIdnFwLUVWbi1yQ2lLRUZYWHc4aGZIUGF3Qnd5dWxTS3dxR2tnRnRxSTBuRFZGbDhlNS1sdkEtSjVMVXhwM3dU?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T23:39:44.000Z"
-      }
-    ],
-    "auteur": "Inès Morel",
-    "sources": [
-      "franceinfo",
-      "Le Monde",
-      "El Moudjahid"
-    ],
-    "chemin": "/sport/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-actu-tech",
-    "lang": "fr",
-    "date": "2026-12-27",
-    "section": "Tech",
-    "rubrique": "Tech",
-    "emoji": "💻",
-    "type": "revue",
-    "titre": "« On a vu exploser l’intelligence artificielle offensive cette année » : comment les cyberattaques ont changé d’échelle en quelques mois",
-    "chapo": "Intelligence artificielle, start-up, cybersécurité : les nouvelles du numérique. Le point du 27 décembre.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "« On a vu exploser l’intelligence artificielle offensive cette année » : comment les cyberattaques ont changé d'échelle en quelques mois",
-        "source": "Le Télégramme",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGxncXJXd0dJbnNTTklvRnJ3X3RVRDlpanlYQ1dQVko5dExiM0E5MWdQX3FHeU1yeERJVFFEby1UU0xhSGhER2FzQ05uYWc2QjBIejloSzlwRkNHSFZvSllTZTB5MFNwQzBuSkRYbDRadlR1ZC15V2ZZcGFTOVBoUVJIcVJqUVBWdVVOdWZLS2VBM2xRemp6ZG5YZnZ0ZjVWbmJQc2ZzQ0dOeDEwaHdQLU1xQnRTcnc1aU96d1pkMnRpTWI1VGFGWFh6UTdiVFZpSmtBcHBaMkpld3JnUHVKaHJGSE1UVnlrVWR2TnNTMldjdDNndWNpSjc4RllXM3BUUXc?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T09:14:56.000Z"
-      },
-      {
-        "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
-        "source": "Le Monde",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
-        "resume": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intelligence artificielle.",
-        "heure": "2026-12-27T04:45:08.000Z"
-      },
-      {
-        "titre": "Rogers Communications du Canada victime d’un incident de cybersécurité",
-        "source": "Investing.com France",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDdlZVJ3R29OM3Zzbjc2eU1wcTFIaEpqZmE0aE5lN044RDRhZFdOQ3ZmODFjRWpScFIzVUhnc1pHeERMZXZYcHl0Wk5KMUs4RUVoSWlKSmxlbjhpWjUtTkNialB5RmRld2FZV3hNbno5REJiZWEyRmkwM0JJeE42UHJ0YXladXlYS0JVWGxNMTFsSHFWRWpIdGViUHBUWVg2eTdwWDlWY2JoM2h2TmdRekVqUEQyb2pqeWU2TE55bnJtbjQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T18:53:00.000Z"
-      },
-      {
-        "titre": "Rogers Communications indique qu’un tiers a accédé à un système interne lors d’un incident de cybersécurité touchant certains clients des services Internet et de télévision",
-        "source": "Zonebourse",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMGI4OXhCMUlCSmVnLUx5RUVFYlUzQ1R1Q2FoNlA1SFJHYzc3SFV4M0JnR0ZRNmNmM2hWdnE0YTZZc1Q2YTlnZTlpMkVBeXdtYTlEQlBFS05OVFVCYXAyX1RFYXRTYUxXTUw3U3ZNV1VLZ3pkQ0g0Z3RBcDVBQzVQcy1TbHk5aUZQQW0zWk9xcEhVbHpvZVRFTG1IZGdIc0lxeXgxbTB0a2w4UGlhQ2dJaEMxTWU2TTk0d1NISUxGYkl0RzJjQkRGRmRyY1czNFZTOXFfWUljX2ZiUjlpcG1KOXgyWFBRLUJiVlh4eksyaUk?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T17:29:03.000Z"
-      },
-      {
-        "titre": "Cybersécurité : l’État à l’amende",
-        "source": "Courrier picard",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdlFMVlJFUzktcE5XdlI3YjdwZFRUVm1wcDM0MEEzc21yWExRYlQ0Q1BzR3pjeTZFQ3hVZ1U3NzA5LVZkZU85UXlJNWdBMG8wMWpnUTVPMi00RldPT09CeENVckVzYVUtTnU4SVVKaXVSOUstRmhQay1Rc0V2SUlnaHFSeEVfZm5PQkFGTGxHcw?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T17:06:00.000Z"
-      }
-    ],
-    "auteur": "Nathan Belkacem",
-    "sources": [
-      "Le Télégramme",
-      "Le Monde",
-      "Investing.com France",
-      "Zonebourse",
-      "Courrier picard"
-    ],
-    "chemin": "/tech/2026/12/27/revue-de-presse/"
-  },
-  {
-    "id": "2026-12-27-en-actu-business",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Business",
-    "rubrique": "Business",
-    "emoji": "💼",
-    "type": "revue",
-    "titre": "Interview With EBRD’s Matteo Patrone (Part II): Russian Strikes, Business Resilience and a ‘Network Economy’",
-    "chapo": "Companies, jobs and strategy: the business news that matters. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Interview With EBRD’s Matteo Patrone (Part II): Russian Strikes, Business Resilience and a ‘Network Economy’",
-        "source": "Kyiv Post",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1d0Z6R09YTUR5YnNrMThjTk5PeEdqSWtvNGRaWlc5MnZ6YnlyY0hGYWpqaXJEY09obHdsS1RlTmw1UDJveXZRQU1BVQ?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T06:57:15.000Z"
-      }
-    ],
-    "auteur": "Camille Rostand",
-    "sources": [
-      "Kyiv Post"
-    ],
-    "chemin": "/en/business/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-culture",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Culture",
-    "rubrique": "Culture",
-    "emoji": "🎭",
-    "type": "revue",
-    "titre": "Surrealism at Atelier 17 in Cleveland: Prints, April to September 2027",
-    "chapo": "Exhibitions, museums, theatre, film and music: cultural life, from the Riviera to the world. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Surrealism at Atelier 17 in Cleveland: Prints, April to September 2027",
-        "source": "stupidDOPE",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkkzVERoWjROWk5NLU9zNV9STWxVcGpKZzF5Wk9xb2c0dDVKdkNXRWtILWNfYVVEbTF6ZjlXLU9wYTFNci1IM0F2Q2hZLWFmM05PSmRSRi15SlZQdGZ4elRDQlA2WFB1UE1kVFZUQXB0LUN3RjlkZWdBeXh2Xy00NU4wRzdGdw?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T11:26:15.000Z"
-      },
-      {
-        "titre": "Painting the French Riviera Brings 120 Works of Mediterranean Light to Cleveland",
-        "source": "stupidDOPE",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3F5cUdhUUVEX0tNUW16VmRjMDFBLWNfZk5ydjVxQ0JhSURMLWdLMjFNXzUxbFU0dHlZcU5MbHRSYlE1RkFHNkZYa19PNXBwbWxzazVZeHlVeF9ocmtVM0EwVHBhOHc3TUcyUTluN0dJZFJGc0NZVUxtdUNwajhiRG5pZ1doaEZFMl9nWmhn?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T05:51:31.000Z"
-      }
-    ],
-    "auteur": "Clara Venturini",
-    "sources": [
-      "stupidDOPE"
-    ],
-    "chemin": "/en/culture/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-evenementiel",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Événementiel",
-    "rubrique": "Events",
-    "emoji": "🎪",
-    "type": "revue",
-    "titre": "Rare The Hobbit book found in Oxfam sells for £5,200",
-    "chapo": "Trade shows, festivals, concerts and big gatherings: the events industry today. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Rare The Hobbit book found in Oxfam sells for £5,200",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-        "resume": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-        "heure": "2026-12-27T09:59:54.000Z"
-      }
-    ],
-    "auteur": "Léa Fontaine",
-    "sources": [
-      "BBC News"
-    ],
-    "chemin": "/en/events/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-finance",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Finance",
-    "rubrique": "Finance",
-    "emoji": "📈",
-    "type": "revue",
-    "titre": "China securities group urges coordinated support to stabilize stock market: report",
-    "chapo": "Stocks, markets, interest rates and crypto: what moved today. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "China securities group urges coordinated support to stabilize stock market: report",
-        "source": "Investing.com UK",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0dlVy1QSUdDZlRHNDlLcFN2V3Jybm9mSU85cWpSdjZPdkZpaDE0YkpoOWEzUmVnX0FWaDFZZnNGeHNvQjQ1WjhIY1FzTWE3LVZacU01R01aSlRucmkzbGRjWHVtcVpwMVV3S1BBWVNDckxSUmk2Y0c1SWEzbXhHTkNQNW83VmdEdDlQOHBHMVItX0o5c0VRek83ZEpKOEk3RWp2TG85c3JNampPSGpNSGtkNk0xT0lOcWZtT2t1NGtOVXA2MHJNQ1JRcDNHMy1va0Zn?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T09:26:00.000Z"
-      }
-    ],
-    "auteur": "Hugo Marchetti",
-    "sources": [
-      "Investing.com UK"
-    ],
-    "chemin": "/en/finance/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-monde",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Monde",
-    "rubrique": "World",
-    "emoji": "🌍",
-    "type": "revue",
-    "titre": "Cuban regime is shaky, says US ambassador amid fears of imminent attack",
-    "chapo": "Around the world in a few headlines. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Cuban regime is shaky, says US ambassador amid fears of imminent attack",
-        "source": "The Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMi1LUnFLSFVGN0hVQy04RXNMTVNidFBYVTZaV202UGVsazU4Nkdhdm11VnQ1THVPSlpLVTZEUUlzQ0x2ZFh6QVlBdEREVjM1TG1SYmN0ZkJNTUs3RTRMQ2RTbDZNcGxrOUJKQ0dRS083cGxGenlUQ3JZOEs4TGJHOTUxR21yLTFiYWdUdkk3dVVQVnhmV2ZITk5tRmh5MHdZcnRTR1NoX243UUJP?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T11:26:00.000Z"
-      },
-      {
-        "titre": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZXZwYjhVcUtEaVFLOHZhZEE2UTJ6UmczMHJTejR3T0J5SzZSei04dmN3ak5XdWJ1MG1jTEIxT3U4SExtdVVBaTdZbHNtdUh0dGgyLXNqMU14YnM?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T10:29:17.000Z"
-      },
-      {
-        "titre": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "resume": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "heure": "2026-12-27T09:13:58.000Z"
-      },
-      {
-        "titre": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-        "resume": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-        "heure": "2026-12-27T08:33:11.000Z"
-      },
-      {
-        "titre": "Hezbollah military commander Bilal Abu Issa killed in Israeli airstrike near Beirut, militant group says",
-        "source": "Sky News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW5WWlAwdDlGUlctZHF5TERHSGJrUlNKcTNyM1FWQWxiNDhucWQ3MGtoNzdHU1V5R0tDa2NHZGZyRTQ3bzkweUlZd1RLLVJHbmo0NHVoMnhrek5xVjNlUmZFVC1IX19oOVhpYzF1bUxFM2Y4Q1IwaDM0cEk5dUc2THNVRFhpenlJLU1jQ2NmcENYZXlDam9wTlh1Z3RVWlNZVV9RamxEZ1pZOVU?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T06:20:29.000Z"
-      }
-    ],
-    "auteur": "Sofia Delmas",
-    "sources": [
-      "The Telegraph",
-      "BBC",
-      "BBC News",
-      "Sky News"
-    ],
-    "chemin": "/en/world/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-nice-cote-d-azur",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Nice & Côte d'Azur",
-    "rubrique": "Nice & the Riviera",
-    "emoji": "🌴",
-    "type": "revue",
-    "titre": "Cannes: wastewater in the service of the ecological transition",
-    "chapo": "What’s happening on the French Riviera, from Nice to Monaco. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Cannes: wastewater in the service of the ecological transition",
-        "source": "Nice Premium",
-        "url": "https://www.nice-premium.com/cannes-wastewater-in-the-service-of-the-ecological-transition/",
-        "resume": "How can drinking water reserves be preserved without giving up on city maintenance or agricultural activities? In the Cannes basin, the reuse of treated wastewa",
-        "heure": "2026-12-27T09:30:00.000Z"
-      },
-      {
-        "titre": "Nice : La Station propose deux résidences artistiques avec logement et une bourse de 5 000 euros",
-        "source": "Nice Premium",
-        "url": "https://www.nice-premium.com/nice-la-station-propose-deux-residences-artistiques-avec-logement-et-une-bourse-de-5-000-euros/",
-        "resume": "La Station, located at 109 in Nice, is opening a call for applications for two artist residencies in 2027",
-        "heure": "2026-12-27T09:00:00.000Z"
-      },
-      {
-        "titre": "Lobsters During a Massage, \"Warming Up the Sea Water for a Swim\"... Two Ukrainian Vacationers on the French Riviera Spark Controversy",
-        "source": "Nice-Matin",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaVZBVUpwLW4wT2JKXzE0SVhaamF1OUdMVHJhTktPdE9xQmVZNEtGcVppb1ZuLUdQMTRRa1VPMllYenowYmEtbk0yanJ0UzhrZmJpNXZTLXVSVEtzUHpQeXNvYjF6YVU2RHVocERpdXM2MkttVkg3U0RlcWpJVFRPcWJfSWxUZHlyQjcwQVYwNzhkQXZmaXNqQVVNZzViN09uVmY3NHdpNzRGVWc2SVpWQUNZcmQtWUt6UDh0ZF9pOVluNnVzS0Z1Slpab1RCY052M1Vqdi1MbUZnaDNPY1NHTnFUUVlkN0hmU0c1Y2tKellfV2N3bWJBT1pZdjlxRWJHcXU3OUxSbTc0d28?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T08:12:06.000Z"
-      },
-      {
-        "titre": "'I went on a cruise to the French Riviera - I know why British aristocrats loved it in 1800s'",
-        "source": "Yorkshire Post",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX1BkaThrdm91ckYtOGs4TUUtYjBVMHpON3FGZU1hcHRYVVhUa28zcVZGWi1pcXFqUUR5bHRNb2FjZ1VjdU5PRGZtTjlEc0dFUEtWT3hpRFc2TzJYU0xOQ2kwNS00LUdaY0NaVXByRm4weXFNS2V4LTg5SFRCdzFjRGt1bmhzVmowcjl5UnB2dEFYMUpROXFZNTBXSm14Z2w5SFBna2RTRDk5VmJianlUN0l2UlZqS3o5TWVDcGpPWDlzdThGb0FNTFhlNlRnWXlFblE?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T06:00:00.000Z"
-      },
-      {
-        "titre": "New Nonstop Flights from Nice to Tel Aviv on Transavia",
-        "source": "YeahThatsKosher",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQS1HVGdTR1NSTTB1VFZtN3lQaEV5aTFKVlVxQjNKdzhMdGZPSjBDMGlPWEZ2VzBubmR3Q2V4ZGFpM2hCZHA4SEJ3dkRrNDdCUExvbi12VEc0Uk5BUnVCQ05hX2dYVHl4cFBKajg0Q0plZEl6MU9ucnFhTFhyQ2ZNNE9sNlBNRnZXZ09V?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T04:32:07.000Z"
-      }
-    ],
-    "auteur": "Lucas Giordano",
-    "sources": [
-      "Nice Premium",
-      "Nice-Matin",
-      "Yorkshire Post",
-      "YeahThatsKosher"
-    ],
-    "chemin": "/en/riviera/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-sorties",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Sorties",
-    "rubrique": "Going out",
-    "emoji": "🎟️",
-    "type": "revue",
-    "titre": "Cannes Literary Festival 2027: Marc Levy, David Foenkinos, and Éric-Emmanuel Schmitt Featured",
-    "chapo": "Where to go and what to do: outings, shows, festivals and tips on the French Riviera. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Cannes Literary Festival 2027: Marc Levy, David Foenkinos, and Éric-Emmanuel Schmitt Featured",
-        "source": "Entrevue.fr",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVk1PcG5Bcl9TYjJ2em9aQ2RPdEcyLXNkS2MzbVQwY0FKRFJIbkxmaXU1enIyamdkRGFzTzFFTGFnZkFJWTdXODNaQld0QkpiOUlCSXM0NEdUb2dJZS1jMk85ZUJHdnUzMFhLUUd4ckFENzNyNWtoT1N3QzJQSGFFLWVSSmphQ2NNZUkyTUd6M0xzcTE3OHdTdzZldkxCSEUtT0E?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T10:34:00.000Z"
-      }
-    ],
-    "auteur": "Théo Marchal",
-    "sources": [
-      "Entrevue.fr"
-    ],
-    "chemin": "/en/going-out/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-sport",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Sport",
-    "rubrique": "Sport",
-    "emoji": "⚽",
-    "type": "revue",
-    "titre": "Commanders keep play-off hopes alive as Bengals win",
-    "chapo": "Results, transfers and the big moments in sport. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Commanders keep play-off hopes alive as Bengals win",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-        "resume": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
-        "heure": "2026-12-27T10:44:03.000Z"
-      },
-      {
-        "titre": "'She's world class' - Greaves' stock continues to rise",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-        "resume": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-        "heure": "2026-12-27T06:23:46.000Z"
-      }
-    ],
-    "auteur": "Inès Morel",
-    "sources": [
-      "BBC News"
-    ],
-    "chemin": "/en/sport/2026/12/27/press-review/"
-  },
-  {
-    "id": "2026-12-27-en-actu-tech",
-    "lang": "en",
-    "date": "2026-12-27",
-    "section": "Tech",
-    "rubrique": "Tech",
-    "emoji": "💻",
-    "type": "revue",
-    "titre": "Cybersecurity incident at Springer Nature disrupts access to scientific publications worldwide",
-    "chapo": "Start-ups, cybersecurity and digital life: the latest from the tech world. Our round-up for 27 December.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Cybersecurity incident at Springer Nature disrupts access to scientific publications worldwide",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTVYNFBGTkJIcFBRNmJvdzNkRVYzUVhUVUEzMDlWeVNiRnFCV0hWQ1hHb2VBMkF5M3RXOFdGNzVTTzNrWlAzUVk2SXBKSThQeUtvS0JKb1kwRnlydWp6cEFocjBPVHVGMUdIa192TkN4OFU4OWpkaS0temIya19RekY1Y0ZXOWYySVB1TnRlcC13UjBuWW0tbDlzTng4NnhodnkwZTlHRGxGWXptRU9sbGVTT2x3dWp6Zmo3WmFhdUlTUi1iY2d2YXNDUWpZRVR0R1ZOZzNQbFlGdw?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T11:28:23.000Z"
-      },
-      {
-        "titre": "Pakistani-founded AI startup secures $4 million in seed funding, plans over 50 tech jobs in Pakistan",
-        "source": "Arab News PK",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbTRsaDdLaVptdGlEMDAzQ01tNFN3VjlnWDZFdFFPZFpFUVlOcmkxbmxvbkduaERkaV9pN1M5d2dBWDRMYWJ2TmxOMk1QaUVwQm91T3pLTVRPdllqMDFvZ0lMTXVQajZObHBoa281RE5IOW9BLXRRUXk2NF9ialVXMnFDUVlRWXBDdloxcWJJOUZsdzAwOFhoV1JfNEdLTm5Idm5FeHB1bVozeGduZ0xTVnpiNzNfUHFRWHBEUURQSmZFc0hZYTRMajd3UUtmek5rZElyR3FR?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T09:29:41.000Z"
-      },
-      {
-        "titre": "Springer Nature cybersecurity incident disrupts access to scientific research",
-        "source": "DysruptionHub",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KbVNrLTJ0RWVTRTQtc1NrRjV2cjRfakFnSWNkR3JOYjRGZ3ZWTTJyU1d2a0JueUdwR3VSWjJHdEo4QUhNWUFpa0NLclFuWWs0NnhFTGMyZ3Faa3Z2U09pRGlzdEVsQzdHZUVhS05vemxLOFE?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T02:21:57.000Z"
-      },
-      {
-        "titre": "Sri Lanka’s digital banking services in focus amid global cybersecurity concerns",
-        "source": "Newswire",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT2FKOUdtNzZBTENiRTFKSS13ZzRsckZxeFdKeGFuTmZvTHBmWHpJTkNPTEpnbVBIMDJQdG5COW1Manl1Q2JvS0lkMVR0Mzk1anJEM2lLVF9TUnZiVE5fcE9TRzJyTmtmU1c1bDhDanJ0UG8wTnJZcm9iQ1RycnFIM3IzdHBOV0Q0WDNET2ZZX2g3Q2w3UXBfYTV2QUo3bzNXQ21Qa0pXTTQyRnl6SmszVkJNVkdXdw?oc=5",
-        "resume": "",
-        "heure": "2026-12-27T01:44:52.000Z"
-      },
-      {
-        "titre": "Rogers warns customer data may have been accessed in cybersecurity incident",
-        "source": "CBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5",
-        "resume": "",
-        "heure": "2026-12-26T22:40:23.000Z"
-      }
-    ],
-    "auteur": "Nathan Belkacem",
-    "sources": [
-      "Anadolu Ajansı",
-      "Arab News PK",
-      "DysruptionHub",
-      "Newswire",
-      "CBC"
-    ],
-    "chemin": "/en/tech/2026/12/27/press-review/"
   },
   {
     "id": "2026-12-26-actu-business",
@@ -35132,105 +35275,6 @@
       "TribalFootball"
     ],
     "chemin": "/en/riviera/2026/11/30/press-review/"
-  },
-  {
-    "id": "2026-11-30-en-actu-sorties",
-    "lang": "en",
-    "date": "2026-11-30",
-    "section": "Sorties",
-    "rubrique": "Going out",
-    "emoji": "🎟️",
-    "type": "revue",
-    "titre": "World Athletics names Athletes of the Year",
-    "chapo": "Where to go and what to do: outings, shows, festivals and tips on the French Riviera. Our round-up for 30 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "World Athletics names Athletes of the Year",
-        "source": "Inside The Games",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkV5MThnTjhMWDV1dm9Lb2xPeTU1aGdRbWsybW9mSWlCWk5PTEY2dk9ySFNpSmt4cERxYTVndnN4OUg1Nnk5M3paMUdFbVM0V1JXSmNQZDJLYVBWdFk5NGJac0JJcnVkWEl4OHlaNnBRcDl0VVViX095TXJoZTNoeFZ1LW9hd0NNSnc?oc=5",
-        "resume": "",
-        "heure": "2026-11-30T14:25:50.000Z"
-      },
-      {
-        "titre": "Christmas in Nice 2026: Theatre, Dance, Music and Local Traditions at Théâtre Francis-Gag",
-        "source": "Montecarlo Living",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREpkRExNR1NxeDRVeDJEb2d5a3FISXRkalZnb3hjeXZkRTlOaHpaU3hsREs0enhkbkRDY1ZMb3pUYUp4QkZrSi1nREdyVDY2dkcxdkFyb3M0M09DZ19qeHhNNnFMMllLZFlDWE1PVlh0NWRVN2NxcUR2NkdfRS1lZjI3UzRZR0FFaHhFNnVFTnhvMC1OWGVhdGYxVWpfWE55c1dtS2F3bmhuanVxa05CMHV1ei1BU3RjeWZBT0VSTFFsbjlNLW9mZWRVYVRyX205?oc=5",
-        "resume": "",
-        "heure": "2026-11-30T12:05:05.000Z"
-      },
-      {
-        "titre": "Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight",
-        "source": "Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDNZa3Z2MnVEZ2hzMkgyOTdUajNIam1DbzhwQ1F5UTV6WlNXTWhtUWtoek9sa29FUlFHVlEtMzktbkVlc2J4WElPQXhYbG5IMU5vcnprNjZsVVJJdU5OTVNmQ0RfMEtrd3VRMFM2YkJhYUNyTWh4Sjd4M2VGZ05NNHRIWlBHcXBQbExPaElDbjhnVUtiXzkxVWcxS1VtbHExbGZ4RUJR?oc=5",
-        "resume": "",
-        "heure": "2026-11-30T10:47:50.000Z"
-      },
-      {
-        "titre": "Leonardo DiCaprio didn’t return for ‘Cliff Booth’ because his character was now “chubby”",
-        "source": "NME",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGVvcV96VXFTdzhNNmVSWXY0SDhBY3ZTVzlaUUp5dW1CLWVYalNEX2lSNTlnbGVGWUlDandfZzV1LUFYaGlfeF81b29zT0x2UWpveEFzOEY5cVJhWHAzWUJGSll5LXF2T1h3UmlGaDRnZWFQSHZZeVBQQ3ZUd2VfOEZ5SjFHYi1xeGMwbXQ0VEtRMnQwSDFMZzNRbUdxbmxhMEVUd2ZKaw?oc=5",
-        "resume": "",
-        "heure": "2026-11-30T09:42:35.000Z"
-      },
-      {
-        "titre": "French National Quantum Update: November 2026",
-        "source": "The Quantum Insider",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWdJZ3RkVV9NalNJZzVmRWlhSnozRk9YQlpnSGdwSm1rSmJ2WGk5WTNIZnlTTTNpaEdBYTZrT1BEU2FKOEc0MU1pbnVtai1mMHA1Wm4tQ3NuNjlNYTA5Q1c2a1k4Wl9SclRDbUpoem1tN0N5TzN0eURJXzhmWXNkTzRTcHYwenI1WWFXalB4WQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-30T09:25:58.000Z"
-      }
-    ],
-    "auteur": "Théo Marchal",
-    "sources": [
-      "Inside The Games",
-      "Montecarlo Living",
-      "Euronews.com",
-      "NME",
-      "The Quantum Insider"
-    ],
-    "chemin": "/en/going-out/2026/11/30/press-review/"
-  },
-  {
-    "id": "2026-11-30-en-actu-sport",
-    "lang": "en",
-    "date": "2026-11-30",
-    "section": "Sport",
-    "rubrique": "Sport",
-    "emoji": "⚽",
-    "type": "revue",
-    "titre": "Returning Grainger aims to prolong Wales' World Cup wait",
-    "chapo": "Results, transfers and the big moments in sport. Our round-up for 30 November.",
-    "corps": [],
-    "liens": [
-      {
-        "titre": "Returning Grainger aims to prolong Wales' World Cup wait",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-        "resume": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup. Now, as Norway boss, she wants to prolong their wait.",
-        "heure": "2026-11-30T16:42:14.000Z"
-      },
-      {
-        "titre": "Why Chelsea are backing Alonso despite another difficult run",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
-        "resume": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
-        "heure": "2026-11-30T16:33:34.000Z"
-      },
-      {
-        "titre": "Ligue 1 - OGC Nice 4 - 1 Troyes",
-        "source": "OneFootball",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pUEhPbVZKVE5BVFZ2ZGNvTmc1WUJUR1V2bzQxNlBPc0VpamJsNWNGOVhiMTdaWHVteHZ2WkVtZ19pZ2Z1Y3FHRGtLbUZEbUk5RjI1cHpiME5xT3hNVGp6M3BFTWNzckJNeUwyczBkUzRoN2NwcW1heQ?oc=5",
-        "resume": "",
-        "heure": "2026-11-28T21:49:27.000Z"
-      }
-    ],
-    "auteur": "Inès Morel",
-    "sources": [
-      "BBC News",
-      "OneFootball"
-    ],
-    "chemin": "/en/sport/2026/11/30/press-review/"
   },
   {
     "id": "2026-11-30-agenda-semaine",
