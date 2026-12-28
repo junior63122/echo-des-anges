@@ -5,9 +5,27 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Sun, 27 Dec 2026 20:39:57 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 14:31:31 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>L’agenda de la semaine sur la Côte d’Azur, du 28 au 3 janvier</title>
+    <link>https://echodesanges.fr/sorties/2026/12/28/agenda-semaine/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/28/agenda-semaine/</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-28-agenda-semaine.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>La semaine culturelle en 7 sujets, du 22 au 28 décembre</title>
+    <link>https://echodesanges.fr/culture/2026/12/28/hebdo-culture/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/culture/2026/12/28/hebdo-culture/</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Culture</category>
+    <description>24 informations publiées par 8 médias en sept jours. Au programme : « "J’en ai regardé 40" : comment les films de Noël sont devenus incontournables…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-28-hebdo-culture.jpg" medium="image"/>
+  </item>
   <item>
     <title>La semaine de l’événementiel en 7 sujets, du 21 au 27 décembre</title>
     <link>https://echodesanges.fr/evenementiel/2026/12/27/hebdo-evenementiel/</link>
@@ -420,23 +438,6 @@
     <category>Sport</category>
     <description>50 informations publiées par 18 médias en sept jours. Au programme : « De la lanterne rouge havraise à la Ligue des champions avec Lens, la promotion…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-15-hebdo-sport.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Tech : les faits marquants de la semaine du 8 au 14 novembre</title>
-    <link>https://echodesanges.fr/tech/2026/11/14/hebdo-tech/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/11/14/hebdo-tech/</guid>
-    <pubDate>Sat, 14 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Tech</category>
-    <description>27 informations publiées par 19 médias en sept jours. Au programme : « Après un été de cyberattaques et un an de blocage, la loi « résilience » de retour…</description>
-  </item>
-  <item>
-    <title>Sorties : les faits marquants de la semaine du 7 au 13 novembre</title>
-    <link>https://echodesanges.fr/sorties/2026/11/13/hebdo-sorties/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/13/hebdo-sorties/</guid>
-    <pubDate>Fri, 13 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>20 informations publiées par 11 médias en sept jours. Au programme : « Que faire à Nice le week-end du 13, 14 et 15 novembre 2026 ? », « Les premiers pas…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-13-hebdo-sorties.jpg" medium="image"/>
   </item>
 </channel>
 </rss>

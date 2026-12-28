@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/going-out/2026/12/28/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:00:00+01:00</news:publication_date>
+      <news:title>What’s on this week on the French Riviera, 28 to 3 January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/sorties/2026/12/28/agenda-semaine/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:00:00+01:00</news:publication_date>
+      <news:title>L’agenda de la semaine sur la Côte d’Azur, du 28 au 3 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/en/culture/2026/12/28/hebdo-culture/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:00:00+01:00</news:publication_date>
+      <news:title>The week in culture: the key stories, 22 to 28 December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/culture/2026/12/28/hebdo-culture/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine culturelle en 7 sujets, du 22 au 28 décembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/events/2026/12/27/hebdo-evenementiel/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +46,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-27T08:00:00+01:00</news:publication_date>
       <news:title>La semaine de l’événementiel en 7 sujets, du 21 au 27 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/finance/2026/12/26/hebdo-finance/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T08:00:00+01:00</news:publication_date>
-      <news:title>Finance: what mattered this week, 20 to 26 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/finance/2026/12/26/hebdo-finance/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-26T08:00:00+01:00</news:publication_date>
-      <news:title>Finance : ce qu’il faut retenir de la semaine du 20 au 26 décembre</news:title>
     </news:news>
   </url>
 </urlset>
