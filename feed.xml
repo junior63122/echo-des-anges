@@ -5,9 +5,18 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Tue, 29 Dec 2026 00:37:47 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 13:41:47 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine des sorties en 7 sujets, du 23 au 29 décembre</title>
+    <link>https://echodesanges.fr/sorties/2026/12/29/hebdo-sorties/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/12/29/hebdo-sorties/</guid>
+    <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sorties</category>
+    <description>23 informations publiées par 8 médias en sept jours. Au programme : « Week-end de Noël à Marseille : voici 11 idées pour ne pas hiberner sur le canapé du…</description>
+    <media:content url="https://echodesanges.fr/img/entreprises/2026-12-29-hebdo-sorties.jpg" medium="image"/>
+  </item>
   <item>
     <title>L’agenda de la semaine sur la Côte d’Azur, du 28 au 3 janvier</title>
     <link>https://echodesanges.fr/sorties/2026/12/28/agenda-semaine/</link>
@@ -429,15 +438,6 @@
     <pubDate>Mon, 16 Nov 2026 07:00:00 GMT</pubDate>
     <category>International</category>
     <description>61 informations publiées par 2 médias en sept jours. Au programme : « Dans les Alpes-Maritimes, un lieu pour écrire l’histoire des camps forestiers de…</description>
-  </item>
-  <item>
-    <title>La semaine sportive en 7 sujets, du 9 au 15 novembre</title>
-    <link>https://echodesanges.fr/sport/2026/11/15/hebdo-sport/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sport/2026/11/15/hebdo-sport/</guid>
-    <pubDate>Sun, 15 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Sport</category>
-    <description>50 informations publiées par 18 médias en sept jours. Au programme : « De la lanterne rouge havraise à la Ligue des champions avec Lens, la promotion…</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-15-hebdo-sport.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
