@@ -5,9 +5,17 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Tue, 29 Dec 2026 22:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 12:56:41 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La semaine de la tech en 7 sujets, du 24 au 30 décembre</title>
+    <link>https://echodesanges.fr/tech/2026/12/30/hebdo-tech/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/tech/2026/12/30/hebdo-tech/</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Tech</category>
+    <description>28 informations publiées par 23 médias en sept jours. Au programme : « Saint-Denis : la Sodiparc victime d’un incident de cybersécurité, des…</description>
+  </item>
   <item>
     <title>La semaine des sorties en 7 sujets, du 23 au 29 décembre</title>
     <link>https://echodesanges.fr/sorties/2026/12/29/hebdo-sorties/</link>
@@ -430,14 +438,6 @@
     <category>Sorties</category>
     <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-16-agenda-semaine.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>La semaine internationale en 6 sujets, du 10 au 16 novembre</title>
-    <link>https://echodesanges.fr/international/2026/11/16/hebdo-international/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/international/2026/11/16/hebdo-international/</guid>
-    <pubDate>Mon, 16 Nov 2026 07:00:00 GMT</pubDate>
-    <category>International</category>
-    <description>61 informations publiées par 2 médias en sept jours. Au programme : « Dans les Alpes-Maritimes, un lieu pour écrire l’histoire des camps forestiers de…</description>
   </item>
 </channel>
 </rss>
