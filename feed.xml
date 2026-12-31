@@ -5,9 +5,17 @@
   <link>https://echodesanges.fr/</link>
   <description>L'Écho des Anges, le quotidien de la Baie des Anges : actualité de Nice, Cannes, Monaco et de la Côte d'Azur, économie, finance, événementiel, tech, international et sport.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 30 Dec 2026 22:04:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:15:30 GMT</lastBuildDate>
   <image><url>https://echodesanges.fr/img/logo-512.png</url><title>L'Écho des Anges</title><link>https://echodesanges.fr/</link></image>
   <atom:link href="https://echodesanges.fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sport : ce qu’il faut retenir de la semaine du 25 au 31 décembre</title>
+    <link>https://echodesanges.fr/sport/2026/12/31/hebdo-sport/</link>
+    <guid isPermaLink="true">https://echodesanges.fr/sport/2026/12/31/hebdo-sport/</guid>
+    <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
+    <category>Sport</category>
+    <description>24 informations publiées par 16 médias en sept jours. Au programme : « AS Monaco - Une absence de taille à l’entraînement à deux jours du derby face à…</description>
+  </item>
   <item>
     <title>La semaine de la tech en 7 sujets, du 24 au 30 décembre</title>
     <link>https://echodesanges.fr/tech/2026/12/30/hebdo-tech/</link>
@@ -429,15 +437,6 @@
     <category>Nice &amp; Côte d'Azur</category>
     <description>80 informations publiées par 10 médias en sept jours. Au programme : « Manifestation de ce mardi 17 novembre : le grand retour du cortège avenue Jean…</description>
     <media:content url="https://echodesanges.fr/img/entreprises/2026-11-17-hebdo-nice-cote-d-azur.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>L’agenda de la semaine sur la Côte d’Azur, du 16 au 22 novembre</title>
-    <link>https://echodesanges.fr/sorties/2026/11/16/agenda-semaine/</link>
-    <guid isPermaLink="true">https://echodesanges.fr/sorties/2026/11/16/agenda-semaine/</guid>
-    <pubDate>Mon, 16 Nov 2026 07:00:00 GMT</pubDate>
-    <category>Sorties</category>
-    <description>7 rendez-vous et idées de sorties repérés dans l’actualité, de Nice à Monaco.</description>
-    <media:content url="https://echodesanges.fr/img/entreprises/2026-11-16-agenda-semaine.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
