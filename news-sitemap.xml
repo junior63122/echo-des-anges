@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://echodesanges.fr/en/world/2027/01/01/hebdo-international/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:00:00+01:00</news:publication_date>
+      <news:title>The week around the world: the key stories, 26 December to 1 January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://echodesanges.fr/international/2027/01/01/hebdo-international/</loc>
+    <news:news>
+      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:00:00+01:00</news:publication_date>
+      <news:title>La semaine internationale en 6 sujets, du 26 décembre au 1er janvier</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://echodesanges.fr/en/sport/2026/12/31/hebdo-sport/</loc>
     <news:news>
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
@@ -14,22 +30,6 @@
       <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-31T08:00:00+01:00</news:publication_date>
       <news:title>Sport : ce qu’il faut retenir de la semaine du 25 au 31 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/en/tech/2026/12/30/hebdo-tech/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T08:00:00+01:00</news:publication_date>
-      <news:title>The week in tech: the key stories, 24 to 30 December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://echodesanges.fr/tech/2026/12/30/hebdo-tech/</loc>
-    <news:news>
-      <news:publication><news:name>L'Écho des Anges</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-30T08:00:00+01:00</news:publication_date>
-      <news:title>La semaine de la tech en 7 sujets, du 24 au 30 décembre</news:title>
     </news:news>
   </url>
 </urlset>
